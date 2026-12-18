@@ -5,7 +5,9 @@
  *   - text-entry hooks on the two central text functions, replacing the
  *     English string argument with a translated UTF-8 string;
  *   - glyph-decode hooks in those functions so UTF-8 sequences are mapped to
- *     the extended CJK glyph sets installed in Resources/Images/Fonts.
+ *     the extended CJK glyph sets installed in Resources/Images/Fonts;
+ *   - a hook on the cutscene-command parser so Text= payloads are translated
+ *     before the engine wraps them into lines (dynamic ending messages).
  */
 #define WIN32_LEAN_AND_MEAN
 #include <windows.h>
@@ -19,6 +21,7 @@
 #define GAME_RVA_TEXT_WIDTH  0x0b7040
 #define GAME_RVA_DRAW_GLYPH  0x0b6c42
 #define GAME_RVA_WIDTH_GLYPH 0x0b7079
+#define GAME_RVA_CUTSCENE_CMD 0x080130
 
 #define GLYPH_DECODE_PH 0x11111111u
 #define GLYPH_NEXT_PH   0x22222222u
@@ -37,6 +40,7 @@
 
 static const unsigned char expect_draw[6]  = {0x55, 0x8b, 0xec, 0x83, 0xe4, 0xf8};
 static const unsigned char expect_width[6] = {0x55, 0x8b, 0xec, 0x83, 0xec, 0x64};
+static const unsigned char expect_cutscene[6] = {0x55, 0x8b, 0xec, 0x51, 0x56, 0x57};
 static const unsigned char expect_draw_glyph[5]  = {0x0f, 0xb6, 0xd8, 0x83, 0xeb};
 static const unsigned char expect_width_glyph[5] = {0x0f, 0xb6, 0xd0, 0x83, 0xea};
 
@@ -44,6 +48,7 @@ static unsigned char *game_base;
 static unsigned int g_next_text_ptr;
 static const char *translate_draw(const char *s);
 static const char *translate_width(const char *s);
+static const char *translate_cutscene_command(const char *cmd);
 static void write_diag(const char *msg);
 
 /* ------------------------------------------------------------------ */
@@ -428,6 +433,47 @@ static const char *translate_string(const char *s)
     return s;
 }
 
+/* Translate the Text= payload of an in-engine cutscene command.
+
+ * Cutscene commands are parsed by the game before the text is wrapped into
+ * lines.  Translating the payload here lets the engine's own line wrapping and
+ * renderer handle the Chinese text, including dynamically generated ending
+ * messages that never exist in a .ctf file. */
+static const char *translate_cutscene_command(const char *cmd)
+{
+    const char *text;
+    const char *semi;
+    const char *tr;
+    char payload[4096];
+    char *out;
+    size_t prefix_len, payload_len, tail_len, tr_len, total;
+
+    if (!cmd || !*cmd) return cmd;
+    text = strstr(cmd, "Text=");
+    if (!text) return cmd;
+    text += 5;
+    semi = strchr(text, ';');
+    payload_len = semi ? (size_t)(semi - text) : strlen(text);
+    if (payload_len == 0 || payload_len >= sizeof(payload)) return cmd;
+    memcpy(payload, text, payload_len);
+    payload[payload_len] = 0;
+
+    tr = translate_string(payload);
+    if (!tr || tr == payload) return cmd;
+    tr_len = strlen(tr);
+    prefix_len = (size_t)(text - cmd);
+    tail_len = semi ? strlen(semi) : 0;
+    total = prefix_len + tr_len + tail_len + 1;
+
+    out = (char *)malloc(total);
+    if (!out) return cmd;
+    memcpy(out, cmd, prefix_len);
+    memcpy(out + prefix_len, tr, tr_len);
+    if (tail_len) memcpy(out + prefix_len + tr_len, semi, tail_len);
+    out[prefix_len + tr_len + tail_len] = 0;
+    return out;
+}
+
 /* ------------------------------------------------------------------ */
 /* hooks                                                               */
 /* ------------------------------------------------------------------ */
@@ -446,20 +492,24 @@ static int install_entry_hook(DWORD rva,
                               const unsigned char *stub, int stub_len,
                               int patch_off, int cont_off, DWORD cont_rva,
                               const unsigned char *expect, int expect_len,
-                              int is_draw)
+                              int kind)
 {
     unsigned char *target = game_base + rva;
     unsigned char *cave;
     DWORD old_protect, new_protect;
 
     if (memcmp(target, expect, expect_len) != 0) {
-        write_diag(is_draw ? "hook: draw signature mismatch" : "hook: width signature mismatch");
+        write_diag(kind == 1 ? "hook: draw signature mismatch" :
+                   kind == 2 ? "hook: cutscene signature mismatch" :
+                               "hook: width signature mismatch");
         return 0;
     }
     cave = (unsigned char *)VirtualAlloc(NULL, stub_len, MEM_COMMIT | MEM_RESERVE, PAGE_EXECUTE_READWRITE);
     if (!cave) { write_diag("hook: VirtualAlloc failed"); return 0; }
     memcpy(cave, stub, stub_len);
-    *(unsigned int *)(cave + patch_off) = (unsigned int)(is_draw ? translate_draw : translate_width);
+    *(unsigned int *)(cave + patch_off) = (unsigned int)(kind == 1 ? translate_draw :
+                                                           kind == 2 ? translate_cutscene_command :
+                                                                       translate_width);
     *(unsigned int *)(cave + cont_off) = (unsigned int)(game_base + cont_rva);
 
     if (!VirtualProtect(target, 5, PAGE_EXECUTE_READWRITE, &old_protect)) {
@@ -470,7 +520,9 @@ static int install_entry_hook(DWORD rva,
     *(unsigned int *)(target + 1) = (unsigned int)cave - ((unsigned int)target + 5);
     VirtualProtect(target, 5, old_protect, &new_protect);
     FlushInstructionCache(GetCurrentProcess(), target, 5);
-    write_diag(is_draw ? "hook: draw installed" : "hook: width installed");
+    write_diag(kind == 1 ? "hook: draw installed" :
+               kind == 2 ? "hook: cutscene installed" :
+                           "hook: width installed");
     return 1;
 }
 
@@ -582,6 +634,9 @@ static void install_hooks(void)
     install_entry_hook(GAME_RVA_TEXT_WIDTH, stub_width, STUB_WIDTH_LEN,
                        STUB_WIDTH_PATCH_OFF, STUB_WIDTH_CONT_OFF, GAME_RVA_TEXT_WIDTH + 6,
                        expect_width, 6, 0);
+    install_entry_hook(GAME_RVA_CUTSCENE_CMD, stub_cutscene, STUB_CUTSCENE_LEN,
+                       STUB_CUTSCENE_PATCH_OFF, STUB_CUTSCENE_CONT_OFF,
+                       GAME_RVA_CUTSCENE_CMD + 6, expect_cutscene, 6, 2);
     install_glyph_hook(GAME_RVA_DRAW_GLYPH, stub_draw_glyph, STUB_DRAW_GLYPH_LEN,
                        expect_draw_glyph, 5, 0x0b6c4c, 0x0b6c93);
     install_glyph_hook(GAME_RVA_WIDTH_GLYPH, stub_width_glyph, STUB_WIDTH_GLYPH_LEN,
