@@ -1,0 +1,34 @@
+# Preserve the bytes of the game overlay and tools.
+# Default: no end-of-line conversion. Text files are declared explicitly below.
+* -text
+
+# Text source/documentation (stored with LF).
+*.md text eol=lf
+*.tsv text eol=lf
+*.py text eol=lf
+*.c text eol=lf
+*.h text eol=lf
+*.def text eol=lf
+*.txt text eol=lf
+*.json text eol=lf
+*.yml text eol=lf
+*.yaml text eol=lf
+.gitattributes text eol=lf
+.gitignore text eol=lf
+README* text eol=lf
+LICENSE* text eol=lf
+
+# Binary game/overlay assets.
+*.dll binary
+*.fnt binary
+*.png binary
+*.lvl binary
+
+# Batch files are intentionally CRLF and must not be normalized.
+*.bat -text
+
+# Cutscene files are UTF-8 with CRLF; preserve them exactly.
+*.ctf -text
+
+# Font source BDFs are text but large; do not convert line endings.
+*.bdf -text

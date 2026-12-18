@@ -1,0 +1,213 @@
+id	cutscene	english	chinese
+1	aban ending part 2\textlines	<color=-6291456>DESIGNERS</color>	<color=-6291456>设计师</color>
+2	aban ending part 2\textlines	<color=-1>Samu Wosada</color>	<color=-1>Samu Wosada</color>
+3	aban ending part 2\textlines	<color=-1>Tyrone Rodriguez</color>	<color=-1>Tyrone Rodriguez</color>
+4	aban ending part 3\textlines	<color=-6291456>LEAD PROGRAMMER</color>	<color=-6291456>主程序员</color>
+5	aban ending part 3\textlines	<color=-1>Jeremy Stevens</color>	<color=-1>Jeremy Stevens</color>
+6	aban ending part 3\textlines	<color=-6291456>PROGRAMMING</color>	<color=-6291456>程序</color>
+7	aban ending part 3\textlines	<color=-1>John Goodrich</color>	<color=-1>John Goodrich</color>
+8	aban ending part 3\textlines	<color=-1>Tim Romero</color>	<color=-1>Tim Romero</color>
+9	aban ending part 3\textlines	<color=-1>Simon Parzer</color>	<color=-1>Simon Parzer</color>
+10	aban ending part 3\textlines	<color=-1>Borut Pfeifer</color>	<color=-1>Borut Pfeifer</color>
+11	aban ending part 4\textlines	<color=-6291456>LEVEL DESIGN</color>	<color=-6291456>关卡设计</color>
+12	aban ending part 4\textlines	<color=-1>Samu Wosada</color>	<color=-1>Samu Wosada</color>
+13	aban ending part 4\textlines	<color=-1>Tyrone Rodriguez</color>	<color=-1>Tyrone Rodriguez</color>
+14	aban ending part 4\textlines	<color=-1>Mark Major</color>	<color=-1>Mark Major</color>
+15	aban ending part 5\textlines	<color=-6291456>ART AND ANIMATION</color>	<color=-6291456>美术与动画</color>
+16	aban ending part 5\textlines	<color=-1>Samu Wosada</color>	<color=-1>Samu Wosada</color>
+17	aban ending part 5\textlines	<color=-1>Matt Kap</color>	<color=-1>Matt Kap</color>
+18	aban ending part 5\textlines	<color=-1>Michael Lambert</color>	<color=-1>Michael Lambert</color>
+19	aban ending part 5\textlines	<color=-1>Peter McAlpine</color>	<color=-1>Peter McAlpine</color>
+20	aban ending part 5\textlines	<color=-1>Tyrone Rodriguez</color>	<color=-1>Tyrone Rodriguez</color>
+21	aban ending part 6\textlines	<color=-6291456>SOUND DESIGN</color>	<color=-6291456>音效设计</color>
+22	aban ending part 6\textlines	<color=-1>Misoka</color>	<color=-1>Misoka</color>
+23	aban ending part 6\textlines	<color=-1>Rushjet1</color>	<color=-1>Rushjet1</color>
+24	aban ending part 6\textlines	<color=-6291456>STORY</color>	<color=-6291456>故事</color>
+25	aban ending part 6\textlines	<color=-1>Samu Wosada</color>	<color=-1>Samu Wosada</color>
+26	aban ending part 6\textlines	<color=-1>Tyrone Rodriguez</color>	<color=-1>Tyrone Rodriguez</color>
+27	aban ending part 7\textlines	<color=-6291456>PRODUCTION ASSISTANT</color>	<color=-6291456>制作助理</color>
+28	aban ending part 7\textlines	<color=-1>Michael Stevens</color>	<color=-1>Michael Stevens</color>
+29	aban ending part 7\textlines	<color=-6291456>LEAD TESTER</color>	<color=-6291456>首席测试员</color>
+30	aban ending part 7\textlines	<color=-1>Tadd Nuznov</color>	<color=-1>Tadd Nuznov</color>
+31	aban ending part 7\textlines	<color=-6291456>SPECIAL THANKS</color>	<color=-6291456>特别感谢</color>
+32	aban ending part 7\textlines	<color=-1>Miria, Maxx, Yoko, Yumichi and Cheech,</color>	<color=-1>Miria、Maxx、Yoko、Yumichi 和 Cheech，</color>
+33	aban ending part 7\textlines	<color=-1>Thanks Mom</color>	<color=-1>谢谢妈妈</color>
+34	aban ending part 7\textlines	<color=-1>Gail, Ray, Glen, Antonis, Chris, Jim, Paul,</color>	<color=-1>Gail, Ray, Glen, Antonis, Chris, Jim, Paul,</color>
+35	aban ending part 7\textlines	<color=-1>Shane, Brian, Nick, Alyssa, Alex, Rob, Jon,</color>	<color=-1>Shane, Brian, Nick, Alyssa, Alex, Rob, Jon,</color>
+36	aban ending part 7\textlines	<color=-1>Tommy, Lysianne, Ethan, Grant, Sean,</color>	<color=-1>Tommy, Lysianne, Ethan, Grant, Sean,</color>
+37	aban ending part 7\textlines	<color=-1>Leyck, Corey, Daisuke, Dan, Jon, Tiffany,</color>	<color=-1>Leyck, Corey, Daisuke, Dan, Jon, Tiffany,</color>
+38	aban ending part 7\textlines	<color=-1>Mario, Andrew, Kevin, Taeler, Mike, Casey,</color>	<color=-1>Mario, Andrew, Kevin, Taeler, Mike, Casey,</color>
+39	aban ending part 7\textlines	<color=-1>Minako, Taylor, Johnny, Matt, Maimoona,</color>	<color=-1>Minako, Taylor, Johnny, Matt, Maimoona,</color>
+40	aban ending part 7\textlines	<color=-1>Lindsay, Kimmie, Cody, Edmund, Lolo, Adam,</color>	<color=-1>Lindsay, Kimmie, Cody, Edmund, Lolo, Adam,</color>
+41	aban ending part 7\textlines	<color=-1>Hiro, Ricky, Michael, Roar, Oliver</color>	<color=-1>Hiro, Ricky, Michael, Roar, Oliver</color>
+42	aban ending part 8\textlines	<color=-1>Search for the Key of Serpentis!</color>	<color=-1>去寻找塞彭提斯之钥吧！</color>
+43	aban ending part 8\textlines	<color=-1>It's hidden somewhere within Ukampa.</color>	<color=-1>它就藏在乌坎帕的某处。</color>
+44	aban ending\textlines	<color=-6291456>EXECUTIVE PRODUCER</color>	<color=-6291456>执行制作人</color>
+45	aban ending\textlines	<color=-1>Victor Rodriguez</color>	<color=-1>Victor Rodriguez</color>
+46	aban ending\textlines	<color=-6291456>PRODUCER</color>	<color=-6291456>制作人</color>
+47	aban ending\textlines	<color=-1>Tyrone Rodriguez</color>	<color=-1>Tyrone Rodriguez</color>
+48	aban ending\textlines	<color=-6291456>CREATOR</color>	<color=-6291456>创作者</color>
+49	aban ending\textlines	<color=-1>Samu Wosada</color>	<color=-1>Samu Wosada</color>
+50	aban opening\textlines	<color=-1>''Father is missing. Return immediately - Tina''</color>	<color=-1>“父亲失踪了，立刻回来。——蒂娜”</color>
+51	aban opening\textlines	<color=-1>It was shortly after I had completed my task in Istanbul that I received this irritating news.</color>	<color=-1>我刚在伊斯坦布尔完成任务，就收到了这条让人火大的消息。</color>
+52	aban opening\textlines	<color=-1>It was a sign of things to come.</color>	<color=-1>这仅仅是个前兆。</color>
+53	aban opening\textlines	<color=-1>He had earned a fortune as a young explorer and later became a successful entrepreneur. Nevertheless, he still yearned for adventure, and eventually he gave into his wanderlust and retired.</color>	<color=-1>他年轻时靠探险挣下万贯家财，后来成了成功的企业家。可他始终渴望冒险，最终按捺不住那颗躁动的心，退了休。</color>
+54	aban opening\textlines	<color=-1>My father was selfish and didn't care about the impact his reckless actions had on the people who cared about him. After a number of arguments he suddenly decided that he would leave his estate and his entire fortune to my sister.</color>	<color=-1>我爸自私得很，根本不在乎自己的鲁莽行为会伤害到关心他的人。吵了几架之后，他突然决定把庄园和全部家产都留给我姐。</color>
+55	aban opening\textlines	<color=-1>I was young and level-headed but this decision pushed me over the edge. He was being completely unreasonable, yet he refused to listen to anyone.</color>	<color=-1>我年轻又冷静，可这个决定彻底把我惹毛了。他简直不可理喻，却谁的话都听不进去。</color>
+56	aban opening\textlines	<color=-1>''I've earned my fortune all on my own, and if you were a real man, you'd do the same. You don't deserve a single cent from me.''</color>	<color=-1>“我的家业全是自己挣的，你要是个真正的男人，就自己挣去。你休想从我这儿拿走一分钱。”</color>
+57	aban opening\textlines	<color=-1>That's what he said.</color>	<color=-1>他就是这么说的。</color>
+58	aban opening\textlines	<color=-1>But much of the world's treasures have been discovered by the older generations.</color>	<color=-1>可这世上的宝藏，大多都已经被上一代人抢先发现了。</color>
+59	aban opening\textlines	<color=-1>The great ''Treasure Islands'' are just myths!</color>	<color=-1>那些所谓的“金银岛”，根本都是传说！</color>
+60	aban opening\textlines	<color=-1>Eventually, I moved out and used my young healthy body to engage in some... shady jobs...</color>	<color=-1>后来我搬了出去，凭着年轻力壮的身子干了点……不太光彩的活儿……</color>
+61	aban opening\textlines	<color=-1>I've noticed several months have passed...</color>	<color=-1>回过神来，已经过去好几个月了……</color>
+62	aban opening\textlines	<color=-1>THE OUTSKIRTS OF BRISTOL, ENGLAND\n   JIM HAWKINS MEMORIAL MUSEUM</color>	<color=-1>英格兰，布里斯托尔市郊\n   吉姆·霍金斯纪念博物馆</color>
+63	aban opening\textlines	<color=-6291456>Aban:</color><color=-1> Paulet Island? I've never heard of that before, where is it?</color>	<color=-6291456>阿班：</color><color=-1>保莱特岛？我从没听说过，在哪儿啊？</color>
+64	aban opening\textlines	<color=-6291456>Tina:</color><color=-1> It's located in the Antarctic.</color>	<color=-6291456>蒂娜：</color><color=-1>在南极。</color>
+65	aban opening\textlines	<color=-6291456>Aban:</color><color=-1> The Antarctic!?</color>	<color=-6291456>阿班：</color><color=-1>南极！？</color>
+66	aban opening\textlines	<color=-6291456>Tina:</color><color=-1> Yeah... I tried to stop him, but...</color>	<color=-6291456>蒂娜：</color><color=-1>是啊……我试着拦过他，可是……</color>
+67	aban opening\textlines	<color=-6291456>Aban: </color><color=-1>..WHAT!? What an imbecile, doing such stupid stuff at his old age!!</color>	<color=-6291456>阿班：</color><color=-1>……什么！？这老糊涂，一把年纪了还干这种蠢事！！</color>
+68	aban opening\textlines	<color=-6291456>Tina: </color><color=-1>Apparently, he had fallen into a crevasse...</color>	<color=-6291456>蒂娜：</color><color=-1>听说他掉进冰裂缝里了……</color>
+69	aban opening\textlines	<color=-1>The head position of the Hawkins Foundation was passed onto my sister, Tina Hawkins. Tina also became the director of the museum.</color>	<color=-1>霍金斯基金会的掌舵人之位传给了我姐蒂娜·霍金斯，她同时当上了博物馆馆长。</color>
+70	aban opening\textlines	<color=-1>She gave me something left behind by our father.</color>	<color=-1>她交给我一样老爸留下的东西。</color>
+71	aban opening\textlines	<color=-6291456>Aban:</color><color=-1> So what's in this box?</color>	<color=-6291456>阿班：</color><color=-1>那这盒子里装的是什么？</color>
+72	aban opening\textlines	<color=-6291456>Tina:</color><color=-1> I'm not sure, Dad told me to give it to you if he were to die.</color>	<color=-6291456>蒂娜：</color><color=-1>我也不清楚。爸说，要是他死了，就把这个交给你。</color>
+73	aban opening\textlines	<color=-1>Inside the box was a moldy old map and a letter he had written. The old man loved leaving notes behind.</color>	<color=-1>盒子里是一张发霉的旧地图，还有他写的一封信。这老头子就爱留字条。</color>
+74	aban opening\textlines	<color=-6291456>Jim:</color><color=-1> ''Hey you blistering idiot, if you're still alive I suggest you use this map. It leads to the Ukampa Ruins in South America.''</color>	<color=-6291456>吉姆：</color><color=-1>“喂，你个蠢到冒泡的白痴，要是你还活着，就照这张地图走吧。它通往南美洲的乌坎帕遗迹。”</color>
+75	aban opening\textlines	<color=-1>''Rumor has it there is a golden door called 'Poko-mum' at the deepest part of the ruins. Untold treasures lie behind this door.''</color>	<color=-1>“传闻遗迹最深处有一扇金门，叫‘波可姆’。门后藏着数不尽的财宝。”</color>
+76	aban opening\textlines	"<color=-1>''I know you are a bonehead, so I feel I should warn you. This is no walk in the park.""</color>"	<color=-1>“我知道你是个榆木脑袋，所以得提醒你一句：这可不是闹着玩的。”</color>
+77	aban opening\textlines	"<color=-1>""If you really want to get in my good books, this treasure would be your best bet.</color>"	<color=-1>“你要真想讨我欢心，这些宝藏就是你最好的机会。</color>
+78	aban opening\textlines	"<color=-1>-Your ever-loving and generous father. Best Wishes... You useless buffoon!""</color>"	<color=-1>——永远爱你、慷慨大方的老爸。祝你好运……你个没用的饭桶！”</color>
+79	aban opening\textlines	<color=-1>GAH! WHAT A NUISANCE!!\nFINE-- I'LL TAKE YOUR STUPID OFFER!</color>	<color=-1>可恶！真是个大麻烦！！\n好吧——这蠢提议我接了！</color>
+80	aban opening\textlines	<color=-1>I DON'T CARE ABOUT THAT POCKET MONSTER OR... PUMPKIN MUMMY... OR WHATEVER! I'M GOING TO GET THOSE TREASURES AND THROW THEM INTO YOUR STUPID GRAVE!!</color>	<color=-1>我才不管什么口袋怪兽，还是……南瓜木乃伊……随便什么鬼！我要把那些宝藏全弄到手，再一股脑儿扔进你那蠢坟里！！</color>
+81	aban opening\textlines	<color=-1>A couple days later I deeply regretted falling for my father's trap...</color>	<color=-1>几天后，我深深后悔中了老爸的圈套……</color>
+82	aban opening\textlines	<color=-1>That low-life, backstabbing, WEASELLY OLD SLIME BALL...</color>	<color=-1>那个下三滥、背后捅刀、鬼鬼祟祟的老鼻涕虫……</color>
+83	aban opening\textlines	"<color=-1>''Many adventurers have perished at the mere sight of its traps. Even someone as great as I almost lost my life upon entering!""</color>"	<color=-1>“许多冒险家光是看到那些陷阱就丢了性命。就连我这样了不起的大人物，进去时也差点没命！”</color>
+84	aban opening\textlines	<color=-6291456>Aban:</color><color=-1> ...</color>	<color=-6291456>阿班：</color><color=-1>……</color>
+85	aban opening\textlines	<color=-6291456>Aban:</color><color=-1> That idiot...</color>	<color=-6291456>阿班：</color><color=-1>那个笨蛋……</color>
+86	antarctic bad end\textlines	<color=-1>There it was, the old man's favorite pack.</color>	<color=-1>找到了，那就是老头子最宝贝的背包。</color>
+87	antarctic bad end\textlines	<color=-1>Inside I found an empty ration bag, a depleted fuel bottle, and a handful of old junk.</color>	<color=-1>里面有一只空口粮袋、一个用光的燃料瓶，还有一堆旧破烂。</color>
+88	antarctic bad end\textlines	<color=-1>...and a single worn photograph.</color>	<color=-1>……还有一张磨旧的照片。</color>
+89	antarctic bad end\textlines	<color=-1>In the photograph, I could see Sis as a young girl, </color>	<color=-1>照片里，我看到了少女时代的姐姐，</color>
+90	antarctic bad end\textlines	<color=-1>a pretty woman,</color>	<color=-1>一位漂亮的女人，</color>
+91	antarctic bad end\textlines	<color=-1>and the old man in his younger days, looking awkward as he held a baby boy.</color>	<color=-1>还有年轻时的老头子，抱着一个小男婴，一脸手足无措。</color>
+92	antarctic bad end\textlines	<color=-1>After everything I've been through, this photo is the only clue I found about the old man.</color>	<color=-1>经历了这一切，这张照片是我找到的关于老头子的唯一线索。</color>
+93	antarctic bad end\textlines	<color=-1>Honestly, it shouldn't surprise me. </color>	<color=-1>说真的，这不该让我意外才对。</color>
+94	antarctic bad end\textlines	<color=-1>...But I know that, deep down, I thought he'd be alive somewhere.</color>	<color=-1>……但我知道，在我心底，一直觉得他还在某个地方活着。</color>
+95	antarctic bad end\textlines	"<color=-1>""Serves you right, you old geezer...""</color>"	<color=-1>“活该，你个老不死的……”</color>
+96	antarctic bad end\textlines	<color=-1>But even with these words, I...</color>	<color=-1>可就算嘴上这么说，我……</color>
+97	antarctic bad end\textlines	<color=-1>I couldn't help but feel envious of the old man and his extraordinary life.</color>	<color=-1>还是忍不住羡慕起老头子，羡慕他那不平凡的一生。</color>
+98	antarctic bad end\textlines	<color=-1>One crazy adventure after another, even to the very end.</color>	<color=-1>一场又一场疯狂的冒险，直到最后一刻。</color>
+99	antarctic good end part 10\textlines	<color=-1>And that's how this adventure ends.</color>	<color=-1>就这样，这场冒险落下了帷幕。</color>
+100	antarctic good end part 10\textlines	<color=-1>So if you have any jobs you need taken care of, just tell me where and when.</color>	<color=-1>所以，要是有活儿需要人办，尽管告诉我时间和地点。</color>
+101	antarctic good end part 10\textlines	<color=-1>For the right price, I'll travel anywhere in the world. And there's no job I'll back down from.</color>	<color=-1>只要价钱合适，我哪儿都能去。也没有我不敢接的活儿。</color>
+102	antarctic good end part 10\textlines	<color=-1>...hold on, wait.</color>	<color=-1>……等等，慢着。</color>
+103	antarctic good end part 10\textlines	<color=-1>If I can request one thing...</color>	<color=-1>要是能让我提一个要求……</color>
+104	antarctic good end part 10\textlines	<color=-1>For the location, if it could be more of a tropical island with great booze, great food, soft beds and exotic beauties...</color>	<color=-1>地点嘛，最好是个热带小岛，有美酒、美食、软床，还有异域美人……</color>
+105	antarctic good end part 10\textlines	<color=-1>And less of a spike-ridden tomb or a frozen cavern...</color>	<color=-1>少来点插满尖刺的墓穴，或者冰天雪地的山洞……</color>
+106	antarctic good end part 10\textlines	<color=-1>And if we could avoid places infested with snakes, spiders, scorpions, sharks...</color>	<color=-1>最好也避开那些蛇、蜘蛛、蝎子、鲨鱼横行的地方……</color>
+107	antarctic good end part 10\textlines	<color=-1>...that'd be great.</color>	<color=-1>……那就太棒了。</color>
+108	antarctic good end part 2\textlines	<color=-6291456>Aban:</color><color=-1> ...Dad?</color>	<color=-6291456>阿班：</color><color=-1>……老爸？</color>
+109	antarctic good end part 2\textlines	<color=-6291456>Jim:</color><color=-1> Well, ain't that something...</color>	<color=-6291456>吉姆：</color><color=-1>哟，这可真稀奇……</color>
+110	antarctic good end part 2\textlines	<color=-6291456>Aban:</color><color=-1> .....DAD!!</color>	<color=-6291456>阿班：</color><color=-1>……老爸！！</color>
+111	antarctic good end part 2\textlines	<color=-6291456>Jim:</color><color=-1> My idiot son... </color>	<color=-6291456>吉姆：</color><color=-1>我这个傻儿子……</color>
+112	antarctic good end part 2\textlines	<color=-1>so you've come to rescue me.</color>	<color=-1>原来是跑来救我的啊。</color>
+113	antarctic good end part 2\textlines	<color=-6291456>Aban:</color><color=-1> ....</color>	<color=-6291456>阿班：</color><color=-1>……</color>
+114	antarctic good end part 2\textlines	<color=-6291456>Aban:</color><color=-1> DAMMMN YOOOUUUU!!</color>	<color=-6291456>阿班：</color><color=-1>你——这——混——蛋——！！</color>
+115	antarctic good end part 2\textlines	<color=-6291456>Jim:</color><color=-1> ....</color>	<color=-6291456>吉姆：</color><color=-1>……</color>
+116	antarctic good end part 2\textlines	<color=-6291456>Aban:</color><color=-1> OLD MAAANNNN!!!</color>	<color=-6291456>阿班：</color><color=-1>老——头——子——！！！</color>
+117	antarctic good end part 3\textlines	<color=-6291456>Aban:</color><color=-1> Even if it's the last thing I do...</color>	<color=-6291456>阿班：</color><color=-1>就算拼上我这条命……</color>
+118	antarctic good end part 3\textlines	<color=-6291456>Aban: </color><color=-1>I'M TAKING YOU DOWN!!</color>	<color=-6291456>阿班：</color><color=-1>我也要拉你垫背！！</color>
+119	antarctic good end part 3\textlines	<color=-6291456>Jim:</color><color=-1> Hm.. maybe I overdid it?</color>	<color=-6291456>吉姆：</color><color=-1>嗯……我是不是玩过头了？</color>
+120	antarctic good end part 4\textlines	<color=-1>So Dad was alive after all.</color>	<color=-1>原来老爸真的还活着。</color>
+121	antarctic good end part 4\textlines	<color=-1>According to his ridiculous story, after getting hopelessly lost in a crevasse, he happened across a herd of penguins.</color>	<color=-1>据他那一套荒唐的说法，他在冰裂缝里彻底迷了路，然后碰上了一群企鹅。</color>
+122	antarctic good end part 4\textlines	<color=-1>He survived by taking over as their boss, making the penguins his waddling little minions.</color>	<color=-1>他活下来的办法就是当上企鹅的老大，把一群摇摇摆摆的小企鹅收作小弟。</color>
+123	antarctic good end part 4\textlines	<color=-1>...I don't get it.</color>	<color=-1>……我完全搞不懂。</color>
+124	antarctic good end part 4\textlines	<color=-1>Back in Britain, my sister cried with joy when she saw Dad return home safe and sound.</color>	<color=-1>回到英国后，我姐看到老爸平平安安地回家，高兴得哭了出来。</color>
+125	antarctic good end part 4\textlines	<color=-1>But of course, Dad hadn't been home even a month before announcing he was heading off again.</color>	<color=-1>当然，老爸回家还不到一个月，就宣布又要出发了。</color>
+126	antarctic good end part 4\textlines	<color=-1>Why the Arctic? </color>	<color=-1>为什么是北极？</color>
+127	antarctic good end part 4\textlines	<color=-1>Apparently he didn't care for being stuck in such a dire situation... and having his skin saved by a bunch of dopey penguins.</color>	<color=-1>显然，他受不了自己被困在那种绝境里……还要靠一群傻乎乎的企鹅救回一条命。</color>
+128	antarctic good end part 4\textlines	<color=-1>Seriously... I don't get it.</color>	<color=-1>真是的……我搞不懂。</color>
+129	antarctic good end part 4\textlines	<color=-1>One night, my sister came to me with a proposition.</color>	<color=-1>一天晚上，我姐来找我，提了个建议。</color>
+130	antarctic good end part 4\textlines	<color=-1>She offered me half of the Hawkins Foundation.</color>	<color=-1>她要把霍金斯基金会的一半给我。</color>
+131	antarctic good end part 4\textlines	<color=-1>It was thoughtful of her, but I declined the offer.</color>	<color=-1>她有心了，不过我谢绝了。</color>
+132	antarctic good end part 4\textlines	<color=-1>There's no way I'd live the rest of my life stuck in the middle of nowhere, surrounded by a bunch of moldy antiques.</color>	<color=-1>我才不要下半辈子都困在鸟不拉屎的地方，成天跟一堆发霉的古董打交道。</color>
+133	antarctic good end part 4\textlines	<color=-1>That kind of life is better left to my Sis. No offense.</color>	<color=-1>那种日子还是留给我姐吧。别介意啊。</color>
+134	antarctic good end part 4\textlines	<color=-1>Above all, I want nothing to do with any inheritance from the old man anymore.</color>	<color=-1>最重要的是，老头子的遗产，我一点都不想沾。</color>
+135	antarctic good end part 4\textlines	<color=-1>And if you ask me, Dad's collection of treasures isn't quite up to par.</color>	<color=-1>要我说，老爸那点收藏根本不够看。</color>
+136	antarctic good end part 4\textlines	<color=-1>This time, to the Arctic.</color>	<color=-1>这次，去北极。</color>
+137	antarctic good end part 4\textlines	<color=-1>Because there are no penguins there!</color>	<color=-1>因为那儿没有企鹅！</color>
+138	antarctic good end part 4\textlines	<color=-1>The last thing I need is that old bastard's pocket change.</color>	<color=-1>我最不想要的，就是那老混蛋的仨瓜俩枣。</color>
+139	antarctic good end part 4\textlines	<color=-1>A stylish individual like myself has to have standards, you know.</color>	<color=-1>像我这么有格调的人，总得有点追求嘛。</color>
+140	antarctic good end part 5\textlines	<color=-6291456>Tina:</color><color=-1> Hey, now.. you don't both have to up and leave!</color>	<color=-6291456>蒂娜：</color><color=-1>喂喂……你们俩不用都跑掉吧！</color>
+141	antarctic good end part 5\textlines	<color=-6291456>Jim:</color><color=-1> Sorry Tina, but I'm sure you'll get a lot more done around here without your old man doddering about.</color>	<color=-6291456>吉姆：</color><color=-1>抱歉啊蒂娜，不过我敢说，没有你老爸在这儿碍手碍脚，你能干成更多事。</color>
+142	antarctic good end part 5\textlines	<color=-6291456>Tina:</color><color=-1> Well, I can't argue there..</color>	<color=-6291456>蒂娜：</color><color=-1>嗯……这我倒没法反驳。</color>
+143	antarctic good end part 5\textlines	<color=-6291456>Jim:</color><color=-1> Bwahaha! Honest, aren't you! Well take care, my dear.</color>	<color=-6291456>吉姆：</color><color=-1>哇哈哈！你还真是实在！那么，多保重啦，亲爱的。</color>
+144	antarctic good end part 5\textlines	<color=-6291456>Aban:</color><color=-1> Hmph..</color>	<color=-6291456>阿班：</color><color=-1>哼……</color>
+145	antarctic good end part 5\textlines	<color=-6291456>Jim:</color><color=-1> Come on slowpoke, hurry up and get ready.</color>	<color=-6291456>吉姆：</color><color=-1>喂，慢吞吞的家伙，快点收拾好。</color>
+146	antarctic good end part 5\textlines	<color=-6291456>Aban:</color><color=-1> Leave me alone, it's not like we're leaving together. I'll get going whenever I damn well please.</color>	<color=-6291456>阿班：</color><color=-1>少管我，我们又不是一起走。我爱什么时候走就什么时候走。</color>
+147	antarctic good end part 5\textlines	<color=-6291456>Jim:</color><color=-1> Ohh, a tough guy, eh? Well, I'm off!</color>	<color=-6291456>吉姆：</color><color=-1>哟，还装硬汉呢？行，我先走啦！</color>
+148	antarctic good end part 5\textlines	<color=-6291456>Tina:</color><color=-1> Be careful out there, Dad.</color>	<color=-6291456>蒂娜：</color><color=-1>爸，路上小心。</color>
+149	antarctic good end part 5\textlines	<color=-6291456>Jim:</color><color=-1> Always am.</color>	<color=-6291456>吉姆：</color><color=-1>我一直都很小心。</color>
+150	antarctic good end part 5\textlines	<color=-6291456>Tina:</color><color=-1> ...Aban, What's the matter?</color>	<color=-6291456>蒂娜：</color><color=-1>……阿班，你怎么了？</color>
+151	antarctic good end part 5\textlines	<color=-6291456>Aban:</color><color=-1> This sucks.. I'm not letting him off that easy!</color>	<color=-6291456>阿班：</color><color=-1>真不爽……我可不会这么轻易放过他！</color>
+152	antarctic good end part 6\textlines	<color=-6291456>Aban:</color><color=-1> I've had enough!</color>	<color=-6291456>阿班：</color><color=-1>我受够了！</color>
+153	antarctic good end part 6\textlines	<color=-6291456>Aban:</color><color=-1> This is for tricking me at Ukampa!!</color>	<color=-6291456>阿班：</color><color=-1>这是还你在乌坎帕坑我的那笔账！！</color>
+154	antarctic good end part 6\textlines	<color=-6291456></color>	<color=-6291456></color>
+155	antarctic good end part 6\textlines	<color=-6291456>Aban:</color><color=-1> AAAAAHHH!!</color>	<color=-6291456>阿班：</color><color=-1>啊啊啊啊——！！</color>
+156	antarctic good end part 6\textlines	<color=-6291456>Jim:</color><color=-1> Oh, you want another go at me? Haha! Let's see what you've got!</color>	<color=-6291456>吉姆：</color><color=-1>哟，还想再跟我过一招？哈哈！让我看看你有什么本事！</color>
+157	antarctic good end part 7\textlines	<color=-6291456>Aban:</color><color=-1> YOU'RE IN FOR IT NOW!!</color>	<color=-6291456>阿班：</color><color=-1>你完蛋了！！</color>
+158	antarctic good end part 7\textlines	<color=-6291456>???:</color><color=-1> KWEE!!</color>	<color=-6291456>？？？：</color><color=-1>叽——！！</color>
+159	antarctic good end part 7\textlines	<color=-6291456>Jim:</color><color=-1> Penguin!?</color>	<color=-6291456>吉姆：</color><color=-1>企鹅！？</color>
+160	antarctic good end part 8\textlines	<color=-6291456>Jim:</color><color=-1> How'd you get in there? Still a loyal servant, I see!</color>	<color=-6291456>吉姆：</color><color=-1>你怎么钻进去的？看来还是我忠心的小跟班啊！</color>
+161	antarctic good end part 8\textlines	<color=-1>Maybe this bird and I can retire in peace!</color>	<color=-1>也许我和这小家伙可以安安稳稳地退休喽！</color>
+162	antarctic good end part 8\textlines	<color=-6291456>Aban:</color><color=-1> Oh, shut up. Penguins, penguins, penguins!</color>	<color=-6291456>阿班：</color><color=-1>闭嘴吧。企鹅，企鹅，又是企鹅！</color>
+163	antarctic good end part 8\textlines	<color=-6291456>Aban:</color><color=-1> Even when I finally get the upper hand, some stupid penguin shows up out of nowhere to save your ass! Why that little--</color>	<color=-6291456>阿班：</color><color=-1>好不容易我才占了上风，一只蠢企鹅就从天而降救了你的狗命！那只小——</color>
+164	antarctic good end part 8\textlines	<color=-6291456>Tina:</color><color=-1> Hahaha! Oh Aban, you sound just like Dad! You two are so alike, I'll never understand why you're always fighting.</color>	<color=-6291456>蒂娜：</color><color=-1>哈哈哈！阿班啊，你说话简直跟老爸一模一样！你们俩明明像成这样，我真搞不懂为什么老是吵架。</color>
+165	antarctic good end part 8\textlines	<color=-6291456>Tina:</color><color=-1> If you ask me, you really should go on a journey together!</color>	<color=-6291456>蒂娜：</color><color=-1>要我说，你们真该结伴去冒险！</color>
+166	antarctic good end part 8\textlines	<color=-6291456>Aban:</color><color=-1> Ughh... No way, he really burns me up!</color>	<color=-6291456>阿班：</color><color=-1>呃……才不要，他真让我火大！</color>
+167	antarctic good end part 8\textlines	<color=-6291456>Jim:</color><color=-1> Haha, don't make such a fuss, son. Penguin can come along with us too, right?</color>	<color=-6291456>吉姆：</color><color=-1>哈哈，别这么大惊小怪，儿子。小企鹅也能跟咱们一起去，对吧？</color>
+168	antarctic good end part 8\textlines	<color=-6291456>Penguin:</color><color=-1> Kwee!</color>	<color=-6291456>企鹅：</color><color=-1>叽！</color>
+169	antarctic good end part 9\textlines	<color=-6291456>Jim:</color><color=-1> So, my idiot son.</color>	<color=-6291456>吉姆：</color><color=-1>那么，我的傻儿子。</color>
+170	antarctic good end part 9\textlines	<color=-6291456>Aban:</color><color=-1> --Hm!?</color>	<color=-6291456>阿班：</color><color=-1>——嗯！？</color>
+171	antarctic good end part 9\textlines	<color=-6291456>Jim:</color><color=-1> Did you manage to find the 'Treasure Island'?</color>	<color=-6291456>吉姆：</color><color=-1>你找到那座“金银岛”了吗？</color>
+172	antarctic good end part 9\textlines	<color=-6291456>Aban:</color><color=-1> ....</color>	<color=-6291456>阿班：</color><color=-1>……</color>
+173	antarctic good end part 9\textlines	<color=-6291456>Aban:</color><color=-1> Ah... </color>	<color=-6291456>阿班：</color><color=-1>啊……</color>
+174	antarctic good end part 9\textlines	<color=-1>No.</color>	<color=-1>没有。</color>
+175	antarctic good end part 9\textlines	<color=-6291456>Aban:</color><color=-1> ...Not yet.</color>	<color=-6291456>阿班：</color><color=-1>……还没。</color>
+176	antarctic good end part 9\textlines	<color=-6291456>Jim:</color><color=-1> I see...</color>	<color=-6291456>吉姆：</color><color=-1>这样啊……</color>
+177	antarctic good end part 9\textlines	<color=-6291456>Jim:</color><color=-1> Neither have I, son.</color>	<color=-6291456>吉姆：</color><color=-1>我也没找到，儿子。</color>
+178	antarctic good end part 9\textlines	<color=-6291456>Jim:</color><color=-1> Take care out there!</color>	<color=-6291456>吉姆：</color><color=-1>在外头多保重！</color>
+179	antarctic good end part 9\textlines	<color=-6291456>Aban:</color><color=-1> You too, Dad.</color>	<color=-6291456>阿班：</color><color=-1>你也是，老爸。</color>
+180	antarctic good end\textlines	<color=-16777216>No way out...</color>	<color=-16777216>走投无路了……</color>
+181	antarctic good end\textlines	<color=-16777216>I guess this is the end for me.</color>	<color=-16777216>看来我要交代在这儿了。</color>
+182	antarctic opening part 2\textlines	<color=-6291456>Tina:</color><color=-1> Ed, the car please. Oh, Silver! Don't run, you'll fall and hurt yourself!</color>	<color=-6291456>蒂娜：</color><color=-1>埃德，麻烦把车开来。哎呀，西尔弗！别跑，会摔倒受伤的！</color>
+183	antarctic opening part 2\textlines	<color=-1>...Hmm?</color>	<color=-1>……嗯？</color>
+184	antarctic opening part 2\textlines	<color=-6291456>Tina:</color><color=-1> Aban, what's the matter?</color>	<color=-6291456>蒂娜：</color><color=-1>阿班，你怎么了？</color>
+185	antarctic opening part 2\textlines	<color=-6291456>Aban:</color><color=-1> Thanks for everything, Sis.</color>	<color=-6291456>阿班：</color><color=-1>姐，这些日子多谢你照顾了。</color>
+186	antarctic opening part 2\textlines	<color=-6291456>Aban:</color><color=-1> I'm gonna get going.</color>	<color=-6291456>阿班：</color><color=-1>我该走了。</color>
+187	antarctic opening part 2\textlines	<color=-6291456>Tina:</color><color=-1> You're leaving? You're more than welcome to stay longer.</color>	<color=-6291456>蒂娜：</color><color=-1>你要走了？你再多住一阵子也完全没问题啊。</color>
+188	antarctic opening part 2\textlines	<color=-6291456>Tina:</color><color=-1> Silver would like that too, you know?</color>	<color=-6291456>蒂娜：</color><color=-1>西尔弗也会高兴的，你知道吗？</color>
+189	antarctic opening part 2\textlines	<color=-6291456>Aban:</color><color=-1> Sorry, buddy, but I have to get a move on. \nTell you what, next time I'll teach you how to use my throwing knives, alright?</color>	<color=-6291456>阿班：</color><color=-1>抱歉啦，小家伙，可我必须得走了。\n这样吧，下次我教你玩飞刀，好不好？</color>
+190	antarctic opening part 2\textlines	<color=-6291456>Aban:</color><color=-1> Tina, I'll leave this with you.</color>	<color=-6291456>阿班：</color><color=-1>蒂娜，这个就交给你了。</color>
+191	antarctic opening part 2\textlines	<color=-6291456>Tina:</color><color=-1> Is this...?</color>	<color=-6291456>蒂娜：</color><color=-1>这是……？</color>
+192	antarctic opening part 2\textlines	<color=-6291456>Aban:</color><color=-1> Put it in a corner of the museum or something.</color>	<color=-6291456>阿班：</color><color=-1>随便放博物馆哪个角落吧。</color>
+193	antarctic opening part 2\textlines	<color=-6291456>Tina:</color><color=-1> This is the Key of Ukampa, isn't it?</color>	<color=-6291456>蒂娜：</color><color=-1>这是乌坎帕之钥，对吧？</color>
+194	antarctic opening part 2\textlines	<color=-6291456>Ed:</color><color=-1> Tina, the car is ready.</color>	<color=-6291456>埃德：</color><color=-1>蒂娜，车准备好了。</color>
+195	antarctic opening part 2\textlines	<color=-1>Oh, hello Aban-- going somewhere?</color>	<color=-1>哦，你好啊阿班——要出门？</color>
+196	antarctic opening part 2\textlines	<color=-6291456>Aban:</color><color=-1> See ya, Edward. Hope my stay wasn't too much of a bother. Take care of my Sis.</color>	<color=-6291456>阿班：</color><color=-1>回头见，爱德华。希望我在这儿没给你添太多麻烦。帮我照顾好我姐。</color>
+197	antarctic opening part 2\textlines	<color=-6291456>Aban:</color><color=-1> Silver, keep up your studies. You'll be all grown up before I know it.</color>	<color=-6291456>阿班：</color><color=-1>西尔弗，好好学习。一转眼，你就要长成大人了。</color>
+198	antarctic opening part 2\textlines	<color=-6291456>Tina:</color><color=-1> Aban-- where are you off to this time?</color>	<color=-6291456>蒂娜：</color><color=-1>阿班——这次你又要去哪儿？</color>
+199	antarctic opening part 2\textlines	<color=-6291456>Aban:</color><color=-1> I have a feeling the old man hasn't kicked the bucket just yet.. and this could be my last chance to give him what he deserves.</color>	<color=-6291456>阿班：</color><color=-1>我总觉得老头子还没翘辫子……而这可能是我最后一次好好教训他的机会。</color>
+200	antarctic opening part 2\textlines	<color=-6291456>Aban:</color><color=-1> I'm going to search for our idiot father...</color>	<color=-6291456>阿班：</color><color=-1>我要去找我们那个笨蛋老爸……</color>
+201	antarctic opening part 2\textlines	<color=-6291456>Aban:</color><color=-1> ...in the Antarctic.</color>	<color=-6291456>阿班：</color><color=-1>……去南极找。</color>
+202	antarctic opening\textlines	<color=-6291456>Aban:</color><color=-1> ...Huh?</color>	<color=-6291456>阿班：</color><color=-1>……嗯？</color>
+203	antarctic opening\textlines	<color=-1>What's this?</color>	<color=-1>这是什么？</color>
+204	antarctic opening\textlines	<color=-6291456>Aban:</color><color=-1> ....</color>	<color=-6291456>阿班：</color><color=-1>……</color>
+205	antarctic opening\textlines	<color=-6291456>Aban:</color><color=-1> I can't believe it... You got me again, old man.</color>	<color=-6291456>阿班：</color><color=-1>真不敢相信……你又耍了我一次，老头子。</color>
+206	antarctic opening\textlines	"<color=-6291456>Jim:</color><color=-1> ""So you've made it out alive, have you? Surprising, but I'm proud that my idiot son could even survive the depths of those ruins.  This is a little gift for your efforts.""</color>"	<color=-6291456>吉姆：</color><color=-1>“哟，你居然活着出来了？真是难得。不过我这个傻儿子居然能从遗迹深处活着爬出来，我还挺骄傲的。这是犒劳你的小礼物。”</color>
+207	antarctic opening\textlines	"<color=-1>""I may have mentioned that I nearly died fifteen times in that dungeon... but I never said that I gave up!""</color>"	<color=-1>“我好像说过，我在那座地牢里差点死了十五回……可我从没说过我放弃了啊！”</color>
+208	antarctic opening\textlines	"<color=-1>""I bet you thought you'd finally beaten me by clearing those ruins. Well, sorry to rain on your parade, but you haven't trumped me yet, dummy! Haha!""</color>"	<color=-1>“我猜你打通遗迹之后，以为自己总算赢过我了。很抱歉扫了你的兴，可你还没赢过我呢，笨蛋！哈哈！”</color>
+209	antarctic opening\textlines	"<color=-1>""Anyway, if you really think you're man enough to best your legendary father, you'd better try again!</color>"	<color=-1>“总之，你要是真觉得自己有本事胜过你这位传奇老爸，那就再放马过来吧！</color>
+210	antarctic opening\textlines	"<color=-1>With love.. Dad""</color>"	<color=-1>——爱你的……老爸”</color>
+211	antarctic opening\textlines	<color=-6291456>Aban:</color><color=-1> ...damn you, Dad...</color>	<color=-6291456>阿班：</color><color=-1>……可恶，老爸……</color>
+212	antarctic opening\textlines	<color=-1>Damn!</color>	<color=-1>可恶！</color>

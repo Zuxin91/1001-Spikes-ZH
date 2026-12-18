@@ -1,0 +1,100 @@
+id	category	english	chinese	notes
+L001	level_name	Cliff of No Way Back		关卡名称（地图/关卡选择）
+L002	level_name	Hallow pass		关卡名称（地图/关卡选择）
+L003	level_name	The easy way in		关卡名称（地图/关卡选择）
+L004	level_name	I hate scorpions		关卡名称（地图/关卡选择）
+L005	level_name	Hontoko Gully		关卡名称（地图/关卡选择）
+L006	level_name	Bridge to Ukampa		关卡名称（地图/关卡选择）
+L007	level_name	Rush into the ruin		关卡名称（地图/关卡选择）
+L008	level_name	Scorpion's nest		关卡名称（地图/关卡选择）
+L009	level_name	Blocked path		关卡名称（地图/关卡选择）
+L010	level_name	Sinking suspicions		关卡名称（地图/关卡选择）
+L011	level_name	Flaming corridors		关卡名称（地图/关卡选择）
+L012	level_name	Xolo Exit		关卡名称（地图/关卡选择）
+L013	level_name	Hall of Platforms		关卡名称（地图/关卡选择）
+L014	level_name	Ukampa Vertex		关卡名称（地图/关卡选择）
+L015	level_name	Go Left		关卡名称（地图/关卡选择）
+L016	level_name	Boulder Dash		关卡名称（地图/关卡选择）
+L017	level_name	Cocibolca Cascade		关卡名称（地图/关卡选择）
+L018	level_name	The Smelting Pool!		关卡名称（地图/关卡选择）
+L019	level_name	Leap of Faith		关卡名称（地图/关卡选择）
+L020	level_name	Dangerous Exit		关卡名称（地图/关卡选择）
+L021	level_name	The vines are safe		关卡名称（地图/关卡选择）
+L022	level_name	Crossfire		关卡名称（地图/关卡选择）
+L023	level_name	Mombacho Path		关卡名称（地图/关卡选择）
+L024	level_name	Outer walls		关卡名称（地图/关卡选择）
+L025	level_name	Booty Traps		关卡名称（地图/关卡选择）
+L026	level_name	Eye see you		关卡名称（地图/关卡选择）
+L027	level_name	Manubajel		关卡名称（地图/关卡选择）
+L028	level_name	Too easy		关卡名称（地图/关卡选择）
+L029	level_name	Mitanga Annex		关卡名称（地图/关卡选择）
+L030	level_name	Path to Pingping		关卡名称（地图/关卡选择）
+L031	level_name	Room of Poko-Mam		关卡名称（地图/关卡选择）
+L032	level_name	Final Trial		关卡名称（地图/关卡选择）
+L033	level_name	The Rich Stuff		关卡名称（地图/关卡选择）
+L034	level_name	The Way Out		关卡名称（地图/关卡选择）
+L035	level_name	This space intentionally left blank		关卡名称（地图/关卡选择）
+L036	level_name	Port Lockroy		关卡名称（地图/关卡选择）
+L037	level_name	Adelaide Island		关卡名称（地图/关卡选择）
+L038	level_name	Palmer		关卡名称（地图/关卡选择）
+L039	level_name	Rothera		关卡名称（地图/关卡选择）
+L040	level_name	Thurston		关卡名称（地图/关卡选择）
+L041	level_name	George VI Sound		关卡名称（地图/关卡选择）
+L042	level_name	Mt Stephenson		关卡名称（地图/关卡选择）
+L043	level_name	Bellinghausen		关卡名称（地图/关卡选择）
+L044	level_name	Moon Jelly		关卡名称（地图/关卡选择）
+L045	level_name	Amundsen		关卡名称（地图/关卡选择）
+L046	level_name	Getz		关卡名称（地图/关卡选择）
+L047	level_name	Entrance to Erebus		关卡名称（地图/关卡选择）
+L048	level_name	Scott Coast		关卡名称（地图/关卡选择）
+L049	level_name	McMurdo		关卡名称（地图/关卡选择）
+L050	level_name	Ross Ice Shelf		关卡名称（地图/关卡选择）
+L051	level_name	Mawson Peninsula		关卡名称（地图/关卡选择）
+L052	level_name	Beneath Vostok		关卡名称（地图/关卡选择）
+L053	level_name	Empty Corridor		关卡名称（地图/关卡选择）
+L054	level_name	Cape Adare		关卡名称（地图/关卡选择）
+L055	level_name	Dumont d'Urville		关卡名称（地图/关卡选择）
+L056	level_name	Concordia		关卡名称（地图/关卡选择）
+L057	level_name	Vostok		关卡名称（地图/关卡选择）
+L058	level_name	Amery Ice Shelf		关卡名称（地图/关卡选择）
+L059	level_name	Valkyrjedomen		关卡名称（地图/关卡选择）
+L060	level_name	Jokulkyrkja		关卡名称（地图/关卡选择）
+L061	level_name	Jutulstraumen		关卡名称（地图/关卡选择）
+L062	world_label	World 2		世界标签
+L063	world_label	World 3		世界标签
+L064	world_label	World 4		世界标签
+L065	world_label	World 5		世界标签
+L066	tutorial	Press [LEFT] or [RIGHT] to move.\nPress [DOWN] to crouch.		关卡内教学/对话；保留 [TAG] 与 \n
+L067	tutorial	Press [SMALL JUMP] to Jump\nAttack with [SHOOT 1]\nand use [LARGE JUMP] for High Jump		关卡内教学/对话；保留 [TAG] 与 \n
+L068	tutorial	My friends are kind of shy,\npress [UP] to talk to them. Stick\naround, they may have a lot to say.		关卡内教学/对话；保留 [TAG] 与 \n
+L069	tutorial	Press [LARGE JUMP] to jump high		关卡内教学/对话；保留 [TAG] 与 \n
+L070	tutorial	Clear two blocks\nwith the High Jump.		关卡内教学/对话；保留 [TAG] 与 \n
+L071	tutorial	Just out of reach,\nthose 'Golden Skulls'		关卡内教学/对话；保留 [TAG] 与 \n
+L072	tutorial	It's supposed to be good if\nyou have a lot of those		关卡内教学/对话；保留 [TAG] 与 \n
+L073	tutorial	But, don't kill\nyourself for them.		关卡内教学/对话；保留 [TAG] 与 \n
+L074	tutorial	Yeah, better to move on if\nyou can't get those skulls.		关卡内教学/对话；保留 [TAG] 与 \n
+L075	tutorial	You can try again anytime from\nthe stage select later on.		关卡内教学/对话；保留 [TAG] 与 \n
+L076	tutorial	Check out those\nold moving platforms		关卡内教学/对话；保留 [TAG] 与 \n
+L077	tutorial	It looks like\nthey're water powered.		关卡内教学/对话；保留 [TAG] 与 \n
+L078	tutorial	If you're stuck, open the\nmenu with [PAUSE] and RETRY.		关卡内教学/对话；保留 [TAG] 与 \n
+L079	tutorial	You can also GIVE UP\nand SKIP the STAGE		关卡内教学/对话；保留 [TAG] 与 \n
+L080	tutorial	But I wouldn't do it too much,\nit's a mouse's intuition.		关卡内教学/对话；保留 [TAG] 与 \n
+L081	tutorial	The elder spoke about\na time with no 'check-points'.		关卡内教学/对话；保留 [TAG] 与 \n
+L082	tutorial	He said the harder the\njourney, the greater\nthe joy of success.		关卡内教学/对话；保留 [TAG] 与 \n
+L083	tutorial	Apparently that used to be\nthe way it was, whatever...\nno check points here.		关卡内教学/对话；保留 [TAG] 与 \n
+L084	tutorial	Through that door is Ukampa\nruins, are you ready?		关卡内教学/对话；保留 [TAG] 与 \n
+L085	tutorial	Last chance to go home, otherwise\nprepare yourself for a world of pain!		关卡内教学/对话；保留 [TAG] 与 \n
+L086	ending	Having failed to complete all the trials inside the Antarctic, %s was never heard from again...		南极失败结局；保留 %s
+L087	ending	Having failed to complete all the trials inside the Ukampa temple, %s was never heard from again...		乌坎帕失败结局；保留 %s
+L088	ending	%s had seen many great adventures, but ultimately was met with death\n                    \n\nOr was she...		失落关卡失败文本（女性）；保留 %s 与换行/空白
+L089	ending	%s had seen many great adventures, but ultimately was met with death\n                    \n\nOr was he...		失落关卡失败文本（男性）；保留 %s 与换行/空白
+L090	ending	Despite the adventurers best efforts, The Lost Levels proved too much a challenge. Perhaps one day they will return to find the treasures within.		失落关卡失败文本（无角色名）
+L091	ending	Despite her best efforts, The Lost Levels proved too much a challenge for %s. Perhaps one day she will return to find the treasures within.		失落关卡失败文本（女性）；保留 %s
+L092	ending	Despite his best efforts, The Lost Levels proved too much a challenge for %s. Perhaps one day he will return to find the treasures within.		失落关卡失败文本（男性）；保留 %s
+L093	ending	You Gatta Lost Artifact!\n[The Key of Beggar]		丢失神器提示；保留换行与方括号
+L094	ending	You Gatta Lost Artifact!\n[The Key of Peddler]		丢失神器提示；保留换行与方括号
+L095	ending	You Gatta Lost Artifact!\n[The Key of Fair Lady]		丢失神器提示；保留换行与方括号
+L096	ending	You Gatta Lost Artifact!\n[The Key of Soverign]		丢失神器提示；保留换行与方括号
+L097	ending	You Gatta Lost Artifact!\n[The Key of Ukampa]		丢失神器提示；保留换行与方括号
+L098	ending	You Gatta Lost Artifact!\n[The Key of Serpentis]		丢失神器提示；保留换行与方括号
+L099	ending	[Jim's Keepsake]\nYou Find a Jim's Backpack...		吉姆的背包提示；保留换行与方括号

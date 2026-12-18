@@ -1,0 +1,9 @@
+Text=<color=-6291456>吉姆：</color><color=-1>你怎么钻进去的？看来还是\n我忠心的小跟班啊！</color>;BoxWidth=268;BoxPositionX=30;BoxPositionY=126;FrameStart=510;FrameEnd=980;AdvanceDelay=2;ButtonAdvance=0;SkipToEnd=1
+Text=<color=-1>也许我和这小家伙可以安安稳稳地\n退休喽！</color>;BoxWidth=260;BoxPositionX=30;BoxPositionY=145;FrameStart=720;FrameEnd=980;AdvanceDelay=2;ButtonAdvance=0;SkipToEnd=1
+Text=<color=-6291456>阿班：</color><color=-1>闭嘴吧。企鹅，企鹅，又是企鹅\n！</color>;BoxWidth=300;BoxPositionX=30;BoxPositionY=126;FrameStart=1020;FrameEnd=1300;AdvanceDelay=2;ButtonAdvance=0;SkipToEnd=1
+Text=<color=-6291456>阿班：</color><color=-1>好不容易我才占了上风，一\n只蠢企鹅就从天而降救了你的狗命\n！那只小——</color>;BoxWidth=260;BoxPositionX=30;BoxPositionY=126;FrameStart=1380;FrameEnd=1780;AdvanceDelay=2;ButtonAdvance=0;SkipToEnd=1
+Text=<color=-6291456>蒂娜：</color><color=-1>哈哈哈！阿班啊，你说话简\n直跟老爸一模一样！你们俩明明像\n成这样，我真搞不懂为什么老是吵\n架。</color>;BoxWidth=260;BoxPositionX=30;BoxPositionY=126;FrameStart=1880;FrameEnd=2240;AdvanceDelay=2;ButtonAdvance=0;SkipToEnd=1
+Text=<color=-6291456>蒂娜：</color><color=-1>要我说，你们真该结伴去冒\n险！</color>;BoxWidth=260;BoxPositionX=30;BoxPositionY=126;FrameStart=2260;FrameEnd=2540;AdvanceDelay=2;ButtonAdvance=0;SkipToEnd=1
+Text=<color=-6291456>阿班：</color><color=-1>呃……才不要，他真让我火\n大！</color>;BoxWidth=260;BoxPositionX=30;BoxPositionY=126;FrameStart=2660;FrameEnd=2940;AdvanceDelay=2;ButtonAdvance=0;SkipToEnd=1
+Text=<color=-6291456>吉姆：</color><color=-1>哈哈，别这么大惊小怪，儿\n子。小企鹅也能跟咱们一起去，对\n吧？</color>;BoxWidth=260;BoxPositionX=30;BoxPositionY=126;FrameStart=3080;FrameEnd=3620;AdvanceDelay=2;ButtonAdvance=0;SkipToEnd=1
+Text=<color=-6291456>企鹅：</color><color=-1>叽！</color>;BoxWidth=260;BoxPositionX=30;BoxPositionY=152;FrameStart=3300;FrameEnd=3620;AdvanceDelay=2;ButtonAdvance=0;SkipToEnd=1

@@ -1,0 +1,4 @@
+Text=<color=-1>历经千辛万苦，卡莉终于闯过了\n乌坎帕遗迹的重重考验。</color>;BoxWidth=250;BoxPositionX=35;BoxPositionY=135;FrameStart=240;FrameEnd=580;AdvanceDelay=2;ButtonAdvance=0;SkipToEnd=1
+Text=<color=-1>她偶然撞见一扇散发着纯粹邪恶\n气息的不祥之门。</color>;BoxWidth=250;BoxPositionX=35;BoxPositionY=135;FrameStart=620;FrameEnd=960;AdvanceDelay=2;ButtonAdvance=0;SkipToEnd=1
+Text=<color=-1>她的冒险，难道只是为门后之物\n而设的一场试炼吗？</color>;BoxWidth=250;BoxPositionX=35;BoxPositionY=135;FrameStart=1000;FrameEnd=1360;AdvanceDelay=2;ButtonAdvance=0;SkipToEnd=1
+Text=<color=-1>当她穿过那扇门时，一阵黑风\n吹过了卡莉的身体……</color>;BoxWidth=240;BoxPositionX=45;BoxPositionY=80;FrameStart=1560;FrameEnd=1960;AdvanceDelay=2;ButtonAdvance=0;SkipToEnd=1

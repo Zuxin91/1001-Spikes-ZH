@@ -1,0 +1,4 @@
+Text=<color=-1>妮克斯站在一扇散发着独特能量的\n门前。</color>;BoxWidth=270;BoxPositionX=35;BoxPositionY=135;FrameStart=80;FrameEnd=300;AdvanceDelay=2;ButtonAdvance=0;SkipToEnd=1
+Text=<color=-1>这种感觉她以前有过——就在她第\n一次穿过传送门来到乌坎帕的时候\n。</color>;BoxWidth=270;BoxPositionX=35;BoxPositionY=135;FrameStart=320;FrameEnd=620;AdvanceDelay=2;ButtonAdvance=0;SkipToEnd=1
+Text=<color=-1>她主动跨过了那扇门</color>;BoxWidth=270;BoxPositionX=40;BoxPositionY=80;FrameStart=720;FrameEnd=980;AdvanceDelay=2;ButtonAdvance=0;SkipToEnd=1
+Text=<color=-1>转眼间，她便回到了自己原本的旅\n途。</color>;BoxWidth=270;BoxPositionX=35;BoxPositionY=140;FrameStart=1080;FrameEnd=1440;AdvanceDelay=2;ButtonAdvance=0;SkipToEnd=1

@@ -1,0 +1,159 @@
+id	category	english	chinese	notes
+C001	menu	GAME START		主菜单选项
+C002	menu	OPTIONS		主菜单选项
+C003	menu	EXIT		主菜单选项
+C004	menu	# and $ 1985-2014 Nicalis, Inc.		主菜单版权行
+C005	menu	Licensed by 8bits fanatics		主菜单版权行
+C006	menu	FILE SELECT		文件选择标题
+C007	menu	NEW GAME		文件槽
+C008	menu	PLAY TIME		文件槽
+C009	menu	SKULL		文件槽统计标签
+C010	menu	CORRUPT DATA		文件槽状态
+C011	menu	DELETE FILE		文件槽
+C012	prompt	Are you sure you want\nto delete this game?\n[MENU ACCEPT] YES  [MENU BACK] NO		删除存档确认；保留 [MENU ACCEPT] / [MENU BACK] 标签
+C013	menu	MODE SELECT		模式选择标题
+C014	menu	STORY MODE		模式
+C015	menu	ARCADE MODES		模式分类
+C016	menu	EXTRA		模式分类
+C017	menu	1001 SPIKES		模式
+C018	menu	The Golden Vase		模式
+C019	menu	Tower of Nannar		模式
+C020	menu	The Lost Levels		模式
+C021	menu	Conseil's Duty Free		模式
+C022	menu	Cutscene Theatre		模式 / 商店物品名（同一字符串）
+C023	menu	GAME OPTIONS		选项标题
+C024	option	MUSIC VOLUME		选项标签
+C025	option	SFX VOLUME		选项标签
+C026	option	SPEEDRUN TIMER		选项标签
+C027	option	FULLSCREEN MODE		选项标签
+C028	option	RESET TO DEFAULTS		选项标签
+C029	option	min		音量极点，注意原文为小写 min
+C030	option	max		音量极点，注意原文为小写 max
+C031	option	ON		开关值
+C032	option	OFF		开关值
+C033	prompt	[LEFT] [RIGHT] ADJUST SETTING		选项提示；保留 [LEFT] [RIGHT] 标签
+C034	prompt	Reset all game options and\nconnected controller configurations?\n[MENU ACCEPT] YES  [MENU BACK] NO		重置确认；保留换行与 [MENU ACCEPT] / [MENU BACK] 标签
+C035	menu	BUTTON ASSIGN		按键设置标题
+C036	button	Menu Back		按键功能名
+C037	button	Menu OK		按键功能名
+C038	button	Pause		按键功能名
+C039	button	Menu Alt		按键功能名
+C040	button	Large Jump		按键功能名
+C041	button	Small Jump		按键功能名
+C042	tag	[DOWN]		按键提示标签（保持方括号）
+C043	tag	[UP]		按键提示标签（保持方括号）
+C044	tag	[RIGHT]		按键提示标签（保持方括号）
+C045	tag	[LEFT]		按键提示标签（保持方括号）
+C046	tag	[SHOOT]		按键提示标签（保持方括号）
+C047	tag	[LARGE JUMP]		按键提示标签（保持方括号）
+C048	tag	[SMALL JUMP]		按键提示标签（保持方括号）
+C049	format	Press new button for %s...		按键设置提示；%s 为按键动作名，保留 %s
+C050	prompt	[MENU ACCEPT] ASSIGN  [MENU SPECIAL] CLEAR  [MENU BACK] BACK		按键设置提示；保留 [MENU ACCEPT] / [MENU SPECIAL] / [MENU BACK] 标签
+C051	button	Attack		按键功能名
+C052	button	Left		按键功能名
+C053	button	Right		按键功能名
+C054	button	Up		按键功能名
+C055	button	Down		按键功能名
+C056	button	Next char		按键功能名
+C057	button	Prev char		按键功能名
+C058	tag	[PAUSE]		保持方括号
+C059	menu	CUTSCENE THEATRE		过场剧院标题
+C060	tag	[PREV CHARACTER]		保持方括号
+C061	tag	[NEXT CHARACTER]		保持方括号
+C062	label	???		未知角色占位符
+C063	label	Enter Description Here		过场剧院空描述占位符
+C064	prompt	[MENU ACCEPT] PLAY  [MENU BACK] EXIT		过场播放提示；保留 [MENU ACCEPT] / [MENU BACK] 标签
+C065	label	Locked		过场剧院锁定状态
+C066	label	Change		地图/切换提示
+C067	label	SKIP		地图/切换提示
+C068	label	PLAY		地图/切换提示
+C069	label	DEAD		地图/切换提示
+C070	prompt	[DOWN] Go To Antarctic		地图切换提示；保留 [DOWN] 标签
+C071	prompt	[UP] Go To Ukampa		地图切换提示；保留 [UP] 标签
+C072	tag	[MENU SPECIAL]		保持方括号
+C073	menu	CHARACTER SELECT		角色选择标题
+C074	label	PLEASE		联机准备界面
+C075	label	WAIT		联机准备界面
+C076	label	PRESS		联机准备界面
+C077	label	START		联机准备界面
+C078	format	GAME STARTING IN %d...		联机倒计时；保留 %d 与省略号
+C079	label	Reconnect		联机
+C080	label	Controller		联机
+C081	label	Keyboard		按键设置中的设备类型
+C082	prompt	[MENU ACCEPT] ACCEPT  [MENU BACK] BACK		保留 [MENU ACCEPT] / [MENU BACK] 标签
+C083	prompt	[MENU ACCEPT] READY  [MENU BACK] BACK		保留 [MENU ACCEPT] / [MENU BACK] 标签
+C084	prompt	[MENU SPECIAL] CHANGE COLOR		保留 [MENU SPECIAL] 标签
+C085	menu	STAGE SELECT		关卡选择标题
+C086	prompt	[MENU ACCEPT] START GAME		保留 [MENU ACCEPT] 标签
+C087	label	GIGANTE		塔模式地图 Boss 名，音译
+C088	label	HASIS		塔模式地图 Boss 名，音译
+C089	label	TOWER OF GIGANTE		塔模式地图标题
+C090	label	TOWER OF HASIS		塔模式地图标题
+C091	format	FLOOR %d		楼层；保留 %d
+C092	format	LEVEL %d-%d		关卡编号；保留 %d-%d
+C093	label	UP & SKIP STAGE		塔模式提示
+C094	label	GIVE UP & SKIP STAGE		塔模式提示
+C095	label	STAGE		成绩界面
+C096	label	BEST TIME		成绩界面
+C097	label	HI-SCORE		成绩界面
+C098	label	RESULTS		成绩界面
+C099	label	LOSE		成绩界面
+C100	label	DRAW		成绩界面
+C101	label	WIN		成绩界面
+C102	hud	TIME		HUD 计时标签
+C103	hud	HURRY UP		HUD 提示
+C104	hud	TIME UP		HUD 提示
+C105	prompt	PRESS [MENU ACCEPT]		保留 [MENU ACCEPT] 标签
+C106	prompt	PRESS [PAUSE]		保留 [PAUSE] 标签
+C107	prompt	[MENU ACCEPT] CONTINUE		过场提示；保留 [MENU ACCEPT] 标签
+C108	prompt	Press [PAUSE]		过场提示；保留 [PAUSE] 标签
+C109	prompt	To Skip		过场提示
+C110	message	YOU ARE DEAD!		死亡提示
+C111	message	YOU ARE BOTH DEAD!		双人死亡提示
+C112	message	YOU ARE ALL DEAD!		多人死亡提示
+C113	hud	Key Collected		钥匙获得提示
+C114	hud	Antarctic Key Collected		钥匙获得提示
+C115	hud	Serpent Key Collected		钥匙获得提示
+C116	hud	AutoSave		自动存档提示
+C117	hud	DEAD!		死亡提示
+C118	hud	Stage Cleared		过关提示
+C119	hud	Key Acquired		获得钥匙提示
+C120	unlock	Color Change Unlocked		解锁通知；建议“已解锁：……”
+C121	unlock	Tower of Nannar Mode Unlocked		解锁通知；建议“已解锁：……”
+C122	unlock	Commander Video Unlocked		解锁通知；建议“已解锁：……”
+C123	unlock	Lost Levels Mode Unlocked		解锁通知；建议“已解锁：……”
+C124	unlock	Conseil's Duty Free Unlocked		解锁通知；建议“已解锁：……”
+C125	unlock	Sugimoto Unlocked		解锁通知；建议“已解锁：……”
+C126	unlock	Juni Unlocked		解锁通知；建议“已解锁：……”
+C127	unlock	President Thompson Unlocked		解锁通知；建议“已解锁：……”
+C128	unlock	Zombie Unlocked		解锁通知；建议“已解锁：……”
+C129	unlock	El Testigo Unlocked		解锁通知；建议“已解锁：……”
+C130	unlock	Nyx Unlocked		解锁通知；建议“已解锁：……”
+C131	unlock	Curly Unlocked		解锁通知；建议“已解锁：……”
+C132	unlock	Antarctica Unlocked		解锁通知；建议“已解锁：……”
+C133	unlock	Antarctic Aban Unlocked		解锁通知；建议“已解锁：……”
+C134	unlock	Tina Hawkins Unlocked		解锁通知；建议“已解锁：……”
+C135	unlock	Antarctica Unlocked For All Characters		解锁通知；建议“已解锁：……”
+C136	unlock	Jim Hawkins Unlocked		解锁通知；建议“已解锁：……”
+C137	menu	CONSEIL'S DUTY FREE		商店标题
+C138	dialog	Hey Mr. Aban! This is my special market. May I help you?		商店老板开场白
+C139	prompt	[MENU ACCEPT] BUY  [MENU BACK] EXIT		商店操作提示；保留 [MENU ACCEPT] / [MENU BACK] 标签
+C140	format	Find %d golden skulls to unlock this item for purchase.		商店解锁条件；保留 %d
+C141	dialog	Not enough coin, come back when you have more money.		商店对话
+C142	format	Purchase '%s' for %d?\n[MENU ACCEPT] YES  [MENU BACK] NO		购买确认；保留 %s、%d、换行与 [MENU ACCEPT] / [MENU BACK] 标签
+C143	label	SOLD OUT		商店状态
+C144	label	Talk		商店角色动作/状态（如未显示可保留）
+C145	label	Wait		商店角色动作/状态（如未显示可保留）
+C146	label	Blink		商店角色动作/状态（如未显示可保留）
+C147	menu	PAUSE		暂停标题
+C148	menu	RESUME GAME		暂停菜单
+C149	menu	RETRY STAGE		暂停菜单
+C150	menu	SKIP STAGE		暂停菜单
+C151	menu	WORLD MAP		暂停菜单
+C152	menu	END STAGE		暂停菜单
+C153	menu	DROP OUT		暂停菜单
+C154	menu	EXIT GAME		暂停菜单
+C155	menu	MUSIC BOX		音乐盒标题
+C156	prompt	[MENU ACCEPT] PLAY  [MENU SPECIAL] STOP  [MENU BACK] EXIT		音乐盒提示；保留 [MENU ACCEPT] / [MENU SPECIAL] / [MENU BACK] 标签
+C157	message	GAME OVER		游戏结束
+C158	message	Could not save file!\n\nThere may not be\nenough available space.		存档失败提示；保留换行

@@ -1,0 +1,159 @@
+id	category	english	chinese	notes
+C001	menu	GAME START	开始游戏	主菜单选项
+C002	menu	OPTIONS	选项	主菜单选项
+C003	menu	EXIT	退出	主菜单选项
+C004	menu	# and $ 1985-2014 Nicalis, Inc.	# 与 $ 1985-2014 Nicalis, Inc.	主菜单版权行
+C005	menu	Licensed by 8bits fanatics	由 8bits fanatics 授权	主菜单版权行
+C006	menu	FILE SELECT	存档选择	文件选择标题
+C007	menu	NEW GAME	新游戏	文件槽
+C008	menu	PLAY TIME	游戏时间	文件槽
+C009	menu	SKULL	头骨	文件槽统计标签
+C010	menu	CORRUPT DATA	存档损坏	文件槽状态
+C011	menu	DELETE FILE	删除存档	文件槽
+C012	prompt	Are you sure you want\nto delete this game?\n[MENU ACCEPT] YES  [MENU BACK] NO	确定要\n删除这个存档吗？\n[MENU ACCEPT] 是  [MENU BACK] 否	删除存档确认；保留 [MENU ACCEPT] / [MENU BACK] 标签
+C013	menu	MODE SELECT	模式选择	模式选择标题
+C014	menu	STORY MODE	故事模式	模式
+C015	menu	ARCADE MODES	街机模式	模式分类
+C016	menu	EXTRA	额外内容	模式分类
+C017	menu	1001 SPIKES	1001颗尖刺	模式
+C018	menu	The Golden Vase	金花瓶	模式
+C019	menu	Tower of Nannar	南纳尔之塔	模式
+C020	menu	The Lost Levels	失落关卡	模式
+C021	menu	Conseil's Duty Free	康塞尔免税店	模式
+C022	menu	Cutscene Theatre	过场剧院	模式 / 商店物品名（同一字符串）
+C023	menu	GAME OPTIONS	游戏选项	选项标题
+C024	option	MUSIC VOLUME	音乐音量	选项标签
+C025	option	SFX VOLUME	音效音量	选项标签
+C026	option	SPEEDRUN TIMER	速通计时	选项标签
+C027	option	FULLSCREEN MODE	全屏模式	选项标签
+C028	option	RESET TO DEFAULTS	恢复默认设置	选项标签
+C029	option	min	最小	音量极点，注意原文为小写 min
+C030	option	max	最大	音量极点，注意原文为小写 max
+C031	option	ON	开	开关值
+C032	option	OFF	关	开关值
+C033	prompt	[LEFT] [RIGHT] ADJUST SETTING	[LEFT] [RIGHT] 调整设置	选项提示；保留 [LEFT] [RIGHT] 标签
+C034	prompt	Reset all game options and\nconnected controller configurations?\n[MENU ACCEPT] YES  [MENU BACK] NO	要重置所有游戏选项和\n已连接的控制器配置吗？\n[MENU ACCEPT] 是  [MENU BACK] 否	重置确认；保留换行与 [MENU ACCEPT] / [MENU BACK] 标签
+C035	menu	BUTTON ASSIGN	按键设置	按键设置标题
+C036	button	Menu Back	菜单返回	按键功能名
+C037	button	Menu OK	菜单确认	按键功能名
+C038	button	Pause	暂停	按键功能名
+C039	button	Menu Alt	菜单备用	按键功能名
+C040	button	Large Jump	大跳	按键功能名
+C041	button	Small Jump	小跳	按键功能名
+C042	tag	[DOWN]	[DOWN]	按键提示标签（保持方括号）
+C043	tag	[UP]	[UP]	按键提示标签（保持方括号）
+C044	tag	[RIGHT]	[RIGHT]	按键提示标签（保持方括号）
+C045	tag	[LEFT]	[LEFT]	按键提示标签（保持方括号）
+C046	tag	[SHOOT]	[SHOOT]	按键提示标签（保持方括号）
+C047	tag	[LARGE JUMP]	[LARGE JUMP]	按键提示标签（保持方括号）
+C048	tag	[SMALL JUMP]	[SMALL JUMP]	按键提示标签（保持方括号）
+C049	format	Press new button for %s...	请为%s按下新按键……	按键设置提示；%s 为按键动作名，保留 %s
+C050	prompt	[MENU ACCEPT] ASSIGN  [MENU SPECIAL] CLEAR  [MENU BACK] BACK	[MENU ACCEPT] 设定  [MENU SPECIAL] 清除  [MENU BACK] 返回	按键设置提示；保留 [MENU ACCEPT] / [MENU SPECIAL] / [MENU BACK] 标签
+C051	button	Attack	攻击	按键功能名
+C052	button	Left	左	按键功能名
+C053	button	Right	右	按键功能名
+C054	button	Up	上	按键功能名
+C055	button	Down	下	按键功能名
+C056	button	Next char	下一角色	按键功能名
+C057	button	Prev char	上一角色	按键功能名
+C058	tag	[PAUSE]	[PAUSE]	保持方括号
+C059	menu	CUTSCENE THEATRE	过场剧院	过场剧院标题
+C060	tag	[PREV CHARACTER]	[PREV CHARACTER]	保持方括号
+C061	tag	[NEXT CHARACTER]	[NEXT CHARACTER]	保持方括号
+C062	label	???	？？？	未知角色占位符
+C063	label	Enter Description Here	在此输入描述	过场剧院空描述占位符
+C064	prompt	[MENU ACCEPT] PLAY  [MENU BACK] EXIT	[MENU ACCEPT] 播放  [MENU BACK] 退出	过场播放提示；保留 [MENU ACCEPT] / [MENU BACK] 标签
+C065	label	Locked	未解锁	过场剧院锁定状态
+C066	label	Change	切换	地图/切换提示
+C067	label	SKIP	跳过	地图/切换提示
+C068	label	PLAY	开始	地图/切换提示
+C069	label	DEAD	死亡	地图/切换提示
+C070	prompt	[DOWN] Go To Antarctic	[DOWN] 前往南极	地图切换提示；保留 [DOWN] 标签
+C071	prompt	[UP] Go To Ukampa	[UP] 前往乌坎帕	地图切换提示；保留 [UP] 标签
+C072	tag	[MENU SPECIAL]	[MENU SPECIAL]	保持方括号
+C073	menu	CHARACTER SELECT	角色选择	角色选择标题
+C074	label	PLEASE	请	联机准备界面
+C075	label	WAIT	等待	联机准备界面
+C076	label	PRESS	按	联机准备界面
+C077	label	START	开始	联机准备界面
+C078	format	GAME STARTING IN %d...	游戏将在%d秒后开始……	联机倒计时；保留 %d 与省略号
+C079	label	Reconnect	重新连接	联机
+C080	label	Controller	控制器	联机
+C081	label	Keyboard	键盘	按键设置中的设备类型
+C082	prompt	[MENU ACCEPT] ACCEPT  [MENU BACK] BACK	[MENU ACCEPT] 接受  [MENU BACK] 返回	保留 [MENU ACCEPT] / [MENU BACK] 标签
+C083	prompt	[MENU ACCEPT] READY  [MENU BACK] BACK	[MENU ACCEPT] 准备  [MENU BACK] 返回	保留 [MENU ACCEPT] / [MENU BACK] 标签
+C084	prompt	[MENU SPECIAL] CHANGE COLOR	[MENU SPECIAL] 更换颜色	保留 [MENU SPECIAL] 标签
+C085	menu	STAGE SELECT	关卡选择	关卡选择标题
+C086	prompt	[MENU ACCEPT] START GAME	[MENU ACCEPT] 开始游戏	保留 [MENU ACCEPT] 标签
+C087	label	GIGANTE	吉甘特	塔模式地图 Boss 名，音译
+C088	label	HASIS	哈西斯	塔模式地图 Boss 名，音译
+C089	label	TOWER OF GIGANTE	吉甘特之塔	塔模式地图标题
+C090	label	TOWER OF HASIS	哈西斯之塔	塔模式地图标题
+C091	format	FLOOR %d	第%d层	楼层；保留 %d
+C092	format	LEVEL %d-%d	关卡 %d-%d	关卡编号；保留 %d-%d
+C093	label	UP & SKIP STAGE	向上并跳过本关	塔模式提示
+C094	label	GIVE UP & SKIP STAGE	放弃并跳过本关	塔模式提示
+C095	label	STAGE	关卡	成绩界面
+C096	label	BEST TIME	最佳时间	成绩界面
+C097	label	HI-SCORE	最高分	成绩界面
+C098	label	RESULTS	成绩	成绩界面
+C099	label	LOSE	失败	成绩界面
+C100	label	DRAW	平局	成绩界面
+C101	label	WIN	胜利	成绩界面
+C102	hud	TIME	时间	HUD 计时标签
+C103	hud	HURRY UP	快点！	HUD 提示
+C104	hud	TIME UP	时间到	HUD 提示
+C105	prompt	PRESS [MENU ACCEPT]	按 [MENU ACCEPT]	保留 [MENU ACCEPT] 标签
+C106	prompt	PRESS [PAUSE]	按 [PAUSE]	保留 [PAUSE] 标签
+C107	prompt	[MENU ACCEPT] CONTINUE	[MENU ACCEPT] 继续	过场提示；保留 [MENU ACCEPT] 标签
+C108	prompt	Press [PAUSE]	按 [PAUSE]	过场提示；保留 [PAUSE] 标签
+C109	prompt	To Skip	跳过	过场提示
+C110	message	YOU ARE DEAD!	你死了！	死亡提示
+C111	message	YOU ARE BOTH DEAD!	你们俩都死了！	双人死亡提示
+C112	message	YOU ARE ALL DEAD!	你们全死了！	多人死亡提示
+C113	hud	Key Collected	已获得钥匙	钥匙获得提示
+C114	hud	Antarctic Key Collected	已获得南极之钥	钥匙获得提示
+C115	hud	Serpent Key Collected	已获得塞彭提斯之钥	钥匙获得提示
+C116	hud	AutoSave	自动存档	自动存档提示
+C117	hud	DEAD!	死亡！	死亡提示
+C118	hud	Stage Cleared	关卡完成	过关提示
+C119	hud	Key Acquired	获得钥匙	获得钥匙提示
+C120	unlock	Color Change Unlocked	已解锁：颜色更换	解锁通知；建议“已解锁：……”
+C121	unlock	Tower of Nannar Mode Unlocked	已解锁：南纳尔之塔模式	解锁通知；建议“已解锁：……”
+C122	unlock	Commander Video Unlocked	已解锁：指挥官Video	解锁通知；建议“已解锁：……”
+C123	unlock	Lost Levels Mode Unlocked	已解锁：失落关卡模式	解锁通知；建议“已解锁：……”
+C124	unlock	Conseil's Duty Free Unlocked	已解锁：康塞尔免税店	解锁通知；建议“已解锁：……”
+C125	unlock	Sugimoto Unlocked	已解锁：杉本	解锁通知；建议“已解锁：……”
+C126	unlock	Juni Unlocked	已解锁：朱妮	解锁通知；建议“已解锁：……”
+C127	unlock	President Thompson Unlocked	已解锁：汤普森总统	解锁通知；建议“已解锁：……”
+C128	unlock	Zombie Unlocked	已解锁：僵尸	解锁通知；建议“已解锁：……”
+C129	unlock	El Testigo Unlocked	已解锁：见证者	解锁通知；建议“已解锁：……”
+C130	unlock	Nyx Unlocked	已解锁：妮克斯	解锁通知；建议“已解锁：……”
+C131	unlock	Curly Unlocked	已解锁：卡莉	解锁通知；建议“已解锁：……”
+C132	unlock	Antarctica Unlocked	已解锁：南极	解锁通知；建议“已解锁：……”
+C133	unlock	Antarctic Aban Unlocked	已解锁：南极阿班	解锁通知；建议“已解锁：……”
+C134	unlock	Tina Hawkins Unlocked	已解锁：蒂娜·霍金斯	解锁通知；建议“已解锁：……”
+C135	unlock	Antarctica Unlocked For All Characters	已解锁：全角色南极	解锁通知；建议“已解锁：……”
+C136	unlock	Jim Hawkins Unlocked	已解锁：吉姆·霍金斯	解锁通知；建议“已解锁：……”
+C137	menu	CONSEIL'S DUTY FREE	康塞尔免税店	商店标题
+C138	dialog	Hey Mr. Aban! This is my special market. May I help you?	嘿，阿班先生！这可是我的独家小店。想买点什么吗？	商店老板开场白
+C139	prompt	[MENU ACCEPT] BUY  [MENU BACK] EXIT	[MENU ACCEPT] 购买  [MENU BACK] 退出	商店操作提示；保留 [MENU ACCEPT] / [MENU BACK] 标签
+C140	format	Find %d golden skulls to unlock this item for purchase.	集齐 %d 个黄金头骨即可解锁购买此物品。	商店解锁条件；保留 %d
+C141	dialog	Not enough coin, come back when you have more money.	钱不够啊，等攒够了钱再来吧。	商店对话
+C142	format	Purchase '%s' for %d?\n[MENU ACCEPT] YES  [MENU BACK] NO	花 %d 购买“%s”？\n[MENU ACCEPT] 是  [MENU BACK] 否	购买确认；保留 %s、%d、换行与 [MENU ACCEPT] / [MENU BACK] 标签
+C143	label	SOLD OUT	售罄	商店状态
+C144	label	Talk	对话	商店角色动作/状态（如未显示可保留）
+C145	label	Wait	等待	商店角色动作/状态（如未显示可保留）
+C146	label	Blink	眨眼	商店角色动作/状态（如未显示可保留）
+C147	menu	PAUSE	暂停	暂停标题
+C148	menu	RESUME GAME	继续游戏	暂停菜单
+C149	menu	RETRY STAGE	重试本关	暂停菜单
+C150	menu	SKIP STAGE	跳过本关	暂停菜单
+C151	menu	WORLD MAP	世界地图	暂停菜单
+C152	menu	END STAGE	结束本关	暂停菜单
+C153	menu	DROP OUT	退出本关	暂停菜单
+C154	menu	EXIT GAME	退出游戏	暂停菜单
+C155	menu	MUSIC BOX	音乐盒	音乐盒标题
+C156	prompt	[MENU ACCEPT] PLAY  [MENU SPECIAL] STOP  [MENU BACK] EXIT	[MENU ACCEPT] 播放  [MENU SPECIAL] 停止  [MENU BACK] 退出	音乐盒提示；保留 [MENU ACCEPT] / [MENU SPECIAL] / [MENU BACK] 标签
+C157	message	GAME OVER	游戏结束	游戏结束
+C158	message	Could not save file!\n\nThere may not be\nenough available space.	无法保存存档！\n\n可能是存储空间\n不足。	存档失败提示；保留换行

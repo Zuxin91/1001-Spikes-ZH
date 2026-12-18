@@ -1,0 +1,3 @@
+Text=<color=-1>与话痨同伴走散后，\n卡莉·布莱斯被冲到了一个陌生\n的新世界。</color>;BoxWidth=255;BoxPositionX=40;BoxPositionY=130;FrameStart=140;FrameEnd=460;AdvanceDelay=2;ButtonAdvance=0;SkipToEnd=1
+Text=<color=-1>她在雾气蒸腾的丛林里醒来，周\n围尽是些奇形怪状的生物。为了\n找到回去的路，她继续前行。</color>;BoxWidth=255;BoxPositionX=40;BoxPositionY=130;FrameStart=620;FrameEnd=1020;AdvanceDelay=2;ButtonAdvance=0;SkipToEnd=1
+Text=<color=-1>遗迹里，有什么在等着她呢\n？</color>;BoxWidth=220;BoxPositionX=75;BoxPositionY=130;FrameStart=1240;FrameEnd=1560;AdvanceDelay=2;ButtonAdvance=0;SkipToEnd=1

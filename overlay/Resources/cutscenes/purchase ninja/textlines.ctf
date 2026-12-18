@@ -1,0 +1,13 @@
+Text=<color=-6291456>阿班：</color><color=-1>那你给我安排的秘密任务是\n什么？</color>;BoxWidth=270;BoxPositionX=28;BoxPositionY=140;FrameStart=160;FrameEnd=400;AdvanceDelay=2;ButtonAdvance=0;SkipToEnd=1
+Text=<color=-6291456>康塞尔：</color><color=-1>这次可是个绝佳的传销良\n机，嘿嘿！所以我才得收你忍者服\n和刀剑的钱嘛。</color>;BoxWidth=260;BoxPositionX=28;BoxPositionY=140;FrameStart=440;FrameEnd=820;AdvanceDelay=2;ButtonAdvance=0;SkipToEnd=1
+Text=<color=-1>上一位老兄坐上一艘古船，奔着他\n的末日去了。</color>;BoxWidth=260;BoxPositionX=28;BoxPositionY=140;FrameStart=840;FrameEnd=1100;AdvanceDelay=2;ButtonAdvance=0;SkipToEnd=1
+Text=<color=-1>我需要你帮我宣传我的“伦敦忍者\n节”——我打算骗几个冤大头掏钱\n，好让我去度下一次假。</color>;BoxWidth=270;BoxPositionX=28;BoxPositionY=140;FrameStart=1120;FrameEnd=1500;AdvanceDelay=2;ButtonAdvance=0;SkipToEnd=1
+Text=<color=-6291456>阿班：</color><color=-1>等等，这可不是我当初答应\n的活儿！这简直是场蹩脚的闹剧，\n康塞尔。</color>;BoxWidth=260;BoxPositionX=28;BoxPositionY=140;FrameStart=1540;FrameEnd=1840;AdvanceDelay=2;ButtonAdvance=0;SkipToEnd=1
+Text=<color=-6291456>康塞尔：</color><color=-1>太晚了！这身行头归你了\n，概不退款！</color>;BoxWidth=270;BoxPositionX=28;BoxPositionY=140;FrameStart=1880;FrameEnd=2140;AdvanceDelay=2;ButtonAdvance=0;SkipToEnd=1
+Text=<color=-6291456>阿班：</color><color=-1>要是你的忍者节上一个忍者\n都没有，你打算怎么办？</color>;BoxWidth=260;BoxPositionX=28;BoxPositionY=140;FrameStart=2180;FrameEnd=2500;AdvanceDelay=2;ButtonAdvance=0;SkipToEnd=1
+Text=<color=-6291456>康塞尔：</color><color=-1>那还用说，忍者都是些神\n出鬼没的小滑头，我就跟所有人说\n他们隐身了！</color>;BoxWidth=270;BoxPositionX=28;BoxPositionY=140;FrameStart=2540;FrameEnd=2900;AdvanceDelay=2;ButtonAdvance=0;SkipToEnd=1
+Text=<color=-1>再说了，我人早就跑到别处晒太阳\n去了！</color>;BoxWidth=270;BoxPositionX=28;BoxPositionY=140;FrameStart=2920;FrameEnd=3180;AdvanceDelay=2;ButtonAdvance=0;SkipToEnd=1
+Text=<color=-6291456>阿班：</color><color=-1>你……你这个胆小鬼。</color>;BoxWidth=270;BoxPositionX=28;BoxPositionY=140;FrameStart=3220;FrameEnd=3500;AdvanceDelay=2;ButtonAdvance=0;SkipToEnd=1
+Text=<color=-6291456>男孩：</color><color=-1>嘿，先生，这气球是拿来\n装您满肚子的大话的吗？</color>;BoxWidth=250;BoxPositionX=40;BoxPositionY=130;FrameStart=3660;FrameEnd=3940;AdvanceDelay=2;ButtonAdvance=0;SkipToEnd=1
+Text=<color=-6291456>阿班：</color><color=-1>……</color>;BoxWidth=270;BoxPositionX=136;BoxPositionY=130;FrameStart=4000;FrameEnd=4240;AdvanceDelay=3;ButtonAdvance=0;SkipToEnd=1
+Text=<color=-6291456>阿班：</color><color=-1>不——————！！！</color>;BoxWidth=270;BoxPositionX=65;BoxPositionY=135;FrameStart=4420;FrameEnd=4700;AdvanceDelay=2;ButtonAdvance=0;SkipToEnd=1

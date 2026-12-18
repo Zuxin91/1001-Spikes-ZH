@@ -1,0 +1,4 @@
+Text=<color=-6291456>关卡设计</color>;BoxWidth=300;BoxPositionX=123;BoxPositionY=60;FrameStart=200;FrameEnd=420;AdvanceDelay=1;ButtonAdvance=0;SkipToEnd=1
+Text=<color=-1>Samu Wosada</color>;BoxWidth=300;BoxPositionX=124;BoxPositionY=75;FrameStart=200;FrameEnd=420;AdvanceDelay=1;ButtonAdvance=0;SkipToEnd=1
+Text=<color=-1>Tyrone Rodriguez</color>;BoxWidth=300;BoxPositionX=110;BoxPositionY=90;FrameStart=200;FrameEnd=420;AdvanceDelay=1;ButtonAdvance=0;SkipToEnd=1
+Text=<color=-1>Mark Major</color>;BoxWidth=300;BoxPositionX=128;BoxPositionY=105;FrameStart=200;FrameEnd=420;AdvanceDelay=1;ButtonAdvance=0;SkipToEnd=1

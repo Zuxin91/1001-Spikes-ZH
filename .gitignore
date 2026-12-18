@@ -1,0 +1,17 @@
+# Local logs and crash dumps
+*.log
+*.dmp
+*.tmp
+
+# OS/editor noise
+Thumbs.db
+Desktop.ini
+.DS_Store
+.vscode/
+.idea/
+__pycache__/
+*.pyc
+
+# Release archives are distributed separately (GitHub Releases / RAR)
+*.rar
+*.zip

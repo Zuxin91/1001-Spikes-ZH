@@ -1,0 +1,9 @@
+Text=<color=-1>就这样，这场冒险落下了帷幕。</color>;BoxWidth=260;BoxPositionX=60;BoxPositionY=80;FrameStart=100;FrameEnd=360;AdvanceDelay=2;ButtonAdvance=0;SkipToEnd=1
+Text=<color=-1>所以，要是有活儿需要人办，尽管\n告诉我时间和地点。</color>;BoxWidth=260;BoxPositionX=30;BoxPositionY=80;FrameStart=380;FrameEnd=720;AdvanceDelay=2;ButtonAdvance=0;SkipToEnd=1
+Text=<color=-1>只要价钱合适，我哪儿都能去。也\n没有我不敢接的活儿。</color>;BoxWidth=260;BoxPositionX=30;BoxPositionY=80;FrameStart=740;FrameEnd=1140;AdvanceDelay=2;ButtonAdvance=0;SkipToEnd=1
+Text=<color=-1>……等等，慢着。</color>;BoxWidth=300;BoxPositionX=120;BoxPositionY=80;FrameStart=1300;FrameEnd=1560;AdvanceDelay=2;ButtonAdvance=0;SkipToEnd=1
+Text=<color=-1>要是能让我提一个要求……</color>;BoxWidth=300;BoxPositionX=90;BoxPositionY=80;FrameStart=1580;FrameEnd=1800;AdvanceDelay=2;ButtonAdvance=0;SkipToEnd=1
+Text=<color=-1>地点嘛，最好是个热带小岛，有美\n酒、美食、软床，还有异域美人…\n…</color>;BoxWidth=260;BoxPositionX=30;BoxPositionY=60;FrameStart=1860;FrameEnd=2500;AdvanceDelay=2;ButtonAdvance=0;SkipToEnd=1
+Text=<color=-1>少来点插满尖刺的墓穴，或者冰天\n雪地的山洞……</color>;BoxWidth=260;BoxPositionX=30;BoxPositionY=100;FrameStart=2220;FrameEnd=2500;AdvanceDelay=2;ButtonAdvance=0;SkipToEnd=1
+Text=<color=-1>最好也避开那些蛇、蜘蛛、蝎子、\n鲨鱼横行的地方……</color>;BoxWidth=260;BoxPositionX=30;BoxPositionY=80;FrameStart=2520;FrameEnd=2860;AdvanceDelay=2;ButtonAdvance=0;SkipToEnd=1
+Text=<color=-1>……那就太棒了。</color>;BoxWidth=300;BoxPositionX=110;BoxPositionY=80;FrameStart=2920;FrameEnd=3200;AdvanceDelay=2;ButtonAdvance=0;SkipToEnd=1

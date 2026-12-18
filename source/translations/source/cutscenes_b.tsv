@@ -1,0 +1,213 @@
+id	cutscene	english	chinese
+213	commander video ending\textlines	<color=-1>Expecting an expedited egress to the exterior, Commander Video instead extemporaneously enters the door ahead of him.</color>	
+214	commander video ending\textlines	<color=-1>It is at this moment, as if from nowhere, that the always imperturbable Commander Video connects with his courageous contingent of charismatic compatriots.</color>	
+215	commander video ending\textlines	<color=-1>... As if nothing ever happened.</color>	
+216	commander video opening\textlines	<color=-1>When last we left Commander Video, his courageous contingent of charismatic compatriots was in hot pursue of the fiendish Timbletot</color>	
+217	commander video opening\textlines	<color=-1>as they chased him into a realm above realms called the Hypersphere. </color>	
+218	commander video opening\textlines	<color=-1>It is at this moment, as if from nowhere, that a nefarious reality unfusion beam blindsides these five fearless friends!</color>	
+219	commander video opening\textlines	<color=-1>The always imperturbable Commander Video, shielding his elite assemblage of exceptional allies, takes the brunt of the blast--</color>	
+220	commander video opening\textlines	<color=-1>and is sucked into an unknown dimension, a land of wonderous imagination...</color>	
+268	curly ending\textlines	<color=-1>At long last, Curly completes the trials of the Ukampa ruins.</color>	
+269	curly ending\textlines	<color=-1>She stumbles upon a very ominous door that emanates pure evil. </color>	
+270	curly ending\textlines	<color=-1>Has her adventure been a trial for what awaits beyond?</color>	
+271	curly ending\textlines	<color=-1>As she passes through the door, a black wind blows through Curly's body...</color>	
+272	curly opening\textlines	<color=-1>Separated from her talkative companion, \nCurly Brace washes up in a new unknown world. </color>	
+273	curly opening\textlines	<color=-1>She wakes up in a steamy jungle with strange and unusual creatures. Hoping to find her way back, she moves forward.</color>	
+274	curly opening\textlines	<color=-1>What awaits her within the ruins?</color>	
+275	el testigo ending\textlines	<color=-1>Through sheer perserverance, El Testigo has overcome the challenges of Ukampa...</color>	
+276	el testigo ending\textlines	<color=-1>But where is he? This isn't San Francisco.</color>	
+277	el testigo ending\textlines	<color=-1>What will he witness in this puzzling new world? \nAnd when can he get back to work?</color>	
+278	el testigo opening\textlines	<color=-1>Somewhere at an Internet-enabled cafe deep within San Francisco</color>	
+279	el testigo opening\textlines	<color=-1>A game designer toils away, coding his next hit game.</color>	
+280	el testigo opening\textlines	<color=-1>The programmer quickly types a few commands at his computer terminal:</color>	
+281	el testigo opening\textlines	<color=-1>main()</color>	
+282	el testigo opening\textlines	<color=-1>At that exact moment his computer becomes self-aware and initiates a defense routine</color>	
+283	el testigo opening\textlines	"<color=-1>""Terminate control mode.\nActivate Matrix storage.""</color>"	
+284	el testigo opening\textlines	<color=-1>In a millisecond he is digitized into another world.</color>	
+285	el testigo opening\textlines	"<color=-1>The game developer thinks to himself, ""Oh man, this isn't happening.""</color>"	
+286	el testigo opening\textlines	"<color=-1>{\n        printf(""hello, world"");</color>"	
+287	el testigo opening\textlines	<color=-1>}</color>	
+288	golden vase opening\textlines	<color=-1>Folkestone, England</color>	
+289	golden vase opening\textlines	<color=-1>Admiral Louis Inn</color>	
+290	golden vase opening\textlines	"<color=-6291456>Aban:</color><color=-1> ...so she says to me, ""If I could, I'd put a spike trap in your bed!""</color>"	
+291	golden vase opening\textlines	<color=-6291456>Ned:</color><color=-1> What? Scary!</color>	
+292	golden vase opening\textlines	<color=-6291456>Aban:</color><color=-1> Right!? Give me a break!</color>	
+293	golden vase opening\textlines	<color=-6291456>Aban:</color><color=-1> So I figured I'd sneak out before dawn. I hopped out the window onto the roof, and then...</color>	
+294	golden vase opening\textlines	<color=-6291456>Ned:</color><color=-1> ...and then?</color>	
+295	golden vase opening\textlines	<color=-6291456>Aban:</color><color=-1> Get this-- she was standing on the roof! Completely naked and glaring at me!</color>	
+296	golden vase opening\textlines	<color=-6291456>Ned:</color><color=-1> Whaaat? Are you serious!?</color>	
+297	golden vase opening\textlines	<color=-6291456>???:</color><color=-1>  HAHAHA! My dear Aban, it sounds like you've been busy, as usual!</color>	
+298	golden vase opening\textlines	<color=-6291456>Ned:</color><color=-1> Hm?</color>	
+299	golden vase opening\textlines	<color=-6291456>Aban:</color><color=-1> !!</color>	
+300	golden vase opening\textlines	<color=-6291456>Aban:</color><color=-1> Dammit, Conseil!</color>	
+301	golden vase opening\textlines	<color=-6291456>Conseil:</color><color=-1> Hello Aban. Long time no see, my friend!</color>	
+302	golden vase opening\textlines	<color=-6291456>Aban:</color><color=-1> How dare you show your face in front of me again! You'd better pay up for that job I did in Shanghai, this instant!</color>	
+303	golden vase opening\textlines	<color=-6291456>Conseil:</color><color=-1> Hey, easy now-- I was a victim in that little debacle too, you know.</color>	
+304	golden vase opening\textlines	<color=-1>I'm not here to cause any trouble, so please, just hear me out.</color>	
+305	golden vase opening\textlines	<color=-1>This little creep's name is Conseil. He's a middleman who brokers work among blokes like me.</color>	
+306	golden vase opening\textlines	<color=-1>He may look like your average scoundrel, but he has excellent business connections, and he always knows the word on the street.</color>	
+307	golden vase opening\textlines	<color=-6291456>Conseil:</color><color=-1> To make amends for our little misunderstanding, I've brought a great job for you.</color>	
+308	golden vase opening\textlines	<color=-6291456>Aban:</color><color=-1> Sounds dodgy-- and knowing you, it is.</color>	
+309	golden vase opening\textlines	<color=-1>...But fine, just tell me what you've got.</color>	
+310	golden vase opening\textlines	<color=-1>To summarize:</color>	
+311	golden vase opening\textlines	<color=-1>The client wants you to retrieve an ancient vase from a deep corner of the Altin Wak graveyard in southwest Turkey.</color>	
+312	golden vase opening\textlines	<color=-1>And be careful with it! It's a very valuable artifact.</color>	
+313	golden vase opening\textlines	<color=-6291456>Conseil:</color><color=-1> See? Simple job, easy money, eh?</color>	
+314	golden vase opening\textlines	<color=-6291456>Aban:</color><color=-1> Sounds too easy. What's the catch?</color>	
+315	golden vase opening\textlines	<color=-6291456>Conseil:</color><color=-1> No idea. Maybe it's really heavy, or something? You can bring a few partners along to move it, doesn't matter.</color>	
+316	golden vase opening\textlines	<color=-6291456>Aban:</color><color=-1> And the pay?</color>	
+317	golden vase opening\textlines	<color=-6291456>Conseil:</color><color=-1> ...$5,000</color>	
+318	golden vase opening\textlines	<color=-6291456>Aban:</color><color=-1> ......</color>	
+319	golden vase opening\textlines	<color=-6291456>Aban:</color><color=-1> Alright, I'll take it. But if this is another one of your dirty tricks, Conseil, I'm coming for you!</color>	
+320	golden vase opening\textlines	<color=-1>So, we headed to Turkey.</color>	
+321	golden vase opening\textlines	<color=-6291456>Aban:</color><color=-1> Well, finding it was easy enough. Alright, let's lift this thing.</color>	
+322	golden vase opening\textlines	<color=-1>The vase is supposedly really heavy, so be careful.</color>	
+323	golden vase opening\textlines	<color=-6291456>Aban:</color><color=-1> OK, on the count of three: one... two...</color>	
+324	golden vase opening\textlines	<color=-1></color>	
+325	golden vase opening\textlines	<color=-1>!!!</color>	
+326	golden vase opening\textlines	<color=-6291456>Aban:</color><color=-1> Damn! I dropped the vase! It's not damaged, is it? What the bloody-- it weighs hardly anything!</color>	
+327	golden vase opening\textlines	<color=-6291456>Aban:</color><color=-1> Hm? What are these?</color>	
+328	golden vase opening\textlines	<color=-1>Gold coins!?</color>	
+329	golden vase opening\textlines	<color=-6291456>Aban:</color><color=-1> Wow! I've never seen anything like this... Gold coins keep coming out when I hit the vase!</color>	
+330	golden vase opening\textlines	<color=-1>Hahaha, this is amazing!</color>	
+331	golden vase opening\textlines	<color=-6291456>Aban:</color><color=-1> !?</color>	
+332	golden vase opening\textlines	<color=-6291456>Aban:</color><color=-1> WHAT!? A BOMB!?</color>	
+333	golden vase opening\textlines	<color=-6291456>Aban:</color><color=-1> DAMMIT!</color>	
+334	golden vase opening\textlines	<color=-6291456>Aban:</color><color=-1> I knew something like this was going to happen!!</color>	
+335	golden vase opening\textlines	<color=-6291456>Aban:</color><color=-1> Whatever-- I might as well make the best of it and earn a few quid!</color>	
+369	nyx ending\textlines	<color=-1>Nyx stands before a door with a unique energy.</color>	
+370	nyx ending\textlines	<color=-1>She has felt this before, when she first passed through into Ukampa.</color>	
+371	nyx ending\textlines	<color=-1>She steps through the door of her own volition</color>	
+372	nyx ending\textlines	<color=-1>And, in an instant, is brought back to her original quest.</color>	
+373	nyx opening\textlines	<color=-1>Nyx stands before yet another portal</color>	
+374	nyx opening\textlines	<color=-1>in search of her dear friend, Icarus.</color>	
+375	nyx opening\textlines	<color=-1>Without warning, she is pulled into the massive door. She feels a different energy as she passes through the portal.</color>	
+376	nyx opening\textlines	<color=-1>Something has changed. Everything is different.</color>	
+377	nyx opening\textlines	<color=-1>No longer bare ruins, and a vast surface of blazing sands.</color>	
+378	nyx opening\textlines	<color=-1>Instead, her surroundings have been replaced with an unknown jungle.</color>	
+379	nyx opening\textlines	<color=-1>Nyx's new quest begins here...</color>	
+380	purchase adventurer\textlines	<color=-6291456>Aban:</color><color=-1> Sounds like an interesting job. I'll take it!</color>	
+381	purchase adventurer\textlines	<color=-6291456>Conseil:</color><color=-1> Really? You want to work as a stuntman for Adventure Films?</color>	
+382	purchase adventurer\textlines	<color=-6291456>Aban:</color><color=-1> Sure, seems like honest work. Something wrong with it?</color>	
+383	purchase adventurer\textlines	<color=-6291456>Conseil:</color><color=-1> Nothing, but you understand it's a film about lost temples, right?</color>	
+384	purchase adventurer\textlines	<color=-6291456>Aban:</color><color=-1> All the more mysterious!</color>	
+385	purchase adventurer\textlines	<color=-6291456>Conseil:</color><color=-1> You always go on 'bout how much you hate ruins that haven't been charted!</color>	
+386	purchase adventurer\textlines	<color=-6291456>Aban:</color><color=-1> You just don't understand.</color>	
+387	purchase adventurer\textlines	<color=-6291456>Aban:</color><color=-1> I hate raiding ancient tombs on my own.\nBut I love to see others' latest crusades! Get it?</color>	
+388	purchase adventurer\textlines	<color=-6291456>Conseil:</color><color=-1> You're one dodgy character...</color>	
+389	purchase adventurer\textlines	<color=-6291456>Aban:</color><color=-1> Well, Conseil? Waddaya think?</color>	
+390	purchase adventurer\textlines	<color=-6291456>Conseil:</color><color=-1> ...Aban? Wow, I didn't even recognize you!</color>	
+391	purchase adventurer\textlines	<color=-6291456>Aban:</color><color=-1> Haha, perfect! With this gear, I bet they'll mistake me for the movie star himself!</color>	
+392	purchase adventurer\textlines	"<color=-6291456>Conseil:</color><color=-1> Oh, yeah, I'm sure. I don't know what kind of ""movie"" star, though...</color>"	
+393	purchase fighter\textlines	<color=-6291456>Aban:</color><color=-1> I'll take the job, but... you're sure it's gonna pay well, right?</color>	
+394	purchase fighter\textlines	<color=-6291456>Conseil:</color><color=-1> It's a great multi-level marketing job, keke! That's why I had to charge you for the uniform!</color>	
+395	purchase fighter\textlines	<color=-6291456>Conseil:</color><color=-1> All you gotta do is put on this dignified uniform and walk around the city for a bit and recruit some more suckers--I mean members! Easy peasy!</color>	
+396	purchase fighter\textlines	<color=-6291456>Aban:</color><color=-1> Wait a second, I thought you said it involved going to Fighting St. and this isn't a uniform, it's a-- why does this stink of BO?</color>	
+397	purchase fighter\textlines	<color=-6291456>Conseil:</color><color=-1> What I said was that you might meet warriors from all over the world! </color>	
+398	purchase fighter\textlines	<color=-6291456>Aban:</color><color=-1> ....</color>	
+399	purchase fighter\textlines	<color=-6291456>Boy:</color><color=-1> Hey, pops! Aren't you a little old to dress up in cosplay? Is that smell coming from you?</color>	
+400	purchase fighter\textlines	<color=-6291456>Aban:</color><color=-1> UGGAAAAAAAAHHHHHHHHHH!!</color>	
+401	purchase fighter\textlines	<color=-6291456>Aban:</color><color=-1> I want to be the strongest in the world!</color>	
+402	purchase fighter\textlines	<color=-6291456>Conseil:</color><color=-1> Sure you can.</color>	
+403	purchase knight\textlines	<color=-6291456>Aban:</color><color=-1> You know I hate cosplayin'. I'll take the job, but... you're sure it's gonna pay well, right?</color>	
+404	purchase knight\textlines	<color=-6291456>Conseil:</color><color=-1> You're not cosplaying, this is armor fitting of a knight!</color>	
+405	purchase knight\textlines	<color=-6291456>Conseil:</color><color=-1>  All you hafta do is wear this suit of armor and walk around this village for a bit.</color>	
+406	purchase knight\textlines	<color=-6291456>Aban:</color><color=-1> But it's made of foam and cardboard...</color>	
+407	purchase knight\textlines	<color=-6291456>Conseil: </color><color=-1>Knights have to stay lightweight to save maidens and slay demons!</color>	
+408	purchase knight\textlines	<color=-6291456>Boy: </color><color=-1>Hey Mister, I think your costume is melting in the sun.</color>	
+409	purchase knight\textlines	<color=-6291456>Aban: </color><color=-1>....</color>	
+410	purchase knight\textlines	<color=-6291456>Aban:</color><color=-1> NOT AGAIN!! CONSEIIIIIIIIIIIIL!</color>	
+411	purchase ninja\textlines	<color=-6291456>Aban:</color><color=-1> So what's this secret mission you have for me?</color>	
+412	purchase ninja\textlines	<color=-6291456>Conseil:</color><color=-1> This one's a great multi-level marketing opportunity, keke! That's why I had to charge you for the gi and sword.</color>	
+413	purchase ninja\textlines	<color=-1>The last guy took off to his doom on some ancient ship.</color>	
+414	purchase ninja\textlines	"<color=-1>I need you to promote my ""London's Ninjafest""--I'm going to dupe some suckers into paying for my next vacay. </color>"	
+415	purchase ninja\textlines	<color=-6291456>Aban:</color><color=-1> Wait, this wasn't what I signed up for! This is bad comedy, Conseil.</color>	
+416	purchase ninja\textlines	<color=-6291456>Conseil:</color><color=-1> Too late! The costume is yours, no refunds!</color>	
+417	purchase ninja\textlines	<color=-6291456>Aban:</color><color=-1> What are you going to do when there are no ninjas at your Ninjafest?</color>	
+418	purchase ninja\textlines	<color=-6291456>Conseil:</color><color=-1> Well, obviously ninjas are stealthy little buggers, so I'll tell everyone they're invisible!</color>	
+419	purchase ninja\textlines	<color=-1>Plus I'll be enjoying the sun somewhere else!</color>	
+420	purchase ninja\textlines	<color=-6291456>Aban:</color><color=-1> You... you coward.</color>	
+421	purchase ninja\textlines	<color=-6291456>Boy:</color><color=-1> Hey mister, are the balloons to hold all your hot air?</color>	
+422	purchase ninja\textlines	<color=-6291456>Aban:</color><color=-1> ....</color>	
+423	purchase ninja\textlines	<color=-6291456>Aban:</color><color=-1> NOOOOOOOOOOOOOOOOOOOOOOOOO!!!</color>	
+424	purchase plumber\textlines	<color=-6291456>Conseil:</color><color=-1> Aban, there you are! Oh, do I have a great gig for you, my boy!</color>	
+425	purchase plumber\textlines	<color=-6291456>Aban:</color><color=-1> Oh, lovely. What dreadful small-time job did you get me this time?</color>	
+426	purchase plumber\textlines	<color=-6291456>Conseil:</color><color=-1> No, really! This one is from the man himself--the legendary jack-of-all-trades! Got it?</color>	
+427	purchase plumber\textlines	<color=-6291456>Aban:</color><color=-1> Blimey! There's not a bloke in this industry who doesn't know 'im.</color>	
+428	purchase plumber\textlines	<color=-6291456>Conseil:</color><color=-1> That's right, I got a work request from the Mister!</color>	
+429	purchase plumber\textlines	<color=-6291456>Aban:</color><color=-1> Seriously?! Tell me! What's the job? Tell me now!</color>	
+430	purchase plumber\textlines	<color=-6291456>Conseil:</color><color=-1> Righty, let's see here. Remove giant turtle from the sewer, rescue kidnapped woman from a rampaging gorilla--</color>	
+431	purchase plumber\textlines	<color=-6291456>Aban:</color><color=-1> Bugger, that's quite a super job there.</color>	
+432	purchase plumber\textlines	<color=-6291456>Conseil:</color><color=-1> It's certainly not for the faint of heart, mind you. It is the work of the Mister, after all. Still think you're up for it?</color>	
+433	purchase plumber\textlines	<color=-6291456>Aban:</color><color=-1> Of course! I could never pass on an opportunity to work with the Mister!</color>	
+434	purchase plumber\textlines	<color=-6291456>Conseil:</color><color=-1> That's the spirit!</color>	
+435	purchase plumber\textlines	<color=-6291456>Conseil:</color><color=-1> That outfit! Aban, what happened...</color>	
+436	purchase plumber\textlines	<color=-6291456>Aban:</color><color=-1> I made it-- if you're going to work with the Mister, you need to look the part!\nNow do I look good or what?</color>	
+437	purchase plumber\textlines	<color=-6291456>Conseil:</color><color=-1> Ooh, it's certainly a costume...</color>	
+438	purchase plumber\textlines	<color=-1>and if that's not enough for ya, he has several orders for building demolitions!</color>	
+439	purchase slayer\textlines	<color=-6291456>Aban:</color><color=-1> What do you mean this job comes with a curse?!?</color>	
+440	purchase slayer\textlines	<color=-6291456>Conseil:</color><color=-1> It's a great multi-level marketing job, keke! But the last guy couldn't survive his fatal wounds.</color>	
+441	purchase slayer\textlines	<color=-1>I'm hoping you can put an end to eternal darkness-- that is, end my shop's sales slump.</color>	
+442	purchase slayer\textlines	<color=-6291456>Aban:</color><color=-1> Wait, this wasn't what I signed up for!</color>	
+443	purchase slayer\textlines	<color=-6291456>Conseil:</color><color=-1> Too late! You already signed the contract. No refunds on your uniform fee!</color>	
+444	purchase slayer\textlines	<color=-1>You're an MLM IBO now, so go make some money, keke!</color>	
+445	purchase slayer\textlines	<color=-6291456>Aban:</color><color=-1> This is the last time, Conseil!</color>	
+446	purchase slayer\textlines	<color=-6291456>Woman:</color><color=-1> What a horrible night to have a curse.</color>	
+447	purchase slayer\textlines	<color=-6291456>Aban:</color><color=-1> . . . . . .</color>	
+448	purchase slayer\textlines	<color=-6291456>Aban:</color><color=-1> CONSEIL! AAAAAAAAAAARGH!!</color>	
+449	purchase slayer\textlines	<color=-1>Young man, do you have any garlic?</color>	
+450	purchase slayer\textlines	<color=-1>That night</color>	
+451	purchase soldier\textlines	<color=-6291456>Aban:</color><color=-1> You're a funny guy, Sully.</color>	
+452	purchase soldier\textlines	<color=-6291456>Conseil:</color><color=-1> Aban, my name's Conseil, not Sully. So like I was sayin'...</color>	
+453	purchase soldier\textlines	<color=-1>This is another great multi-level marketing opportunity, keke! That's why I had to charge you for the uniform! I'm sure you can do it.</color>	
+454	purchase soldier\textlines	<color=-6291456>Aban:</color><color=-1> This is cosplay, Conseil. You know how much I hate...</color>	
+455	purchase soldier\textlines	<color=-6291456>Conseil:</color><color=-1> All you gotta do is put on this commando uniform--</color>	
+456	purchase soldier\textlines	<color=-6291456>Aban:</color><color=-1> My feelings are not expendable. And I don't do this kind of work. </color>	
+457	purchase soldier\textlines	<color=-6291456>Conseil:</color><color=-1> Too late! You already signed the contract, no refunds on your uniform fee!</color>	
+458	purchase soldier\textlines	<color=-6291456>Aban:</color><color=-1> You used to be somebody I could trust. I've only one more question.</color>	
+459	purchase soldier\textlines	<color=-1>I'm going to be cold. Could I have a blanket and a pillow please?</color>	
+460	purchase soldier\textlines	<color=-6291456>Conseil:</color><color=-1> Maybe after your first shift.</color>	
+461	purchase soldier\textlines	<color=-6291456>Aban:</color><color=-1> No Problemo. One more thing.</color>	
+462	purchase soldier\textlines	<color=-1>Later that night...</color>	
+463	purchase soldier\textlines	<color=-6291456>Woman:</color><color=-1> You sure look cold out here! I hear it might snow.</color>	
+464	purchase soldier\textlines	<color=-6291456>Aban:</color><color=-1> ....</color>	
+465	purchase soldier\textlines	<color=-6291456>Aban:</color><color=-1> I LIVE TO SEE YOU EAT THIS CONTRACT, CONSEIL!</color>	
+466	purchase soldier\textlines	<color=-1>I HOPE YOU LEAVE ENOUGH ROOM FOR MY FIST BECAUSE I'M GOING TO RAM IT INTO YOUR STOMACH AND BREAK YOUR COD-DANG SPINE!!</color>	
+467	purchase soldier\textlines	<color=-1> I work alone.</color>	
+468	purchase space marine\textlines	<color=-6291456>Aban: </color><color=-1>Sounds like an interesting job. Sign me up!</color>	
+469	purchase space marine\textlines	<color=-6291456>Conseil:</color><color=-1> Really? You want a job as an extra for this sci-fi film?</color>	
+470	purchase space marine\textlines	<color=-6291456>Aban:</color><color=-1> Sure, why not? I've always wanted to be a trooper on a star ship.</color>	
+471	purchase space marine\textlines	<color=-6291456>Conseil:</color><color=-1> Well, it sounds like these guys expect you to provide your own costume.</color>	
+472	purchase space marine\textlines	<color=-6291456>Aban:</color><color=-1> Even better! I prefer making my own over buying one.</color>	
+473	purchase space marine\textlines	<color=-6291456>Aban:</color><color=-1> Well, Conseil? How do I look?</color>	
+474	purchase space marine\textlines	<color=-6291456>Conseil:</color><color=-1> ...Aban? Is that you in there?</color>	
+475	purchase space marine\textlines	<color=-6291456>Aban:</color><color=-1> Ha ha! Perfect! Can you believe I made the whole costume myself?</color>	
+476	purchase space marine\textlines	<color=-6291456>Conseil:</color><color=-1> Really? I thought you hated cosplay!</color>	
+477	purchase space marine\textlines	<color=-6291456>Aban:</color><color=-1> I love sci-fi films from the old days. Thought up this guy myself. He's Space Marine Masterful Chef and Captain!</color>	
+478	purchase space marine\textlines	"<color=-1>Full-metal district No. 4+5, UNSF platoon leader of the ""Hello Centurions"" OCDT squad.</color>"	
+479	purchase space marine\textlines	<color=-6291456>Conseil:</color><color=-1> --That's, uh, great, Aban...</color>	
+480	purchase space marine\textlines	<color=-1>He's a brave, silent-type veteran clad in Semper Fight armor. Once, on the hostile planet Bora, he...</color>	
+566	tower opening\textlines	<color=-1>The old man furrowed his brow, his profound age showing in his many wrinkles.</color>	
+567	tower opening\textlines	<color=-1>Combing his fingers through his long white beard, he spoke to the westerner in a frail voice.</color>	
+568	tower opening\textlines	<color=-8355585>THE OLD MAN:</color>	
+569	tower opening\textlines	<color=-1>Our village, as you can see, is very poor.</color>	
+570	tower opening\textlines	<color=-1>Even if you do save my granddaughter, I cannot promise you any sort of reward.</color>	
+571	tower opening\textlines	<color=-1>Are saying that, even so, you are willing to go save her?</color>	
+572	tower opening\textlines	<color=-1>Hearing his words, the westerner in the leather hat answered,</color>	
+573	tower opening\textlines	<color=-8355585>THE WESTERN MAN:</color>	
+574	tower opening\textlines	<color=-1>Don't worry about it grandpa.</color>	
+575	tower opening\textlines	<color=-1>You and your granddaughter took care of me when I first stumbled into this village, bloody and weak.</color>	
+576	tower opening\textlines	<color=-1>I owe you.</color>	
+577	tower opening\textlines	<color=-8355585>THE OLD MAN:</color>	
+578	tower opening\textlines	<color=-1>Thank you, Aban... Thank you.</color>	
+579	tower opening\textlines	<color=-1>The old man clasped his hands together and bowed deeply.</color>	
+580	tower opening\textlines	<color=-8355585>THE WESTERN MAN:</color>	
+581	tower opening\textlines	<color=-1>Stop it, I'm no saint.</color>	
+582	tower opening\textlines	<color=-1>Besides, the cult that kidnapped her, they've stolen treasures from all the nearby villages and stored them away in the tower, right?</color>	
+583	tower opening\textlines	<color=-1>I'll take some of that as, you know, a reward.</color>	
+584	tower opening\textlines	<color=-1>And really, I'd be satisfied with just a kiss on the cheek.</color>	
+585	tower opening\textlines	<color=-1>Thus the westerner, Aban Hawkins, and his partners headed to the tower that bears the name Nannar, the moon god of the ancient Babylonians.</color>	
+586	tower opening\textlines	<color=-8355585>CULT MASTER HASIS:</color>	
+587	tower opening\textlines	<color=-1>BWHA-HA-HA-HA-HA-HA!! WELCOME TO YOUR DOOM!</color>	
+588	tower opening\textlines	<color=-8355585>THE WESTERN MAN:</color>	
+589	tower opening\textlines	<color=-1>They were going to rescue the kindhearted girl who was doomed to be sacrificed in a nefarious cult ritual-- or they were going to die trying.</color>	

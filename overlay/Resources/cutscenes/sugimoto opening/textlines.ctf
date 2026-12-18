@@ -1,0 +1,13 @@
+Text=<color=-6291456>杉本：</color><color=-1> 哈喽！？</color>;BoxWidth=300;BoxPositionX=105;BoxPositionY=120;FrameStart=80;FrameEnd=260;AdvanceDelay=2;ButtonAdvance=0;SkipToEnd=1
+Text=<color=-6291456>杉本：</color><color=-1> 哈喽！？有人在吗？</color>;BoxWidth=300;BoxPositionX=36;BoxPositionY=120;FrameStart=320;FrameEnd=600;AdvanceDelay=2;ButtonAdvance=0;SkipToEnd=1
+Text=<color=-6291456>巨嘴鸟：</color><color=-1> 嘎！嘎嘎嘎嘎！嘎——！！</color>;BoxWidth=300;BoxPositionX=36;BoxPositionY=120;FrameStart=640;FrameEnd=925;AdvanceDelay=1;ButtonAdvance=0;SkipToEnd=1
+Text=<color=-6291456>杉本：</color><color=-1> 哇啊！</color>;BoxWidth=300;BoxPositionX=36;BoxPositionY=140;FrameStart=690;FrameEnd=925;AdvanceDelay=1;ButtonAdvance=0;SkipToEnd=1
+Text=<color=-6291456>杉本：</color><color=-1> 哈喽？有人吗！？哈喽喽喽—\n—！！</color>;BoxWidth=300;BoxPositionX=36;BoxPositionY=120;FrameStart=960;FrameEnd=1200;AdvanceDelay=2;ButtonAdvance=0;SkipToEnd=1
+Text=<color=-1>杉本想要周游世界，传播武士道的\n精妙。他怀着满腔热情登上了一艘\n船。他又怎会知道，这艘船会遭遇\n海难？</color>;BoxWidth=262;BoxPositionX=28;BoxPositionY=120;FrameStart=1250;FrameEnd=1750;AdvanceDelay=2;ButtonAdvance=0;SkipToEnd=1
+Text=<color=-1>六天来，他离开海滩四处流浪，为\n了活命拼死挣扎。</color>;BoxWidth=270;BoxPositionX=28;BoxPositionY=120;FrameStart=1800;FrameEnd=2380;AdvanceDelay=2;ButtonAdvance=0;SkipToEnd=1
+Text=<color=-1>一个迷失在丛林深处的孤独武士。</color>;BoxWidth=270;BoxPositionX=28;BoxPositionY=150;FrameStart=2040;FrameEnd=2380;AdvanceDelay=2;ButtonAdvance=0;SkipToEnd=1
+Text=<color=-6291456>杉本：</color><color=-1> 嗯？那边那个……是栋建筑\n吗？</color>;BoxWidth=280;BoxPositionX=36;BoxPositionY=120;FrameStart=2500;FrameEnd=2700;AdvanceDelay=2;ButtonAdvance=0;SkipToEnd=1
+Text=<color=-6291456>杉本：</color><color=-1> 如果能到那儿，说不定里\n面会有人！</color>;BoxWidth=260;BoxPositionX=36;BoxPositionY=120;FrameStart=2960;FrameEnd=3300;AdvanceDelay=2;ButtonAdvance=0;SkipToEnd=1
+Text=<color=-1>于是，杉本朝那座建筑冲去，朝乌\n坎帕遗迹冲去——那是通往无尽陷\n阱地狱的入口。</color>;BoxWidth=270;BoxPositionX=25;BoxPositionY=120;FrameStart=3460;FrameEnd=4020;AdvanceDelay=2;ButtonAdvance=0;SkipToEnd=1
+Text=<color=-1>他已经不能回头了。这位孤独的武\n士还能看到明天的太阳吗？</color>;BoxWidth=270;BoxPositionX=25;BoxPositionY=80;FrameStart=4160;FrameEnd=4580;AdvanceDelay=2;ButtonAdvance=0;SkipToEnd=1
+Text=<color=-1>臭鸟……</color>;BoxWidth=300;BoxPositionX=110;BoxPositionY=140;FrameStart=800;FrameEnd=925;AdvanceDelay=2;ButtonAdvance=0;SkipToEnd=1

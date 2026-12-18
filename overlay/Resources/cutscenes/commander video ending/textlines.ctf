@@ -1,0 +1,3 @@
+Text=<color=-1>指挥官Video本以为能迅速撤到外\n头，结果却临时起意，走进了前方\n那扇门。</color>;BoxWidth=270;BoxPositionX=25;BoxPositionY=130;FrameStart=60;FrameEnd=500;AdvanceDelay=2;ButtonAdvance=0;SkipToEnd=1
+Text=<color=-1>就在此时，仿佛凭空出现一般，永远\n泰然自若的指挥官Video，与他那群\n英勇无畏、魅力四射的伙伴小队会合\n了。</color>;BoxWidth=285;BoxPositionX=20;BoxPositionY=145;FrameStart=640;FrameEnd=1140;AdvanceDelay=2;ButtonAdvance=0;SkipToEnd=1
+Text=<color=-1>……仿佛什么都没发生过。</color>;BoxWidth=280;BoxPositionX=80;BoxPositionY=120;FrameStart=1280;FrameEnd=1620;AdvanceDelay=2;ButtonAdvance=0;SkipToEnd=1

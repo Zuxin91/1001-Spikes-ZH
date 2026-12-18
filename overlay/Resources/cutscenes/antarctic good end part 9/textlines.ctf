@@ -1,0 +1,11 @@
+Text=<color=-6291456>吉姆：</color><color=-1>那么，我的傻儿子。</color>;BoxWidth=300;BoxPositionX=110;BoxPositionY=128;FrameStart=580;FrameEnd=760;AdvanceDelay=2;ButtonAdvance=0;SkipToEnd=1
+Text=<color=-6291456>阿班：</color><color=-1>——嗯！？</color>;BoxWidth=300;BoxPositionX=135;BoxPositionY=128;FrameStart=800;FrameEnd=920;AdvanceDelay=2;ButtonAdvance=0;SkipToEnd=1
+Text=<color=-6291456>吉姆：</color><color=-1>你找到那座“金银岛”了吗？</color>;BoxWidth=300;BoxPositionX=30;BoxPositionY=128;FrameStart=1020;FrameEnd=1320;AdvanceDelay=2;ButtonAdvance=0;SkipToEnd=1
+Text=<color=-6291456>阿班：</color><color=-1>……</color>;BoxWidth=300;BoxPositionX=130;BoxPositionY=122;FrameStart=1400;FrameEnd=1540;AdvanceDelay=4;ButtonAdvance=0;SkipToEnd=1
+Text=<color=-6291456>阿班：</color><color=-1>啊……</color>;BoxWidth=300;BoxPositionX=110;BoxPositionY=122;FrameStart=1660;FrameEnd=1880;AdvanceDelay=2;ButtonAdvance=0;SkipToEnd=1
+Text=<color=-1>没有。</color>;BoxWidth=300;BoxPositionX=170;BoxPositionY=122;FrameStart=1740;FrameEnd=1880;AdvanceDelay=2;ButtonAdvance=0;SkipToEnd=1
+Text=<color=-6291456>阿班：</color><color=-1>……还没。</color>;BoxWidth=300;BoxPositionX=120;BoxPositionY=122;FrameStart=1980;FrameEnd=2200;AdvanceDelay=2;ButtonAdvance=0;SkipToEnd=1
+Text=<color=-6291456>吉姆：</color><color=-1>这样啊……</color>;BoxWidth=300;BoxPositionX=140;BoxPositionY=122;FrameStart=2280;FrameEnd=2500;AdvanceDelay=2;ButtonAdvance=0;SkipToEnd=1
+Text=<color=-6291456>吉姆：</color><color=-1>我也没找到，儿子。</color>;BoxWidth=300;BoxPositionX=105;BoxPositionY=122;FrameStart=2580;FrameEnd=2840;AdvanceDelay=2;ButtonAdvance=0;SkipToEnd=1
+Text=<color=-6291456>吉姆：</color><color=-1>在外头多保重！</color>;BoxWidth=300;BoxPositionX=100;BoxPositionY=122;FrameStart=3140;FrameEnd=3380;AdvanceDelay=2;ButtonAdvance=0;SkipToEnd=1
+Text=<color=-6291456>阿班：</color><color=-1>你也是，老爸。</color>;BoxWidth=300;BoxPositionX=110;BoxPositionY=122;FrameStart=3400;FrameEnd=3700;AdvanceDelay=2;ButtonAdvance=0;SkipToEnd=1

@@ -1,0 +1,9 @@
+Text=<color=-6291456>阿班：</color><color=-1>……老爸？</color>;BoxWidth=300;BoxPositionX=110;BoxPositionY=130;FrameStart=400;FrameEnd=620;AdvanceDelay=2;ButtonAdvance=0;SkipToEnd=1
+Text=<color=-6291456>吉姆：</color><color=-1>哟，这可真稀奇……</color>;BoxWidth=300;BoxPositionX=85;BoxPositionY=130;FrameStart=700;FrameEnd=980;AdvanceDelay=2;ButtonAdvance=0;SkipToEnd=1
+Text=<color=-6291456>阿班：</color><color=-1>……老爸！！</color>;BoxWidth=300;BoxPositionX=106;BoxPositionY=130;FrameStart=1340;FrameEnd=1540;AdvanceDelay=2;ButtonAdvance=0;SkipToEnd=1
+Text=<color=-6291456>吉姆：</color><color=-1>我这个傻儿子……</color>;BoxWidth=300;BoxPositionX=36;BoxPositionY=130;FrameStart=1800;FrameEnd=2200;AdvanceDelay=2;ButtonAdvance=0;SkipToEnd=1
+Text=<color=-1>原来是跑来救我的啊。</color>;BoxWidth=300;BoxPositionX=130;BoxPositionY=130;FrameStart=1940;FrameEnd=2200;AdvanceDelay=2;ButtonAdvance=0;SkipToEnd=1
+Text=<color=-6291456>阿班：</color><color=-1>……</color>;BoxWidth=300;BoxPositionX=120;BoxPositionY=130;FrameStart=2240;FrameEnd=2440;AdvanceDelay=3;ButtonAdvance=0;SkipToEnd=1
+Text=<color=-6291456>阿班：</color><color=-1>你——这——混——蛋——！！</color>;BoxWidth=300;BoxPositionX=80;BoxPositionY=125;FrameStart=2990;FrameEnd=3280;AdvanceDelay=3;ButtonAdvance=0;SkipToEnd=1
+Text=<color=-6291456>吉姆：</color><color=-1>……</color>;BoxWidth=300;BoxPositionX=120;BoxPositionY=130;FrameStart=3340;FrameEnd=3540;AdvanceDelay=3;ButtonAdvance=0;SkipToEnd=1
+Text=<color=-6291456>阿班：</color><color=-1>老——头——子——！！！</color>;BoxWidth=300;BoxPositionX=100;BoxPositionY=125;FrameStart=3580;FrameEnd=3880;AdvanceDelay=3;ButtonAdvance=0;SkipToEnd=1

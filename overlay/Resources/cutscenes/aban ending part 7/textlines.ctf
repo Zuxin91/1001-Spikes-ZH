@@ -1,0 +1,15 @@
+Text=<color=-6291456>制作助理</color>;BoxWidth=300;BoxPositionX=100;BoxPositionY=50;FrameStart=200;FrameEnd=420;AdvanceDelay=1;ButtonAdvance=0;SkipToEnd=1
+Text=<color=-1>Michael Stevens</color>;BoxWidth=300;BoxPositionX=116;BoxPositionY=65;FrameStart=200;FrameEnd=420;AdvanceDelay=1;ButtonAdvance=0;SkipToEnd=1
+Text=<color=-6291456>首席测试员</color>;BoxWidth=300;BoxPositionX=124;BoxPositionY=95;FrameStart=200;FrameEnd=420;AdvanceDelay=1;ButtonAdvance=0;SkipToEnd=1
+Text=<color=-1>Tadd Nuznov</color>;BoxWidth=300;BoxPositionX=124;BoxPositionY=110;FrameStart=200;FrameEnd=420;AdvanceDelay=1;ButtonAdvance=0;SkipToEnd=1
+Text=<color=-6291456>特别感谢</color>;BoxWidth=300;BoxPositionX=115;BoxPositionY=25;FrameStart=440;FrameEnd=980;AdvanceDelay=1;ButtonAdvance=0;SkipToEnd=1
+Text=<color=-1>Miria、Maxx、Yoko、\nYumichi 和 Cheech，</color>;BoxWidth=200;BoxPositionX=65;BoxPositionY=40;FrameStart=440;FrameEnd=980;AdvanceDelay=1;ButtonAdvance=0;SkipToEnd=1
+Text=<color=-1>谢谢妈妈</color>;BoxWidth=300;BoxPositionX=125;BoxPositionY=150;FrameStart=740;FrameEnd=980;AdvanceDelay=2;ButtonAdvance=0;SkipToEnd=1
+Text=<color=-1>Gail, Ray, Glen,\nAntonis, Chris, Jim,\nPaul,</color>;BoxWidth=200;BoxPositionX=65;BoxPositionY=50;FrameStart=440;FrameEnd=980;AdvanceDelay=1;ButtonAdvance=0;SkipToEnd=1
+Text=<color=-1>Shane, Brian, Nick,\nAlyssa, Alex, Rob,\nJon,</color>;BoxWidth=200;BoxPositionX=65;BoxPositionY=60;FrameStart=440;FrameEnd=980;AdvanceDelay=1;ButtonAdvance=0;SkipToEnd=1
+Text=<color=-1>Tommy, Lysianne,\nEthan, Grant, Sean,</color>;BoxWidth=200;BoxPositionX=65;BoxPositionY=70;FrameStart=440;FrameEnd=980;AdvanceDelay=1;ButtonAdvance=0;SkipToEnd=1
+Text=<color=-1>Leyck, Corey,\nDaisuke, Dan, Jon,\nTiffany,</color>;BoxWidth=200;BoxPositionX=65;BoxPositionY=80;FrameStart=440;FrameEnd=980;AdvanceDelay=1;ButtonAdvance=0;SkipToEnd=1
+Text=<color=-1>Mario, Andrew, Kevin,\nTaeler, Mike, Casey,</color>;BoxWidth=200;BoxPositionX=65;BoxPositionY=90;FrameStart=440;FrameEnd=980;AdvanceDelay=1;ButtonAdvance=0;SkipToEnd=1
+Text=<color=-1>Minako, Taylor,\nJohnny, Matt,\nMaimoona,</color>;BoxWidth=200;BoxPositionX=65;BoxPositionY=100;FrameStart=440;FrameEnd=980;AdvanceDelay=1;ButtonAdvance=0;SkipToEnd=1
+Text=<color=-1>Lindsay, Kimmie, Cody,\nEdmund, Lolo, Adam,</color>;BoxWidth=200;BoxPositionX=65;BoxPositionY=110;FrameStart=440;FrameEnd=980;AdvanceDelay=1;ButtonAdvance=0;SkipToEnd=1
+Text=<color=-1>Hiro, Ricky, Michael,\nRoar, Oliver</color>;BoxWidth=200;BoxPositionX=65;BoxPositionY=120;FrameStart=440;FrameEnd=980;AdvanceDelay=1;ButtonAdvance=0;SkipToEnd=1

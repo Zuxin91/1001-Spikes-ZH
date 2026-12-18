@@ -1,0 +1,256 @@
+id	category	english	chinese	notes
+K001	shop_item	Extra Life x 5		商店物品名（与描述成对）
+K002	shop_desc	For the adventurer needing 5 more chances.		商店物品描述
+K003	shop_item	Extra Life x 25		商店物品名（与描述成对）
+K004	shop_desc	Even more chances to defeat the ruins. Will it be enough?		商店物品描述
+K005	shop_item	Extra Life x 75		商店物品名（与描述成对）
+K006	shop_desc	Pricey, but only for the elitist. You know you want it!		商店物品描述
+K007	shop_item	Extra Life x 250		商店物品名（与描述成对）
+K008	shop_desc	Regain 250 lives with this purchase.		商店物品描述
+K009	shop_item	Extra Life x 1001		商店物品名（与描述成对）
+K010	shop_desc	More lives than you should need, ke ke.		商店物品描述
+K011	shop_item	8bits T-Shirt		商店物品名（与描述成对）
+K012	shop_desc	A blue shirt with a pixelated bee on it. All gone!		商店物品描述
+K013	shop_desc	Watch any unlocked cutscene, if you like that kind of thing...		商店物品描述
+K014	shop_item	Skull Detector		商店物品名（与描述成对）
+K015	shop_desc	Detects those tough-to-find Golden Skulls.		商店物品描述
+K016	shop_item	Red Cap		商店物品名（与描述成对）
+K017	shop_desc	A chatty blonde bought this red hat. Sorry!		商店物品描述
+K018	shop_item	Level Skip		商店物品名（与描述成对）
+K019	shop_desc	Skip any level with this little item! For cheaters only, keke..		商店物品描述
+K020	shop_item	Antarctic Map		商店物品名（与描述成对）
+K021	shop_desc	This map could lead to Jim's rich stuff. Already sold it!		商店物品描述
+K022	shop_item	Tactical Gear		商店物品名（与描述成对）
+K023	shop_desc	Wear this military costume and be an angry soldier.		商店物品描述
+K024	shop_item	Tattered Gi		商店物品名（与描述成对）
+K025	shop_desc	Found this on the street, I'll give you a fighting discount.		商店物品描述
+K026	shop_item	Space Marine		商店物品名（与描述成对）
+K027	shop_desc	Super premium and really tough anti-n00b armor.		商店物品描述
+K028	shop_item	Red Armor		商店物品名（与描述成对）
+K029	shop_desc	Cursed, but not horribly. C'mon, give it a chance tonight!		商店物品描述
+K030	shop_item	Asano Armor		商店物品名（与描述成对）
+K031	shop_desc	Heavy armor fitting of a knight, but not really.		商店物品描述
+K032	shop_item	Heavy Parka		商店物品名（与描述成对）
+K033	shop_desc	Stay warm in the bitter cold or look silly in the summer.		商店物品描述
+K034	shop_item	80s Shozoku		商店物品名（与描述成对）
+K035	shop_desc	Some guy traded this in for fancier black ninja gear.		商店物品描述
+K036	shop_item	Tips & Tricks Mag		商店物品名（与描述成对）
+K037	shop_desc	Ancient rag claiming to be the #1 Video-Game Tips Magazine.		商店物品描述
+K038	shop_item	Thompsoncare		商店物品名（与描述成对）
+K039	shop_desc	This levy --don't call it a tax-- is for your own good.		商店物品描述
+K040	character_name	Aban Hawkins		角色选择/收集角色名（顺序 0）
+K041	tagline	From 1001 Spikes		角色选择简介（与角色名顺序 0 对应）
+K042	character_name	Antarctic Aban		角色选择/收集角色名（顺序 1）
+K043	tagline	Stays warm with a thick parka		角色选择简介（与角色名顺序 1 对应）
+K044	character_name	Space Marine Aban		角色选择/收集角色名（顺序 2）
+K045	tagline	Finish the fight		角色选择简介（与角色名顺序 2 对应）
+K046	character_name	Slayer Aban		角色选择/收集角色名（顺序 3）
+K047	tagline	What a terrible knight!		角色选择简介（与角色名顺序 3 对应）
+K048	character_name	Fighter Aban		角色选择/收集角色名（顺序 4）
+K049	tagline	I'd like some pound cake!		角色选择简介（与角色名顺序 4 对应）
+K050	character_name	Soldier Aban		角色选择/收集角色名（顺序 5）
+K051	tagline	Run and gun!		角色选择简介（与角色名顺序 5 对应）
+K052	character_name	Knight Aban		角色选择/收集角色名（顺序 6）
+K053	tagline	Whitey-tighties		角色选择简介（与角色名顺序 6 对应）
+K054	character_name	Ninja Aban		角色选择/收集角色名（顺序 7）
+K055	tagline	Silent but deadly		角色选择简介（与角色名顺序 7 对应）
+K056	character_name	Tina Hawkins		角色选择/收集角色名（顺序 8）
+K057	character_name	Jim Hawkins		角色选择/收集角色名（顺序 9）
+K058	character_name	President Thompson		角色选择/收集角色名（顺序 10）
+K059	tagline	From The Tempura of the Dead		角色选择简介（与角色名顺序 10 对应）
+K060	character_name	Sugimoto		角色选择/收集角色名（顺序 11）
+K061	character_name	Zombie		角色选择/收集角色名（顺序 12）
+K062	character_name	Commander Video		角色选择/收集角色名（顺序 13）
+K063	tagline	From BIT.TRIP Runner 2		角色选择简介（与角色名顺序 13 对应）
+K064	character_name	Juni		角色选择/收集角色名（顺序 14）
+K065	tagline	From Knytt Stories		角色选择简介（与角色名顺序 14 对应）
+K066	character_name	Curly Brace		角色选择/收集角色名（顺序 15）
+K067	tagline	From Cave Story		角色选择简介（与角色名顺序 15 对应）
+K068	character_name	Nyx		角色选择/收集角色名（顺序 16）
+K069	tagline	From NyxQuest: Kindred Spirits		角色选择简介（与角色名顺序 16 对应）
+K070	character_name	El Testigo		角色选择/收集角色名（顺序 17）
+K071	tagline	From that one movie		角色选择简介（与角色名顺序 17 对应）
+K072	cutscene_title	1001 Spikes Intro		过场剧院条目名
+K073	cutscene_title	Tower Intro		过场剧院条目名
+K074	cutscene_title	Aban Hawkins Ending		过场剧院条目名
+K075	cutscene_title	Tina Hawkins Ending		过场剧院条目名
+K076	cutscene_title	Jim Hawkins Ending		过场剧院条目名
+K077	cutscene_title	President Thompson Ending		过场剧院条目名
+K078	cutscene_title	Sugimoto Ending		过场剧院条目名
+K079	cutscene_title	Zombie Ending		过场剧院条目名
+K080	cutscene_title	Commander Video Ending		过场剧院条目名
+K081	cutscene_title	Juni Ending		过场剧院条目名
+K082	cutscene_title	Curly Brace Ending		过场剧院条目名
+K083	cutscene_title	Nyx Ending		过场剧院条目名
+K084	cutscene_title	El Testigo Ending		过场剧院条目名
+K085	cutscene_title	Purchase Fighter		过场剧院条目名
+K086	cutscene_title	Purchase Slayer		过场剧院条目名
+K087	cutscene_title	Purchase Ninja		过场剧院条目名
+K088	cutscene_title	Antarctic Opening		过场剧院条目名
+K089	cutscene_title	Antarctic Good Ending		过场剧院条目名
+K090	cutscene_title	Tower Opening		过场剧院条目名
+K091	cutscene_title	Golden Vase Opening		过场剧院条目名
+K092	cutscene_title	Credits Roll		过场剧院条目名
+K093	cutscene_title	Antarctic Good End		过场剧院条目名
+K094	cutscene_title	Antarctic Bad End		过场剧院条目名
+K095	cutscene_title	Curly Ending		过场剧院条目名
+K096	cutscene_title	Thompson Ending		过场剧院条目名
+K097	cutscene_title	Jim Ending		过场剧院条目名
+K098	cutscene_title	Tina Ending		过场剧院条目名
+K099	cutscene_title	Aban Ending		过场剧院条目名
+K100	cutscene_title	El Testigo Opening		过场剧院条目名
+K101	cutscene_title	Nyx Opening		过场剧院条目名
+K102	cutscene_title	Curly Opening		过场剧院条目名
+K103	cutscene_title	Juni Opening		过场剧院条目名
+K104	cutscene_title	Commander Video Opening		过场剧院条目名
+K105	cutscene_title	Zombie Opening		过场剧院条目名
+K106	cutscene_title	Sugimoto Opening		过场剧院条目名
+K107	cutscene_title	Thompson Opening		过场剧院条目名
+K108	cutscene_title	Jim Opening		过场剧院条目名
+K109	cutscene_title	Tina Opening		过场剧院条目名
+K110	cutscene_title	Aban Opening		过场剧院条目名
+K111	cutscene_title	Title Screen		过场剧院条目名
+K112	cutscene_title	Purchase Antarctic Aban		过场剧院条目名
+K113	cutscene_title	Purchase Knight		过场剧院条目名
+K114	cutscene_title	Purchase Space Marine		过场剧院条目名
+K115	cutscene_title	Purchase Soldier		过场剧院条目名
+K116	music_title	Dead End		音乐盒/曲目名称
+K117	music_title	Mystic Rumor		音乐盒/曲目名称
+K118	music_title	Irish Dance		音乐盒/曲目名称
+K119	music_title	Tears And Memories		音乐盒/曲目名称
+K120	music_title	Theme Of Intent		音乐盒/曲目名称
+K121	music_title	Theme Of Intent (Tower)		音乐盒/曲目名称
+K122	music_title	Theme Of Intent (Antarctic)		音乐盒/曲目名称
+K123	music_title	Rush Into The Ruin		音乐盒/曲目名称
+K124	music_title	Rush Into The Ruin (Short Version)		音乐盒/曲目名称
+K125	music_title	The Will		音乐盒/曲目名称
+K126	music_title	My Family Is My Treasure Island		音乐盒/曲目名称
+K127	music_title	Delusion		音乐盒/曲目名称
+K128	music_title	Reunion		音乐盒/曲目名称
+K129	music_title	Nostalgic Breeze		音乐盒/曲目名称
+K130	music_title	Devastating News		音乐盒/曲目名称
+K131	music_title	Snake Boss		音乐盒/曲目名称
+K132	music_title	Statue of Villa Banchos		音乐盒/曲目名称
+K133	music_title	Ice World		音乐盒/曲目名称
+K134	music_title	Blue Moon Stone		音乐盒/曲目名称
+K135	music_title	Lava Stream		音乐盒/曲目名称
+K136	music_title	Mysterious Water		音乐盒/曲目名称
+K137	music_title	El Testigo Theme		音乐盒/曲目名称
+K138	music_title	Nyx Theme		音乐盒/曲目名称
+K139	music_title	Curly Theme		音乐盒/曲目名称
+K140	music_title	Juni Theme		音乐盒/曲目名称
+K141	music_title	Commander Video Theme		音乐盒/曲目名称
+K142	music_title	The Bloom of Dead Rising		音乐盒/曲目名称
+K143	music_title	Jim Theme		音乐盒/曲目名称
+K144	music_title	Tina Theme		音乐盒/曲目名称
+K145	music_title	Ninja Theme		音乐盒/曲目名称
+K146	music_title	Knight Theme		音乐盒/曲目名称
+K147	music_title	Soldier Theme		音乐盒/曲目名称
+K148	music_title	Fighter Theme		音乐盒/曲目名称
+K149	music_title	Slayer Theme		音乐盒/曲目名称
+K150	music_title	Jungle Beat		音乐盒/曲目名称
+K151	music_title	Bitter End		音乐盒/曲目名称
+K152	music_title	Theme of Intent		音乐盒/曲目名称
+K153	music_title	Theme of Intent (Tower)		音乐盒/曲目名称
+K154	music_title	Theme of Intent (Antarctic)		音乐盒/曲目名称
+K155	music_title	Rush into the Ruin		音乐盒/曲目名称
+K156	music_title	Rush into the Ruin (Short)		音乐盒/曲目名称
+K157	music_title	Conseil Theme		音乐盒/曲目名称
+K158	music_title	Lost Levels Victory		音乐盒/曲目名称
+K159	music_title	Opening Cutscene		音乐盒/曲目名称
+K160	music_title	Snake Boss Loop		音乐盒/曲目名称
+K161	music_title	Snake Boss Intro		音乐盒/曲目名称
+K162	music_title	World 6 Boss Loop		音乐盒/曲目名称
+K163	music_title	World 6 Boss Intro		音乐盒/曲目名称
+K164	music_title	Tower Hasis Loop		音乐盒/曲目名称
+K165	music_title	Tower Hasis Intro		音乐盒/曲目名称
+K166	music_title	Tower Gigante Loop		音乐盒/曲目名称
+K167	music_title	Tower Gigante Intro		音乐盒/曲目名称
+K168	music_title	Tower 8 Loop		音乐盒/曲目名称
+K169	music_title	Tower 8 Intro		音乐盒/曲目名称
+K170	music_title	Tower 7 Loop		音乐盒/曲目名称
+K171	music_title	Tower 7 Intro		音乐盒/曲目名称
+K172	music_title	Tower 6 Loop		音乐盒/曲目名称
+K173	music_title	Tower 6 Intro		音乐盒/曲目名称
+K174	music_title	Tower 5 Loop		音乐盒/曲目名称
+K175	music_title	Tower 5 Intro		音乐盒/曲目名称
+K176	music_title	Tower 4		音乐盒/曲目名称
+K177	music_title	Tower 3 Loop		音乐盒/曲目名称
+K178	music_title	Tower 3 Intro		音乐盒/曲目名称
+K179	music_title	Tower 2 Loop		音乐盒/曲目名称
+K180	music_title	Tower 2 Intro		音乐盒/曲目名称
+K181	music_title	Tower 1		音乐盒/曲目名称
+K182	music_title	Golden Vase Title		音乐盒/曲目名称
+K183	music_title	Lost Levels Title		音乐盒/曲目名称
+K184	music_title	Tower Title		音乐盒/曲目名称
+K185	music_title	World 10 Fast Theme		音乐盒/曲目名称
+K186	music_title	World 10 Theme		音乐盒/曲目名称
+K187	music_title	World 9 Fast Theme		音乐盒/曲目名称
+K188	music_title	World 9 Theme		音乐盒/曲目名称
+K189	music_title	World 8 Fast Theme		音乐盒/曲目名称
+K190	music_title	World 8 Theme		音乐盒/曲目名称
+K191	music_title	World 7 Fast Theme Loop		音乐盒/曲目名称
+K192	music_title	World 7 Fast Theme Intro		音乐盒/曲目名称
+K193	music_title	World 7 Theme		音乐盒/曲目名称
+K194	music_title	World 5 Fast Theme Loop		音乐盒/曲目名称
+K195	music_title	World 5 Fast Theme Intro		音乐盒/曲目名称
+K196	music_title	World 5 Theme		音乐盒/曲目名称
+K197	music_title	World 4 Fast Theme Loop		音乐盒/曲目名称
+K198	music_title	World 4 Fast Theme Intro		音乐盒/曲目名称
+K199	music_title	World 4 Theme		音乐盒/曲目名称
+K200	music_title	World 3 Fast Theme		音乐盒/曲目名称
+K201	music_title	World 3 Theme		音乐盒/曲目名称
+K202	music_title	World 2 Fast Theme Loop		音乐盒/曲目名称
+K203	music_title	World 2 Fast Theme Intro		音乐盒/曲目名称
+K204	music_title	World 2 Theme		音乐盒/曲目名称
+K205	music_title	El Testigo Fast Theme Loop		音乐盒/曲目名称
+K206	music_title	El Testigo Fast Theme Intro		音乐盒/曲目名称
+K207	music_title	El Testigo Theme Loop		音乐盒/曲目名称
+K208	music_title	El Testigo Theme Intro		音乐盒/曲目名称
+K209	music_title	Nyx Fast Theme		音乐盒/曲目名称
+K210	music_title	Curly Fast Theme		音乐盒/曲目名称
+K211	music_title	Juni Fast Theme		音乐盒/曲目名称
+K212	music_title	Commander Video Fast Theme Loop		音乐盒/曲目名称
+K213	music_title	Commander Video Fast Theme Intro		音乐盒/曲目名称
+K214	music_title	Commander Video Theme Loop		音乐盒/曲目名称
+K215	music_title	Commander Video Theme Intro		音乐盒/曲目名称
+K216	music_title	ToD Fast Theme		音乐盒/曲目名称
+K217	music_title	ToD Theme		音乐盒/曲目名称
+K218	music_title	Ninja Fast Theme Loop		音乐盒/曲目名称
+K219	music_title	Ninja Fast Theme Intro		音乐盒/曲目名称
+K220	music_title	Ninja Theme Loop		音乐盒/曲目名称
+K221	music_title	Ninja Theme Intro		音乐盒/曲目名称
+K222	music_title	Knight Fast Theme		音乐盒/曲目名称
+K223	music_title	Soldier Fast Theme Loop		音乐盒/曲目名称
+K224	music_title	Soldier Fast Theme Intro		音乐盒/曲目名称
+K225	music_title	Soldier Theme Loop		音乐盒/曲目名称
+K226	music_title	Soldier Theme Intro		音乐盒/曲目名称
+K227	music_title	Fighter Fast Theme Loop		音乐盒/曲目名称
+K228	music_title	Fighter Fast Theme Intro		音乐盒/曲目名称
+K229	music_title	Fighter Theme Loop		音乐盒/曲目名称
+K230	music_title	Fighter Theme Intro		音乐盒/曲目名称
+K231	music_title	Slayer Fast Theme		音乐盒/曲目名称
+K232	music_title	Adventure Fast Theme Loop		音乐盒/曲目名称
+K233	music_title	Adventure Fast Theme Intro		音乐盒/曲目名称
+K234	music_title	Adventure Theme Loop		音乐盒/曲目名称
+K235	music_title	Adventure Theme Intro		音乐盒/曲目名称
+K236	music_title	Space Marine Fast Theme Loop		音乐盒/曲目名称
+K237	music_title	Space Marine Fast Theme Intro		音乐盒/曲目名称
+K238	music_title	Space Marine Theme Loop		音乐盒/曲目名称
+K239	music_title	Space Marine Theme Intro		音乐盒/曲目名称
+K240	music_title	Plumber Fast Theme Loop		音乐盒/曲目名称
+K241	music_title	Plumber Fast Theme Intro		音乐盒/曲目名称
+K242	music_title	Plumber Theme Loop		音乐盒/曲目名称
+K243	music_title	Plumber Theme Intro		音乐盒/曲目名称
+K244	music_title	Aban Fast Theme Loop		音乐盒/曲目名称
+K245	music_title	Aban Fast Theme Intro		音乐盒/曲目名称
+K246	music_title	Aban Theme		音乐盒/曲目名称
+K247	music_title	Dashboard Intro		音乐盒/曲目名称
+K248	music_title	Long Fall		音乐盒/曲目名称
+K249	music_title	Bad Ending		音乐盒/曲目名称
+K250	music_title	Stage 6 Theme		音乐盒/曲目名称
+K251	music_title	Stage 5 Fast Theme		音乐盒/曲目名称
+K252	music_title	Stage 5 Theme		音乐盒/曲目名称
+K253	music_title	Stage Clear		音乐盒/曲目名称
+K254	music_title	Antarctic Key Acquired		音乐盒/曲目名称
+K255	music_title	Opening Theme		音乐盒/曲目名称

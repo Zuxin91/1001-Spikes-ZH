@@ -1,0 +1,10 @@
+Text=<color=-1>旧金山深处，一家能上网的咖啡馆\n里</color>;BoxWidth=265;BoxPositionX=32;BoxPositionY=135;FrameStart=60;FrameEnd=360;AdvanceDelay=2;ButtonAdvance=0;SkipToEnd=1
+Text=<color=-1>一位游戏设计师正埋头苦干，敲着\n他下一款爆款游戏。</color>;BoxWidth=270;BoxPositionX=32;BoxPositionY=135;FrameStart=580;FrameEnd=860;AdvanceDelay=2;ButtonAdvance=0;SkipToEnd=1
+Text=<color=-1>这位程序员在电脑终端上飞快地\n敲下几行命令：</color>;BoxWidth=255;BoxPositionX=32;BoxPositionY=70;FrameStart=980;FrameEnd=1300;AdvanceDelay=2;ButtonAdvance=0;SkipToEnd=1
+Text=<color=-1>main()</color>;BoxWidth=270;BoxPositionX=32;BoxPositionY=70;FrameStart=1320;FrameEnd=1640;AdvanceDelay=2;ButtonAdvance=0;SkipToEnd=1
+Text=<color=-1>就在那一刻，他的电脑突然有了自\n我意识，并启动了防御程序</color>;BoxWidth=265;BoxPositionX=45;BoxPositionY=70;FrameStart=1680;FrameEnd=2040;AdvanceDelay=2;ButtonAdvance=0;SkipToEnd=1
+Text=<color=-1>“终止控制模式。\n启动矩阵存储。”</color>;BoxWidth=270;BoxPositionX=90;BoxPositionY=70;FrameStart=2060;FrameEnd=2420;AdvanceDelay=2;ButtonAdvance=0;SkipToEnd=1
+Text=<color=-1>一毫秒之间，他就被数字化，送进\n了另一个世界。</color>;BoxWidth=270;BoxPositionX=36;BoxPositionY=135;FrameStart=2480;FrameEnd=2800;AdvanceDelay=2;ButtonAdvance=0;SkipToEnd=1
+Text=<color=-1>这位游戏开发者心想：“天哪，这\n不是真的吧。”</color>;BoxWidth=265;BoxPositionX=32;BoxPositionY=70;FrameStart=2900;FrameEnd=3260;AdvanceDelay=2;ButtonAdvance=0;SkipToEnd=1
+Text=<color=-1>{\nprintf("hello, world");</color>;BoxWidth=300;BoxPositionX=42;BoxPositionY=84;FrameStart=1380;FrameEnd=1640;AdvanceDelay=2;ButtonAdvance=0;SkipToEnd=1
+Text=<color=-1>}</color>;BoxWidth=300;BoxPositionX=42;BoxPositionY=108;FrameStart=1480;FrameEnd=1640;AdvanceDelay=2;ButtonAdvance=0;SkipToEnd=1

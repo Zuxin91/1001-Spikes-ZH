@@ -1,0 +1,4 @@
+Pillow
+keystone-engine
+pefile
+capstone

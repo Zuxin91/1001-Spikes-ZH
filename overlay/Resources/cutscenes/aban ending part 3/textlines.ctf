@@ -1,0 +1,7 @@
+Text=<color=-6291456>主程序员</color>;BoxWidth=300;BoxPositionX=111;BoxPositionY=25;FrameStart=200;FrameEnd=480;AdvanceDelay=1;ButtonAdvance=0;SkipToEnd=1
+Text=<color=-1>Jeremy Stevens</color>;BoxWidth=300;BoxPositionX=116;BoxPositionY=40;FrameStart=200;FrameEnd=480;AdvanceDelay=1;ButtonAdvance=0;SkipToEnd=1
+Text=<color=-6291456>程序</color>;BoxWidth=300;BoxPositionX=121;BoxPositionY=70;FrameStart=200;FrameEnd=480;AdvanceDelay=1;ButtonAdvance=0;SkipToEnd=1
+Text=<color=-1>John Goodrich</color>;BoxWidth=300;BoxPositionX=119;BoxPositionY=85;FrameStart=200;FrameEnd=480;AdvanceDelay=1;ButtonAdvance=0;SkipToEnd=1
+Text=<color=-1>Tim Romero</color>;BoxWidth=300;BoxPositionX=127;BoxPositionY=100;FrameStart=200;FrameEnd=480;AdvanceDelay=1;ButtonAdvance=0;SkipToEnd=1
+Text=<color=-1>Simon Parzer</color>;BoxWidth=300;BoxPositionX=122;BoxPositionY=115;FrameStart=200;FrameEnd=480;AdvanceDelay=1;ButtonAdvance=0;SkipToEnd=1
+Text=<color=-1>Borut Pfeifer</color>;BoxWidth=300;BoxPositionX=119;BoxPositionY=130;FrameStart=200;FrameEnd=480;AdvanceDelay=1;ButtonAdvance=0;SkipToEnd=1

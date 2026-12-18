@@ -1,0 +1,12 @@
+Text=<color=-6291456>蒂娜：</color><color=-1>喂喂……你们俩不用都跑掉\n吧！</color>;BoxWidth=270;BoxPositionX=30;BoxPositionY=130;FrameStart=500;FrameEnd=760;AdvanceDelay=2;ButtonAdvance=0;SkipToEnd=1
+Text=<color=-6291456>吉姆：</color><color=-1>抱歉啊蒂娜，不过我敢说，\n没有你老爸在这儿碍手碍脚，你能\n干成更多事。</color>;BoxWidth=260;BoxPositionX=30;BoxPositionY=130;FrameStart=820;FrameEnd=1160;AdvanceDelay=2;ButtonAdvance=0;SkipToEnd=1
+Text=<color=-6291456>蒂娜：</color><color=-1>嗯……这我倒没法反驳。</color>;BoxWidth=260;BoxPositionX=30;BoxPositionY=130;FrameStart=1200;FrameEnd=1460;AdvanceDelay=2;ButtonAdvance=0;SkipToEnd=1
+Text=<color=-6291456>吉姆：</color><color=-1>哇哈哈！你还真是实在！那么，\n多保重啦，亲爱的。</color>;BoxWidth=300;BoxPositionX=30;BoxPositionY=130;FrameStart=1500;FrameEnd=1780;AdvanceDelay=2;ButtonAdvance=0;SkipToEnd=1
+Text=<color=-6291456>阿班：</color><color=-1>哼……</color>;BoxWidth=300;BoxPositionX=30;BoxPositionY=130;FrameStart=1840;FrameEnd=1960;AdvanceDelay=2;ButtonAdvance=0;SkipToEnd=1
+Text=<color=-6291456>吉姆：</color><color=-1>喂，慢吞吞的家伙，快点收拾好\n。</color>;BoxWidth=300;BoxPositionX=30;BoxPositionY=130;FrameStart=2100;FrameEnd=2320;AdvanceDelay=2;ButtonAdvance=0;SkipToEnd=1
+Text=<color=-6291456>阿班：</color><color=-1>少管我，我们又不是一起走\n。我爱什么时候走就什么时候走。</color>;BoxWidth=260;BoxPositionX=30;BoxPositionY=130;FrameStart=2440;FrameEnd=2760;AdvanceDelay=2;ButtonAdvance=0;SkipToEnd=1
+Text=<color=-6291456>吉姆：</color><color=-1>哟，还装硬汉呢？行，我先走啦\n！</color>;BoxWidth=300;BoxPositionX=30;BoxPositionY=130;FrameStart=2820;FrameEnd=3060;AdvanceDelay=2;ButtonAdvance=0;SkipToEnd=1
+Text=<color=-6291456>蒂娜：</color><color=-1>爸，路上小心。</color>;BoxWidth=300;BoxPositionX=30;BoxPositionY=130;FrameStart=3080;FrameEnd=3280;AdvanceDelay=2;ButtonAdvance=0;SkipToEnd=1
+Text=<color=-6291456>吉姆：</color><color=-1>我一直都很小心。</color>;BoxWidth=300;BoxPositionX=30;BoxPositionY=130;FrameStart=3300;FrameEnd=3500;AdvanceDelay=2;ButtonAdvance=0;SkipToEnd=1
+Text=<color=-6291456>蒂娜：</color><color=-1>……阿班，你怎么了？</color>;BoxWidth=300;BoxPositionX=30;BoxPositionY=130;FrameStart=3700;FrameEnd=3960;AdvanceDelay=2;ButtonAdvance=0;SkipToEnd=1
+Text=<color=-6291456>阿班：</color><color=-1>真不爽……我可不会这么轻\n易放过他！</color>;BoxWidth=270;BoxPositionX=30;BoxPositionY=130;FrameStart=4100;FrameEnd=4380;AdvanceDelay=2;ButtonAdvance=0;SkipToEnd=1

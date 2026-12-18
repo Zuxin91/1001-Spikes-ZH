@@ -1,0 +1,187 @@
+id	cutscene	english	chinese
+221	credits roll part 2\textlines	<color=-6291456>PRODUCER</color>	<color=-6291456>制作人</color>
+222	credits roll part 2\textlines	<color=-1>Tyrone Rodriguez</color>	<color=-1>Tyrone Rodriguez</color>
+223	credits roll part 3\textlines	<color=-6291456>CREATOR</color>	<color=-6291456>创作者</color>
+224	credits roll part 3\textlines	<color=-1>Samu Wosada</color>	<color=-1>Samu Wosada</color>
+225	credits roll part 4\textlines	<color=-6291456>DESIGNERS</color>	<color=-6291456>设计师</color>
+226	credits roll part 4\textlines	<color=-1>Samu Wosada</color>	<color=-1>Samu Wosada</color>
+227	credits roll part 4\textlines	<color=-1>Tyrone Rodriguez</color>	<color=-1>Tyrone Rodriguez</color>
+228	credits roll part 5\textlines	<color=-6291456>LEAD PROGRAMMER</color>	<color=-6291456>主程序员</color>
+229	credits roll part 5\textlines	<color=-1>Jeremy Stevens</color>	<color=-1>Jeremy Stevens</color>
+230	credits roll part 5\textlines	<color=-6291456>PROGRAMMING</color>	<color=-6291456>程序</color>
+231	credits roll part 5\textlines	<color=-1>John Goodrich</color>	<color=-1>John Goodrich</color>
+232	credits roll part 5\textlines	<color=-1>Tim Romero</color>	<color=-1>Tim Romero</color>
+233	credits roll part 5\textlines	<color=-1>Simon Parzer</color>	<color=-1>Simon Parzer</color>
+234	credits roll part 5\textlines	<color=-1>Borut Pfeifer</color>	<color=-1>Borut Pfeifer</color>
+235	credits roll part 6\textlines	<color=-6291456>LEVEL DESIGN</color>	<color=-6291456>关卡设计</color>
+236	credits roll part 6\textlines	<color=-1>Samu Wosada</color>	<color=-1>Samu Wosada</color>
+237	credits roll part 6\textlines	<color=-1>Tyrone Rodriguez</color>	<color=-1>Tyrone Rodriguez</color>
+238	credits roll part 6\textlines	<color=-1>Mark Major</color>	<color=-1>Mark Major</color>
+239	credits roll part 7\textlines	<color=-6291456>ART AND ANIMATION</color>	<color=-6291456>美术与动画</color>
+240	credits roll part 7\textlines	<color=-1>Samu Wosada</color>	<color=-1>Samu Wosada</color>
+241	credits roll part 7\textlines	<color=-1>Matt Kap</color>	<color=-1>Matt Kap</color>
+242	credits roll part 7\textlines	<color=-1>Michael Lambert</color>	<color=-1>Michael Lambert</color>
+243	credits roll part 7\textlines	<color=-1>Peter McAlpine</color>	<color=-1>Peter McAlpine</color>
+244	credits roll part 7\textlines	<color=-1>Tyrone Rodriguez</color>	<color=-1>Tyrone Rodriguez</color>
+245	credits roll part 8\textlines	<color=-6291456>SOUND DESIGN</color>	<color=-6291456>音效设计</color>
+246	credits roll part 8\textlines	<color=-1>Misoka</color>	<color=-1>Misoka</color>
+247	credits roll part 8\textlines	<color=-1>Rushjet1</color>	<color=-1>Rushjet1</color>
+248	credits roll part 8\textlines	<color=-6291456>STORY</color>	<color=-6291456>剧情</color>
+249	credits roll part 8\textlines	<color=-1>Samu Wosada</color>	<color=-1>Samu Wosada</color>
+250	credits roll part 8\textlines	<color=-1>Tyrone Rodriguez</color>	<color=-1>Tyrone Rodriguez</color>
+251	credits roll part 9\textlines	<color=-6291456>PRODUCTION ASSISTANT</color>	<color=-6291456>制作助理</color>
+252	credits roll part 9\textlines	<color=-1>Michael Stevens</color>	<color=-1>Michael Stevens</color>
+253	credits roll part 9\textlines	<color=-6291456>LEAD TESTER</color>	<color=-6291456>测试主管</color>
+254	credits roll part 9\textlines	<color=-1>Tadd Nuznov</color>	<color=-1>Tadd Nuznov</color>
+255	credits roll part 9\textlines	<color=-6291456>SPECIAL THANKS</color>	<color=-6291456>特别鸣谢</color>
+256	credits roll part 9\textlines	<color=-1>Miria, Maxx, Yoko, Yumichi and Cheech,</color>	<color=-1>Miria, Maxx, Yoko, Yumichi and Cheech,</color>
+257	credits roll part 9\textlines	<color=-1>Thanks Mom</color>	<color=-1>谢谢妈妈</color>
+258	credits roll part 9\textlines	<color=-1>Gail, Ray, Glen, Antonis, Chris, Jim, Paul,</color>	<color=-1>Gail, Ray, Glen, Antonis, Chris, Jim, Paul,</color>
+259	credits roll part 9\textlines	<color=-1>Shane, Brian, Nick, Alyssa, Alex, Rob, Jon,</color>	<color=-1>Shane, Brian, Nick, Alyssa, Alex, Rob, Jon,</color>
+260	credits roll part 9\textlines	<color=-1>Tommy, Lysianne, Ethan, Grant, Sean,</color>	<color=-1>Tommy, Lysianne, Ethan, Grant, Sean,</color>
+261	credits roll part 9\textlines	<color=-1>Leyck, Corey, Daisuke, Dan, Jon, Tiffany,</color>	<color=-1>Leyck, Corey, Daisuke, Dan, Jon, Tiffany,</color>
+262	credits roll part 9\textlines	<color=-1>Mario, Andrew, Kevin, Taeler, Mike, Casey,</color>	<color=-1>Mario, Andrew, Kevin, Taeler, Mike, Casey,</color>
+263	credits roll part 9\textlines	<color=-1>Minako, Taylor, Johnny, Matt, Maimoona,</color>	<color=-1>Minako, Taylor, Johnny, Matt, Maimoona,</color>
+264	credits roll part 9\textlines	<color=-1>Lindsay, Kimmie, Cody, Edmund, Lolo, Adam,</color>	<color=-1>Lindsay, Kimmie, Cody, Edmund, Lolo, Adam,</color>
+265	credits roll part 9\textlines	<color=-1>Hiro, Ricky, Michael, Roar, Oliver</color>	<color=-1>Hiro, Ricky, Michael, Roar, Oliver</color>
+266	credits roll\textlines	<color=-6291456>EXECUTIVE PRODUCER</color>	<color=-6291456>执行制片人</color>
+267	credits roll\textlines	<color=-1>Victor Rodriguez</color>	<color=-1>Victor Rodriguez</color>
+336	jim ending\textlines	If...	如果……
+337	jim ending\textlines	Old tales of true adventure,	那些关于真正冒险的古老传说，
+338	jim ending\textlines	traps and treasures, pitfalls and spikes,	陷阱与宝藏，深坑与尖刺，
+339	jim ending\textlines	sealed doors with hidden keys, moving statues and crawling creatures,	藏着钥匙的封印之门，会动的雕像与爬行的怪物，
+340	jim ending\textlines	precious gold shimmering just beyond molten magma...	滚烫岩浆尽头闪耀的珍贵黄金……
+341	jim ending\textlines	If these ancient trials fuel your passion for adventure, just as they have always fueled mine...	如果这些古老的试炼点燃了你的冒险激情，就像它们一直点燃着我的那样……
+342	jim ending\textlines	Then so be it!	那就这样吧！
+343	jim ending\textlines	Come and claim your legacy, if you dare!	有胆量，就来接过这份衣钵吧！
+344	jim ending\textlines	But...	但是……
+345	jim ending\textlines	If the old tales of Wynn and Trap Door Harry don't thrill you...	如果温恩和“活板门”哈里的老故事不能让你热血沸腾……
+346	jim ending\textlines	If  you think Atlantis and El Dorado are mere fiction,  and a life of modern convenience is what you seek...	如果你认为亚特兰蒂斯和埃尔多拉多只是虚构，一心只想追求现代便利的生活……
+347	jim ending\textlines	And if you truly believe, as you once said,	而如果你真的相信，就像你曾经说过的那样——
+348	jim ending\textlines	"""Treasure Islands are just myths."""	“金银岛不过是个神话。”
+349	jim ending\textlines	Then so be it!	那就这样吧！
+350	jim ending\textlines	But as for me, I'll join my beloved old adventurers in the next life,	但至于我，我就要在来世与我敬爱的老冒险家们重逢了，
+351	jim ending\textlines	with our precious pieces of eight!	带着我们珍贵的八里亚尔金币！
+352	jim opening\textlines	<color=-1>Fifteen men on a dead man's chest.</color>	<color=-1>十五个人扒着死人箱。</color>
+353	jim opening\textlines	<color=-1>Yo, ho, ho</color>	<color=-1>哟嗬嗬</color>
+354	jim opening\textlines	<color=-1>and a bottle of rum!</color>	<color=-1>再来一瓶朗姆酒！</color>
+355	jim opening\textlines	<color=-16777216>I'll say, meeting that old one-legged cook certainly changed my life.</color>	<color=-16777216>说真的，遇见那个独腿老厨子，彻底改变了我的一生。</color>
+356	jim opening\textlines	<color=-1>The man was a true adventurer.</color>	<color=-1>那人是个真正的冒险家。</color>
+357	jim opening\textlines	<color=-1>Always fighting for his life without hesitation.</color>	<color=-1>为了活命，他总是毫不犹豫地拼尽全力。</color>
+358	jim opening\textlines	<color=-1>Don't know if it was his intention... but I inherited that legacy.</color>	<color=-1>不知道那是不是他的本意……但我继承了这份衣钵。</color>
+359	jim opening\textlines	<color=-1>And I've made myself into a man worthy of it!</color>	<color=-1>而我也把自己磨炼成了配得上它的男人！</color>
+360	jim opening\textlines	<color=-1>Maybe it wasn't the right thing to do... </color>	<color=-1>也许当初不该那么做……</color>
+361	jim opening\textlines	<color=-1>Either way, that judgment will fall on whoever is next.</color>	<color=-1>不管怎样，功过是非就留给下一个人来评判吧。</color>
+362	jim opening\textlines	<color=-1>I was horrible to the women of my life.</color>	<color=-1>我对我生命中的女人们太差劲了。</color>
+363	jim opening\textlines	<color=-1>I left my daughter behind and left her with all my responsibilities-- I wasn't even present at my wife's deathbed.</color>	<color=-1>我抛下女儿，把一切责任都甩给了她——连妻子临终时我都不在身边。</color>
+364	jim opening\textlines	<color=-1>I know I'm a fool...</color>	<color=-1>我知道我是个傻瓜……</color>
+365	jim opening\textlines	<color=-1>And now, it seems I'm leaving this legacy to a child who I didn't mean to leave it to...</color>	<color=-1>而现在，我似乎要把这份衣钵传给一个我本不想传给的孩子……</color>
+366	jim opening\textlines	<color=-1>What the hell have you gotten yourself into, Jim...</color>	<color=-1>你究竟把自己搞成了什么鬼样子，吉姆……</color>
+367	jim opening\textlines	<color=-1>Did that?!</color>	<color=-1>真的假的？！</color>
+368	jim opening\textlines	"<color=-1>Did I just hear that parrot say, ""Pieces of eight...""</color>"	<color=-1>我刚才是不是听到那只鹦鹉说“八里亚尔金币……”？</color>
+481	sugimoto ending\textlines	<color=-6291456>Sugimoto:</color><color=-1> Phew, that was one terrifying building. I must admit though, whoever devised the place was sugoi!</color>	<color=-6291456>杉本：</color><color=-1> 呼，那栋建筑真是吓人。不过我得承认，设计那地方的人，真是斯国一！</color>
+482	sugimoto ending\textlines	"<color=-6291456>Sugimoto:</color><color=-1> Such excerrent and deadry technique! Not exactly ""Bushido"", I suppose... but more like ""Trap-do!""</color>"	<color=-6291456>杉本：</color><color=-1> 这技术真是绝妙又索命！算不上“武士道”吧……倒更像是“陷阱道”！</color>
+483	sugimoto ending\textlines	<color=-1>Sugimoto barely survived the Ukampa ruins, but he did not have a single negative thing to say about the experience.</color>	<color=-1>杉本在乌坎帕遗迹里九死一生，却对这段经历没有半句怨言。</color>
+484	sugimoto ending\textlines	"He recalls an old Bushido saying,  ""Life is a series of lessons""."	他想起一句古老的武士道格言：“人生就是一连串的教训。”
+485	sugimoto ending\textlines	No matter how dire the situation, he knows that with every risk there is an opportunity to learn something.	无论处境多么凶险，他都明白：每一次冒险，都藏着一次学习的机会。
+486	sugimoto ending\textlines	<color=-6291456>Sugimoto:</color><color=-1> Well, that was a very profitable adventure!</color>	<color=-6291456>杉本：</color><color=-1> 嗯，这可真是一趟收获满满的冒险！</color>
+487	sugimoto ending\textlines	<color=-1>The dozens of precious jewels scattered at his feet must have been worth a fortune.</color>	<color=-1>他脚边散落着几十颗珍贵的宝石，想必价值连城。</color>
+488	sugimoto ending\textlines	<color=-6291456>Sugimoto:</color><color=-1> With these I can afford to open Bushido associations all over the world, and then everyone can become a samurai... the day that my dream comes true is near!</color>	<color=-6291456>杉本：</color><color=-1> 有了这些，我就能在世界各地开办武士道协会，让所有人都能成为武士……我梦想成真的那一天不远了！</color>
+489	sugimoto ending\textlines	<color=-1>The young samurai is lost in his marvelous daydream.</color>	<color=-1>这位年轻的武士沉浸在自己美妙的白日梦中。</color>
+490	sugimoto ending\textlines	...He has no idea that in a few short weeks he'll be penniless again, when a charlatan named Conseil tricks him out of his newfound wealth...	……他完全不知道，短短几周后，一个名叫康塞尔的江湖骗子就会骗走他新得的财富，让他再度身无分文……
+491	sugimoto ending\textlines	However! There's no need to worry.	不过！不必担心。
+492	sugimoto ending\textlines	<color=-1>Like a true samurai, he will learn from his mistake.</color>	<color=-1>像真正的武士一样，他会从错误中吸取教训。</color>
+493	sugimoto ending\textlines	<color=-1>And one day, he will use his lessons to save the world!</color>	<color=-1>总有一天，他会用这些教训来拯救世界！</color>
+494	sugimoto opening\textlines	<color=-6291456>Sugimoto:</color><color=-1> HERRO!?</color>	<color=-6291456>杉本：</color><color=-1> 哈喽！？</color>
+495	sugimoto opening\textlines	<color=-6291456>Sugimoto:</color><color=-1> HERRO!? Is anyone there? </color>	<color=-6291456>杉本：</color><color=-1> 哈喽！？有人在吗？</color>
+496	sugimoto opening\textlines	<color=-6291456>Toucan:</color><color=-1> Sqwak Sqwakkety Sqwak!!!! </color>	<color=-6291456>巨嘴鸟：</color><color=-1> 嘎！嘎嘎嘎嘎！嘎——！！</color>
+497	sugimoto opening\textlines	<color=-6291456>Sugimoto:</color><color=-1> GAH!</color>	<color=-6291456>杉本：</color><color=-1> 哇啊！</color>
+498	sugimoto opening\textlines	<color=-6291456>Sugimoto:</color><color=-1> HERRO? ANYONE!? HERROOOO!!</color>	<color=-6291456>杉本：</color><color=-1> 哈喽？有人吗！？哈喽喽喽——！！</color>
+499	sugimoto opening\textlines	<color=-1>Sugimoto wanted to travel the world teaching the wonders of the way of Bushido. He boarded a ship with that passion at heart. How could he have known it would shipwreck?</color>	<color=-1>杉本想要周游世界，传播武士道的精妙。他怀着满腔热情登上了一艘船。他又怎会知道，这艘船会遭遇海难？</color>
+500	sugimoto opening\textlines	<color=-1>For six days now, he has wandered from the beach, fighting for his very life. </color>	<color=-1>六天来，他离开海滩四处流浪，为了活命拼死挣扎。</color>
+501	sugimoto opening\textlines	<color=-1>A lone samurai lost in the middle of a jungle.</color>	<color=-1>一个迷失在丛林深处的孤独武士。</color>
+502	sugimoto opening\textlines	<color=-6291456>Sugimoto:</color><color=-1> Hm? That over there, is that a building?</color>	<color=-6291456>杉本：</color><color=-1> 嗯？那边那个……是栋建筑吗？</color>
+503	sugimoto opening\textlines	<color=-6291456>Sugimoto:</color><color=-1> If I can reach it, maybe I'll find someone inside!</color>	<color=-6291456>杉本：</color><color=-1> 如果能到那儿，说不定里面会有人！</color>
+504	sugimoto opening\textlines	<color=-1>And so, Sugimoto rushed toward the structure, toward the ruins of Ukampa--an entrance to a hell of endless traps.</color>	<color=-1>于是，杉本朝那座建筑冲去，朝乌坎帕遗迹冲去——那是通往无尽陷阱地狱的入口。</color>
+505	sugimoto opening\textlines	<color=-1>He can't turn back now. Will this lone samurai live to see another day?</color>	<color=-1>他已经不能回头了。这位孤独的武士还能看到明天的太阳吗？</color>
+506	sugimoto opening\textlines	<color=-1>Rousy bird...</color>	<color=-1>臭鸟……</color>
+507	thompson ending\textlines	<color=-1>I emerged victorious from the collapsing ruin. </color>	<color=-1>我从正在崩塌的遗迹中胜利归来。</color>
+508	thompson ending\textlines	It was a treacherous path but I made it out alive.	这一路危机四伏，但我活着走了出来。
+509	thompson ending\textlines	Of course, I did. Would you expect any less of me?	当然，我做到了。我何曾让人失望过？
+510	thompson ending\textlines	If I couldn't overcome hardships like this, I wouldn't have what it takes to become President!	如果连这种困难都克服不了，我哪来的资格当总统！
+511	thompson ending\textlines	I'm one step closer to realizing my future of America with change. 	我离实现那个充满变革的美国未来，又近了一步。
+512	thompson ending\textlines	But I can't stop now, I must see more, endure more!	但我不能停下，我还要见识更多，承受更多！
+513	thompson ending\textlines	I must promote myself to earn the support millions of people!	我必须宣传自己，才能赢得千百万人的支持！
+514	thompson ending\textlines	My journey has only just begun! Yes I can!!	我的旅程才刚刚开始！没错，我能！！
+515	thompson opening\textlines	Americans... still believe in an America where anything's possible - they just don't think their leaders do.	美国人……仍然相信一个一切皆有可能的美国——只是他们认为领导人不信。
+516	thompson opening\textlines	I will be President one day!	总有一天，我会成为总统！
+517	thompson opening\textlines	<color=-1>If this American is ever going to achieve that goal, I need to travel the world with my own two feet and see the world with my own two eyes!</color>	<color=-1>如果这个美国人想要实现那个目标，我就必须靠自己的双脚走遍世界，用自己的双眼看清世界！</color>
+518	thompson opening\textlines	Finally! I've arrived at the Ukampa ruins in South America.	终于！我抵达了南美洲的乌坎帕遗迹。
+519	thompson opening\textlines	This ruin is filled with countless deadly traps. And from what I've heard, no one has yet to conquer them all.	这座遗迹里遍布无数致命陷阱。而且据我所知，至今还没有人能全部攻克。
+520	thompson opening\textlines	Surely this is the best place for me to challenge my superior intellect, strength, courage and luck.	这里无疑是最适合我挑战自己过人的智慧、力量、勇气和运气的地方。
+521	thompson opening\textlines	I'll need them all if I'm going to be President!	要想当总统，这四样我一样都不能少！
+522	thompson opening\textlines	I can do it, my trusty machine gun and I will return victorious!	我能做到，我和我可靠的机关枪一定会凯旋而归！
+523	thompson opening\textlines	LET'S DO THIS AMERICA!!	美国，我们上吧！！
+524	tina ending\textlines	<color=-16777216>Floors collapsing, flames roaring, deadly spikes everywhere!</color>	<color=-16777216>地板崩塌，烈焰咆哮，致命尖刺无处不在！</color>
+525	tina ending\textlines	<color=-16777216>After overcoming countless dangers, I realize that this is my true self.</color>	<color=-16777216>在克服了无数危险之后，我意识到，这才是真正的我。</color>
+526	tina ending\textlines	<color=-1>Right now, I am truly free.</color>	<color=-1>此刻，我真正自由了。</color>
+527	tina ending\textlines	<color=-1>Risking life and death with every step,</color>	<color=-1>每一步都冒着生命危险，</color>
+528	tina ending\textlines	<color=-1>taking my destiny in my own hands, and in my own heart.</color>	<color=-1>把命运握在自己手中，也握在自己心里。</color>
+529	tina ending\textlines	<color=-16777216>Is this who I really am...?</color>	<color=-16777216>这才是我真正的模样吗……？</color>
+530	tina ending\textlines	<color=-1>But the moment I saw the shimmer of golden petals in the depths of that dungeon,</color>	<color=-1>但当我看见那座地牢深处金色花瓣的微光时，</color>
+531	tina ending\textlines	<color=-1>I knew without a doubt.</color>	<color=-1>我便确信无疑。</color>
+532	tina ending\textlines	<color=-1>No!</color>	<color=-1>不！</color>
+533	tina ending\textlines	<color=-1>I am responsible for the Hawkins Foundation. I am Edward's wife, and the mother of Silver!</color>	<color=-1>我肩负着霍金斯基金会的责任。我是爱德华的妻子，是西尔弗的母亲！</color>
+534	tina ending\textlines	<color=-1>I am Tina Hawkins!</color>	<color=-1>我是蒂娜·霍金斯！</color>
+535	tina ending\textlines	<color=-1>The medicine made from the golden flower worked quickly. Within moments, Silver regained consciousness.</color>	<color=-1>用金色花朵制成的药起效很快。片刻之间，西尔弗就恢复了意识。</color>
+536	tina ending\textlines	<color=-16777216>And I returned to my life of quaint, peaceful days.</color>	<color=-16777216>而我又回到了那宁静而质朴的日子。</color>
+537	tina ending\textlines	<color=-1>Back to daily tasks and chores.</color>	<color=-1>回到日常的琐事和家务中。</color>
+538	tina ending\textlines	<color=-1>No danger waiting around every corner, no excitement with every step.</color>	<color=-1>不再有每个角落潜伏的危险，不再有每一步都相伴的刺激。</color>
+539	tina ending\textlines	<color=-1>But my most precious treasure still finds ways to surprise me.</color>	<color=-1>但我最珍贵的宝物，依然总能让我惊喜不断。</color>
+540	tina ending\textlines	<color=-1>See? Silver is crying again, looks like he fell and scraped his knee.</color>	<color=-1>瞧？西尔弗又哭了，看样子是摔了一跤，擦破了膝盖。</color>
+541	tina ending\textlines	<color=-1>Oh, and now another one of Edward's inventions has blown up on him. Look at all this mess!</color>	<color=-1>哦，还有，爱德华的另一项发明把他自己给炸了。看看这一团乱！</color>
+542	tina ending\textlines	<color=-16777216>In the end it's simple.</color>	<color=-16777216>说到底，其实很简单。</color>
+543	tina ending\textlines	<color=-1>My family is my Treasure Island.</color>	<color=-1>我的家人就是我的金银岛。</color>
+544	tina ending\textlines	<color=-1>As long as I have them, my life will never be without adventure!</color>	<color=-1>只要拥有他们，我的人生就永远不会缺少冒险！</color>
+545	tina opening\textlines	<color=-1>When I was forced to inherit my father's estate and take over his foundation,</color>	<color=-1>当我被迫继承父亲的产业、接管他的基金会时，</color>
+546	tina opening\textlines	<color=-1>my vision went blank.</color>	<color=-1>我的眼前一片空白。</color>
+547	tina opening\textlines	<color=-1>As his eldest child, I've tried my best to be a good and understanding daughter.</color>	<color=-1>作为他的长女，我一直努力做一个善良体贴的好女儿。</color>
+548	tina opening\textlines	<color=-1>But I am the daughter of the great Jim Hawkins. I want to travel the world and experience the thrill of adventure myself!</color>	<color=-1>但我是伟大的吉姆·霍金斯的女儿。我也想环游世界，亲自体验冒险的刺激！</color>
+549	tina opening\textlines	<color=-1>The foundation had become the chain that bound me. So much research to do, so many workers to manage.</color>	<color=-1>基金会成了束缚我的锁链。研究做不完，员工管不完。</color>
+550	tina opening\textlines	<color=-1>On the outside I'd smile and do my job, but on the inside I wasn't happy.</color>	<color=-1>表面上我笑着完成工作，可内心并不快乐。</color>
+551	tina opening\textlines	<color=-1>But... things are different now.</color>	<color=-1>可是……现在不一样了。</color>
+552	tina opening\textlines	<color=-1>I have my sweet husband Edward, he's a bit timid but he's a passionate inventor.</color>	<color=-1>我有了亲爱的丈夫爱德华，他有点胆小，却是个满怀热情的发明家。</color>
+553	tina opening\textlines	<color=-1>And I have my greatest treasure in the world, my four year old son Silver.</color>	<color=-1>我还有了世上最珍贵的宝物——我四岁的儿子西尔弗。</color>
+554	tina opening\textlines	<color=-1>Surrounded by my loving family,</color>	<color=-1>被亲爱的家人环绕着，</color>
+555	tina opening\textlines	<color=-1>I've created my own happiness in this quiet rural town.</color>	<color=-1>我在这座宁静的乡村小镇里，创造出了属于自己的幸福。</color>
+556	tina opening\textlines	<color=-1>Then one day, Silver caught a fever.</color>	<color=-1>然而有一天，西尔弗发烧了。</color>
+557	tina opening\textlines	<color=-1>A cold perhaps? But it wouldn't go away...</color>	<color=-1>也许只是感冒？可烧一直不退……</color>
+558	tina opening\textlines	<color=-1>After his examination, the doctor slowly turned to me. He told me that Silver is suffering from a very rare disease.</color>	<color=-1>检查结束后，医生缓缓转向我，告诉我西尔弗得了一种非常罕见的病。</color>
+559	tina opening\textlines	<color=-1>My vision went blank once again.</color>	<color=-1>我的眼前又一次一片空白。</color>
+560	tina opening\textlines	<color=-1></color>	<color=-1></color>
+561	tina opening\textlines	"<color=-1>""But there is one hope yet. There is a rare golden flower that blooms in the Ukampa ruins of South America. That flower holds the only known cure.""</color>"	<color=-1>“不过，还有一线希望。南美洲的乌坎帕遗迹里生长着一种罕见的金色花朵，那是目前已知唯一的解药。”</color>
+562	tina opening\textlines	<color=-1>Such a dangerous mission!</color>	<color=-1>多么危险的任务啊！</color>
+563	tina opening\textlines	<color=-1>But there's no time to waste.</color>	<color=-1>但已经没时间耽搁了。</color>
+564	tina opening\textlines	<color=-1>I took the first available flight to South America.</color>	<color=-1>我搭上了最早一班飞往南美洲的航班。</color>
+565	tina opening\textlines	"<color=-1>""Hold tight, baby. Mommy will come back with the cure!""</color>"	<color=-1>“撑住，宝贝。妈妈一定会带着解药回来的！”</color>
+590	zombie ending\textlines	His name is Thomas Jones.	他叫托马斯·琼斯。
+591	zombie ending\textlines	When he awoke, he was here.	他醒来时，就在这里了。
+592	zombie ending\textlines	Who is he? Why is he here?	他是谁？为什么会在这里？
+593	zombie ending\textlines	No memories... except for his name.	没有任何记忆……除了自己的名字。
+594	zombie ending\textlines	But his legs started walking north.	可他的双腿却开始向北走去。
+595	zombie ending\textlines	Through jungles, past borders.	穿过丛林，越过边境。
+596	zombie ending\textlines	His legs walked until he stood before a city in Oklahoma.	他的双腿一直走，直到他站在俄克拉何马州的一座城市前。
+597	zombie ending\textlines	What's waiting for him here?	这里有什么在等着他？
+598	zombie ending\textlines	Thomas still doesn't have any answers...	托马斯仍然得不到任何答案……
+599	zombie ending\textlines	<color=-1>But there's something warm and familiar waiting for him.</color>	<color=-1>但有某种温暖而熟悉的东西正在等着他。</color>
+600	zombie ending\textlines	<color=-1>How he knows, he can't say...</color>	<color=-1>他是怎么知道的，自己也说不清……</color>
+601	zombie ending\textlines	<color=-1>Somehow, he can just feel it.</color>	<color=-1>不知为何，他就是能感觉到。</color>
+602	zombie opening\textlines	<color=-1>He is Zombie.</color>	<color=-1>他，就是僵尸。</color>
+603	zombie opening\textlines	When he awoke, he was here.	他醒来时，就在这里了。
+604	zombie opening\textlines	<color=-1>Who is he? And why isn't he dead yet?</color>	<color=-1>他是谁？为什么他还没死？</color>
+605	zombie opening\textlines	No memories whatsoever.	一点记忆也没有。
+606	zombie opening\textlines	But this Zombie's legs kept walking south...	但这具僵尸的双腿却一直向南走去……
+607	zombie opening\textlines	past borders, through steamy jungles.	越过边境，穿过湿热的丛林。
+608	zombie opening\textlines	Zombie's legs walked until he stood before the ruins of Ukampa.	僵尸的双腿一直走，直到他站在乌坎帕遗迹前。
+609	zombie opening\textlines	<color=-1>But why? What's waiting for him in Ukampa?</color>	<color=-1>可为什么？乌坎帕有什么在等着他？</color>
+610	zombie opening\textlines	He doesn't have any answers.	他得不到任何答案。

@@ -1,0 +1,13 @@
+Text=<color=-6291456>杉本：</color><color=-1> 呼，那栋建筑真是吓人\n。不过我得承认，设计那地方的\n人，真是斯国一！</color>;BoxWidth=250;BoxPositionX=30;BoxPositionY=120;FrameStart=40;FrameEnd=420;AdvanceDelay=2;ButtonAdvance=0;SkipToEnd=1
+Text=<color=-6291456>杉本：</color><color=-1> 这技术真是绝妙又索命\n！算不上“武士道”吧……倒\n更像是“陷阱道”！</color>;BoxWidth=240;BoxPositionX=30;BoxPositionY=120;FrameStart=440;FrameEnd=800;AdvanceDelay=2;ButtonAdvance=0;SkipToEnd=1
+Text=<color=-1>杉本在乌坎帕遗迹里九死一生，却对\n这段经历没有半句怨言。</color>;BoxWidth=280;BoxPositionX=20;BoxPositionY=120;FrameStart=820;FrameEnd=1180;AdvanceDelay=2;ButtonAdvance=0;SkipToEnd=1
+Text=他想起一句古老的武士道格言：“人\n生就是一连串的教训。”;BoxWidth=280;BoxPositionX=20;BoxPositionY=120;FrameStart=1200;FrameEnd=1720;AdvanceDelay=2;ButtonAdvance=0;SkipToEnd=1
+Text=无论处境多么凶险，他都明白：每一\n次冒险，都藏着一次学习的机会。;BoxWidth=280;BoxPositionX=20;BoxPositionY=145;FrameStart=1380;FrameEnd=1720;AdvanceDelay=2;ButtonAdvance=0;SkipToEnd=1
+Text=<color=-6291456>杉本：</color><color=-1> 嗯，这可真是一趟收获满\n满的冒险！</color>;BoxWidth=260;BoxPositionX=20;BoxPositionY=120;FrameStart=1740;FrameEnd=1980;AdvanceDelay=2;ButtonAdvance=0;SkipToEnd=1
+Text=<color=-1>他脚边散落着几十颗珍贵的宝石，想\n必价值连城。</color>;BoxWidth=280;BoxPositionX=20;BoxPositionY=120;FrameStart=2000;FrameEnd=2300;AdvanceDelay=2;ButtonAdvance=0;SkipToEnd=1
+Text=<color=-6291456>杉本：</color><color=-1> 有了这些，我就能在世\n界各地开办武士道协会，让所\n有人都能成为武士……我梦想\n成真的那一天不远了！</color>;BoxWidth=240;BoxPositionX=30;BoxPositionY=120;FrameStart=2320;FrameEnd=2900;AdvanceDelay=2;ButtonAdvance=0;SkipToEnd=1
+Text=<color=-1>这位年轻的武士沉浸在自己美妙的白日\n梦中。</color>;BoxWidth=300;BoxPositionX=20;BoxPositionY=120;FrameStart=2920;FrameEnd=3560;AdvanceDelay=2;ButtonAdvance=0;SkipToEnd=1
+Text=……他完全不知道，短短几周后，一\n个名叫康塞尔的江湖骗子就会骗走他\n新得的财富，让他再度身无分文……;BoxWidth=280;BoxPositionX=20;BoxPositionY=140;FrameStart=3080;FrameEnd=3560;AdvanceDelay=2;ButtonAdvance=0;SkipToEnd=1
+Text=不过！不必担心。;BoxWidth=300;BoxPositionX=20;BoxPositionY=120;FrameStart=3580;FrameEnd=3980;AdvanceDelay=2;ButtonAdvance=0;SkipToEnd=1
+Text=<color=-1>像真正的武士一样，他会从错误中吸取\n教训。</color>;BoxWidth=300;BoxPositionX=20;BoxPositionY=140;FrameStart=3720;FrameEnd=3980;AdvanceDelay=2;ButtonAdvance=0;SkipToEnd=1
+Text=<color=-1>总有一天，他会用这些教训来拯救世界\n！</color>;BoxWidth=300;BoxPositionX=20;BoxPositionY=120;FrameStart=4000;FrameEnd=4400;AdvanceDelay=2;ButtonAdvance=0;SkipToEnd=1

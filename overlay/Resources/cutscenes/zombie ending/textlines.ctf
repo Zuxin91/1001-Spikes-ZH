@@ -1,0 +1,12 @@
+Text=他叫托马斯·琼斯。;BoxWidth=300;BoxPositionX=90;BoxPositionY=120;FrameStart=250;FrameEnd=500;AdvanceDelay=2;ButtonAdvance=0;SkipToEnd=1
+Text=他醒来时，就在这里了。;BoxWidth=300;BoxPositionX=86;BoxPositionY=120;FrameStart=520;FrameEnd=900;AdvanceDelay=2;ButtonAdvance=0;SkipToEnd=1
+Text=他是谁？为什么会在这里？;BoxWidth=300;BoxPositionX=90;BoxPositionY=135;FrameStart=690;FrameEnd=900;AdvanceDelay=2;ButtonAdvance=0;SkipToEnd=1
+Text=没有任何记忆……除了自己的名字。;BoxWidth=300;BoxPositionX=70;BoxPositionY=120;FrameStart=980;FrameEnd=1210;AdvanceDelay=2;ButtonAdvance=0;SkipToEnd=1
+Text=可他的双腿却开始向北走去。;BoxWidth=300;BoxPositionX=70;BoxPositionY=120;FrameStart=1320;FrameEnd=1590;AdvanceDelay=2;ButtonAdvance=0;SkipToEnd=1
+Text=穿过丛林，越过边境。;BoxWidth=300;BoxPositionX=80;BoxPositionY=135;FrameStart=1430;FrameEnd=1590;AdvanceDelay=2;ButtonAdvance=0;SkipToEnd=1
+Text=他的双腿一直走，直到他站在俄克拉何\n马州的一座城市前。;BoxWidth=300;BoxPositionX=22;BoxPositionY=120;FrameStart=1600;FrameEnd=1820;AdvanceDelay=2;ButtonAdvance=0;SkipToEnd=1
+Text=这里有什么在等着他？;BoxWidth=300;BoxPositionX=90;BoxPositionY=120;FrameStart=1880;FrameEnd=2140;AdvanceDelay=2;ButtonAdvance=0;SkipToEnd=1
+Text=托马斯仍然得不到任何答案……;BoxWidth=300;BoxPositionX=70;BoxPositionY=135;FrameStart=1960;FrameEnd=2140;AdvanceDelay=2;ButtonAdvance=0;SkipToEnd=1
+Text=<color=-1>但有某种温暖而熟悉的东西正在等着他\n。</color>;BoxWidth=300;BoxPositionX=25;BoxPositionY=120;FrameStart=2160;FrameEnd=2560;AdvanceDelay=2;ButtonAdvance=0;SkipToEnd=1
+Text=<color=-1>他是怎么知道的，自己也说不清……</color>;BoxWidth=300;BoxPositionX=88;BoxPositionY=135;FrameStart=2360;FrameEnd=2560;AdvanceDelay=2;ButtonAdvance=0;SkipToEnd=1
+Text=<color=-1>不知为何，他就是能感觉到。</color>;BoxWidth=300;BoxPositionX=90;BoxPositionY=80;FrameStart=2740;FrameEnd=3080;AdvanceDelay=2;ButtonAdvance=0;SkipToEnd=1

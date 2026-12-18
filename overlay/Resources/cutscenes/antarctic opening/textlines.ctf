@@ -1,0 +1,11 @@
+Text=<color=-6291456>阿班：</color><color=-1>……嗯？</color>;BoxWidth=300;BoxPositionX=90;BoxPositionY=135;FrameStart=1420;FrameEnd=1700;AdvanceDelay=2;ButtonAdvance=0;SkipToEnd=1
+Text=<color=-1>这是什么？</color>;BoxWidth=300;BoxPositionX=155;BoxPositionY=135;FrameStart=1500;FrameEnd=1700;AdvanceDelay=2;ButtonAdvance=0;SkipToEnd=1
+Text=<color=-6291456>阿班：</color><color=-1>……</color>;BoxWidth=300;BoxPositionX=118;BoxPositionY=140;FrameStart=2300;FrameEnd=2540;AdvanceDelay=3;ButtonAdvance=0;SkipToEnd=1
+Text=<color=-6291456>阿班：</color><color=-1>真不敢相信……你又耍了我\n一次，老头子。</color>;BoxWidth=260;BoxPositionX=30;BoxPositionY=140;FrameStart=2640;FrameEnd=2960;AdvanceDelay=2;ButtonAdvance=0;SkipToEnd=1
+Text=<color=-6291456>吉姆：</color><color=-1>“哟，你居然活着出来了\n？真是难得。不过我这个傻儿子\n居然能从遗迹深处活着爬出来，\n我还挺骄傲的。这是犒劳你的小\n礼物。”</color>;BoxWidth=255;BoxPositionX=30;BoxPositionY=128;FrameStart=3000;FrameEnd=3540;AdvanceDelay=2;ButtonAdvance=0;SkipToEnd=1
+Text=<color=-1>“我好像说过，我在那座地牢里差\n点死了十五回……可我从没说过我\n放弃了啊！”</color>;BoxWidth=265;BoxPositionX=30;BoxPositionY=128;FrameStart=3560;FrameEnd=4000;AdvanceDelay=2;ButtonAdvance=0;SkipToEnd=1
+Text=<color=-1>“我猜你打通遗迹之后，以为自己\n总算赢过我了。很抱歉扫了你的兴\n，可你还没赢过我呢，笨蛋！哈哈\n！”</color>;BoxWidth=260;BoxPositionX=30;BoxPositionY=128;FrameStart=4020;FrameEnd=4620;AdvanceDelay=2;ButtonAdvance=0;SkipToEnd=1
+Text=<color=-1>“总之，你要是真觉得自己有本事\n胜过你这位传奇老爸，那就再放马\n过来吧！</color>;BoxWidth=260;BoxPositionX=30;BoxPositionY=128;FrameStart=4640;FrameEnd=5180;AdvanceDelay=2;ButtonAdvance=0;SkipToEnd=1
+Text=<color=-1>——爱你的……老爸”</color>;BoxWidth=300;BoxPositionX=200;BoxPositionY=160;FrameStart=4900;FrameEnd=5180;AdvanceDelay=2;ButtonAdvance=0;SkipToEnd=1
+Text=<color=-6291456>阿班：</color><color=-1>……可恶，老爸……</color>;BoxWidth=300;BoxPositionX=100;BoxPositionY=128;FrameStart=5380;FrameEnd=5680;AdvanceDelay=2;ButtonAdvance=0;SkipToEnd=1
+Text=<color=-1>可恶！</color>;BoxWidth=300;BoxPositionX=159;BoxPositionY=140;FrameStart=2400;FrameEnd=2540;AdvanceDelay=2;ButtonAdvance=0;SkipToEnd=1

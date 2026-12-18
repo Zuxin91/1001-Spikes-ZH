@@ -1,0 +1,9 @@
+Text=<color=-1>他，就是僵尸。</color>;BoxWidth=300;BoxPositionX=123;BoxPositionY=130;FrameStart=30;FrameEnd=230;AdvanceDelay=2;ButtonAdvance=0;SkipToEnd=1
+Text=他醒来时，就在这里了。;BoxWidth=300;BoxPositionX=90;BoxPositionY=145;FrameStart=100;FrameEnd=230;AdvanceDelay=2;ButtonAdvance=0;SkipToEnd=1
+Text=<color=-1>他是谁？为什么他还没死？</color>;BoxWidth=300;BoxPositionX=65;BoxPositionY=130;FrameStart=240;FrameEnd=475;AdvanceDelay=2;ButtonAdvance=0;SkipToEnd=1
+Text=一点记忆也没有。;BoxWidth=300;BoxPositionX=100;BoxPositionY=145;FrameStart=340;FrameEnd=475;AdvanceDelay=2;ButtonAdvance=0;SkipToEnd=1
+Text=但这具僵尸的双腿却一直向南走去……;BoxWidth=300;BoxPositionX=60;BoxPositionY=130;FrameStart=490;FrameEnd=940;AdvanceDelay=2;ButtonAdvance=0;SkipToEnd=1
+Text=越过边境，穿过湿热的丛林。;BoxWidth=300;BoxPositionX=66;BoxPositionY=145;FrameStart=680;FrameEnd=940;AdvanceDelay=2;ButtonAdvance=0;SkipToEnd=1
+Text=僵尸的双腿一直走，直到他\n站在乌坎帕遗迹前。;BoxWidth=212;BoxPositionX=55;BoxPositionY=133;FrameStart=980;FrameEnd=1240;AdvanceDelay=2;ButtonAdvance=0;SkipToEnd=1
+Text=<color=-1>可为什么？乌坎帕有什么在等着他？</color>;BoxWidth=300;BoxPositionX=55;BoxPositionY=133;FrameStart=1360;FrameEnd=1670;AdvanceDelay=2;ButtonAdvance=0;SkipToEnd=1
+Text=他得不到任何答案。;BoxWidth=300;BoxPositionX=86;BoxPositionY=80;FrameStart=1860;FrameEnd=2160;AdvanceDelay=2;ButtonAdvance=0;SkipToEnd=1

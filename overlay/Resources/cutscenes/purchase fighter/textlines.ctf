@@ -1,0 +1,10 @@
+Text=<color=-6291456>阿班：</color><color=-1>这活儿我接了，不过……你\n确定报酬很丰厚吧？</color>;BoxWidth=270;BoxPositionX=30;BoxPositionY=140;FrameStart=160;FrameEnd=420;AdvanceDelay=2;ButtonAdvance=0;SkipToEnd=1
+Text=<color=-6291456>康塞尔：</color><color=-1>这可是个绝佳的传销工作\n，嘿嘿！所以我才得收你制服费嘛\n！</color>;BoxWidth=260;BoxPositionX=30;BoxPositionY=140;FrameStart=460;FrameEnd=860;AdvanceDelay=2;ButtonAdvance=0;SkipToEnd=1
+Text=<color=-6291456>康塞尔：</color><color=-1>你只要穿上这身体面的制\n服，在城里转悠一会儿，再多拉几\n个冤大头——我是说会员！小菜一\n碟！</color>;BoxWidth=268;BoxPositionX=30;BoxPositionY=140;FrameStart=880;FrameEnd=1340;AdvanceDelay=2;ButtonAdvance=0;SkipToEnd=1
+Text=<color=-6291456>阿班：</color><color=-1>等等，你不是说这活儿要去\n格斗街吗？还有这根本不是制服，\n这分明是——怎么一股汗臭味？</color>;BoxWidth=260;BoxPositionX=30;BoxPositionY=140;FrameStart=1380;FrameEnd=1780;AdvanceDelay=2;ButtonAdvance=0;SkipToEnd=1
+Text=<color=-6291456>康塞尔：</color><color=-1>我说的是，你也许会遇上\n来自世界各地的战士！</color>;BoxWidth=270;BoxPositionX=30;BoxPositionY=140;FrameStart=1820;FrameEnd=2120;AdvanceDelay=2;ButtonAdvance=0;SkipToEnd=1
+Text=<color=-6291456>阿班：</color><color=-1>……</color>;BoxWidth=300;BoxPositionX=140;BoxPositionY=130;FrameStart=2900;FrameEnd=3120;AdvanceDelay=3;ButtonAdvance=0;SkipToEnd=1
+Text=<color=-6291456>男孩：</color><color=-1>嘿，大叔！您这年纪还玩角\n色扮演，是不是有点太老了？那味\n儿是从您身上飘出来的吧？</color>;BoxWidth=270;BoxPositionX=30;BoxPositionY=130;FrameStart=3160;FrameEnd=3520;AdvanceDelay=2;ButtonAdvance=0;SkipToEnd=1
+Text=<color=-6291456>阿班：</color><color=-1>呜嘎啊啊啊啊啊啊啊啊！！</color>;BoxWidth=300;BoxPositionX=80;BoxPositionY=135;FrameStart=3700;FrameEnd=3980;AdvanceDelay=2;ButtonAdvance=0;SkipToEnd=1
+Text=<color=-6291456>阿班：</color><color=-1>我要成为世界最强！</color>;BoxWidth=270;BoxPositionX=30;BoxPositionY=140;FrameStart=2160;FrameEnd=2440;AdvanceDelay=2;ButtonAdvance=0;SkipToEnd=1
+Text=<color=-6291456>康塞尔：</color><color=-1>你当然可以。</color>;BoxWidth=270;BoxPositionX=30;BoxPositionY=140;FrameStart=2480;FrameEnd=2760;AdvanceDelay=2;ButtonAdvance=0;SkipToEnd=1

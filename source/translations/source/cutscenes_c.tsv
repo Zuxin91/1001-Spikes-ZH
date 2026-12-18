@@ -1,0 +1,187 @@
+id	cutscene	english	chinese
+221	credits roll part 2\textlines	<color=-6291456>PRODUCER</color>	
+222	credits roll part 2\textlines	<color=-1>Tyrone Rodriguez</color>	
+223	credits roll part 3\textlines	<color=-6291456>CREATOR</color>	
+224	credits roll part 3\textlines	<color=-1>Samu Wosada</color>	
+225	credits roll part 4\textlines	<color=-6291456>DESIGNERS</color>	
+226	credits roll part 4\textlines	<color=-1>Samu Wosada</color>	
+227	credits roll part 4\textlines	<color=-1>Tyrone Rodriguez</color>	
+228	credits roll part 5\textlines	<color=-6291456>LEAD PROGRAMMER</color>	
+229	credits roll part 5\textlines	<color=-1>Jeremy Stevens</color>	
+230	credits roll part 5\textlines	<color=-6291456>PROGRAMMING</color>	
+231	credits roll part 5\textlines	<color=-1>John Goodrich</color>	
+232	credits roll part 5\textlines	<color=-1>Tim Romero</color>	
+233	credits roll part 5\textlines	<color=-1>Simon Parzer</color>	
+234	credits roll part 5\textlines	<color=-1>Borut Pfeifer</color>	
+235	credits roll part 6\textlines	<color=-6291456>LEVEL DESIGN</color>	
+236	credits roll part 6\textlines	<color=-1>Samu Wosada</color>	
+237	credits roll part 6\textlines	<color=-1>Tyrone Rodriguez</color>	
+238	credits roll part 6\textlines	<color=-1>Mark Major</color>	
+239	credits roll part 7\textlines	<color=-6291456>ART AND ANIMATION</color>	
+240	credits roll part 7\textlines	<color=-1>Samu Wosada</color>	
+241	credits roll part 7\textlines	<color=-1>Matt Kap</color>	
+242	credits roll part 7\textlines	<color=-1>Michael Lambert</color>	
+243	credits roll part 7\textlines	<color=-1>Peter McAlpine</color>	
+244	credits roll part 7\textlines	<color=-1>Tyrone Rodriguez</color>	
+245	credits roll part 8\textlines	<color=-6291456>SOUND DESIGN</color>	
+246	credits roll part 8\textlines	<color=-1>Misoka</color>	
+247	credits roll part 8\textlines	<color=-1>Rushjet1</color>	
+248	credits roll part 8\textlines	<color=-6291456>STORY</color>	
+249	credits roll part 8\textlines	<color=-1>Samu Wosada</color>	
+250	credits roll part 8\textlines	<color=-1>Tyrone Rodriguez</color>	
+251	credits roll part 9\textlines	<color=-6291456>PRODUCTION ASSISTANT</color>	
+252	credits roll part 9\textlines	<color=-1>Michael Stevens</color>	
+253	credits roll part 9\textlines	<color=-6291456>LEAD TESTER</color>	
+254	credits roll part 9\textlines	<color=-1>Tadd Nuznov</color>	
+255	credits roll part 9\textlines	<color=-6291456>SPECIAL THANKS</color>	
+256	credits roll part 9\textlines	<color=-1>Miria, Maxx, Yoko, Yumichi and Cheech,</color>	
+257	credits roll part 9\textlines	<color=-1>Thanks Mom</color>	
+258	credits roll part 9\textlines	<color=-1>Gail, Ray, Glen, Antonis, Chris, Jim, Paul,</color>	
+259	credits roll part 9\textlines	<color=-1>Shane, Brian, Nick, Alyssa, Alex, Rob, Jon,</color>	
+260	credits roll part 9\textlines	<color=-1>Tommy, Lysianne, Ethan, Grant, Sean,</color>	
+261	credits roll part 9\textlines	<color=-1>Leyck, Corey, Daisuke, Dan, Jon, Tiffany,</color>	
+262	credits roll part 9\textlines	<color=-1>Mario, Andrew, Kevin, Taeler, Mike, Casey,</color>	
+263	credits roll part 9\textlines	<color=-1>Minako, Taylor, Johnny, Matt, Maimoona,</color>	
+264	credits roll part 9\textlines	<color=-1>Lindsay, Kimmie, Cody, Edmund, Lolo, Adam,</color>	
+265	credits roll part 9\textlines	<color=-1>Hiro, Ricky, Michael, Roar, Oliver</color>	
+266	credits roll\textlines	<color=-6291456>EXECUTIVE PRODUCER</color>	
+267	credits roll\textlines	<color=-1>Victor Rodriguez</color>	
+336	jim ending\textlines	If...	
+337	jim ending\textlines	Old tales of true adventure,	
+338	jim ending\textlines	traps and treasures, pitfalls and spikes,	
+339	jim ending\textlines	sealed doors with hidden keys, moving statues and crawling creatures,	
+340	jim ending\textlines	precious gold shimmering just beyond molten magma...	
+341	jim ending\textlines	If these ancient trials fuel your passion for adventure, just as they have always fueled mine...	
+342	jim ending\textlines	Then so be it!	
+343	jim ending\textlines	Come and claim your legacy, if you dare!	
+344	jim ending\textlines	But...	
+345	jim ending\textlines	If the old tales of Wynn and Trap Door Harry don't thrill you...	
+346	jim ending\textlines	If  you think Atlantis and El Dorado are mere fiction,  and a life of modern convenience is what you seek...	
+347	jim ending\textlines	And if you truly believe, as you once said,	
+348	jim ending\textlines	"""Treasure Islands are just myths."""	
+349	jim ending\textlines	Then so be it!	
+350	jim ending\textlines	But as for me, I'll join my beloved old adventurers in the next life,	
+351	jim ending\textlines	with our precious pieces of eight!	
+352	jim opening\textlines	<color=-1>Fifteen men on a dead man's chest.</color>	
+353	jim opening\textlines	<color=-1>Yo, ho, ho</color>	
+354	jim opening\textlines	<color=-1>and a bottle of rum!</color>	
+355	jim opening\textlines	<color=-16777216>I'll say, meeting that old one-legged cook certainly changed my life.</color>	
+356	jim opening\textlines	<color=-1>The man was a true adventurer.</color>	
+357	jim opening\textlines	<color=-1>Always fighting for his life without hesitation.</color>	
+358	jim opening\textlines	<color=-1>Don't know if it was his intention... but I inherited that legacy.</color>	
+359	jim opening\textlines	<color=-1>And I've made myself into a man worthy of it!</color>	
+360	jim opening\textlines	<color=-1>Maybe it wasn't the right thing to do... </color>	
+361	jim opening\textlines	<color=-1>Either way, that judgment will fall on whoever is next.</color>	
+362	jim opening\textlines	<color=-1>I was horrible to the women of my life.</color>	
+363	jim opening\textlines	<color=-1>I left my daughter behind and left her with all my responsibilities-- I wasn't even present at my wife's deathbed.</color>	
+364	jim opening\textlines	<color=-1>I know I'm a fool...</color>	
+365	jim opening\textlines	<color=-1>And now, it seems I'm leaving this legacy to a child who I didn't mean to leave it to...</color>	
+366	jim opening\textlines	<color=-1>What the hell have you gotten yourself into, Jim...</color>	
+367	jim opening\textlines	<color=-1>Did that?!</color>	
+368	jim opening\textlines	"<color=-1>Did I just hear that parrot say, ""Pieces of eight...""</color>"	
+481	sugimoto ending\textlines	<color=-6291456>Sugimoto:</color><color=-1> Phew, that was one terrifying building. I must admit though, whoever devised the place was sugoi!</color>	
+482	sugimoto ending\textlines	"<color=-6291456>Sugimoto:</color><color=-1> Such excerrent and deadry technique! Not exactly ""Bushido"", I suppose... but more like ""Trap-do!""</color>"	
+483	sugimoto ending\textlines	<color=-1>Sugimoto barely survived the Ukampa ruins, but he did not have a single negative thing to say about the experience.</color>	
+484	sugimoto ending\textlines	"He recalls an old Bushido saying,  ""Life is a series of lessons""."	
+485	sugimoto ending\textlines	No matter how dire the situation, he knows that with every risk there is an opportunity to learn something.	
+486	sugimoto ending\textlines	<color=-6291456>Sugimoto:</color><color=-1> Well, that was a very profitable adventure!</color>	
+487	sugimoto ending\textlines	<color=-1>The dozens of precious jewels scattered at his feet must have been worth a fortune.</color>	
+488	sugimoto ending\textlines	<color=-6291456>Sugimoto:</color><color=-1> With these I can afford to open Bushido associations all over the world, and then everyone can become a samurai... the day that my dream comes true is near!</color>	
+489	sugimoto ending\textlines	<color=-1>The young samurai is lost in his marvelous daydream.</color>	
+490	sugimoto ending\textlines	...He has no idea that in a few short weeks he'll be penniless again, when a charlatan named Conseil tricks him out of his newfound wealth...	
+491	sugimoto ending\textlines	However! There's no need to worry.	
+492	sugimoto ending\textlines	<color=-1>Like a true samurai, he will learn from his mistake.</color>	
+493	sugimoto ending\textlines	<color=-1>And one day, he will use his lessons to save the world!</color>	
+494	sugimoto opening\textlines	<color=-6291456>Sugimoto:</color><color=-1> HERRO!?</color>	
+495	sugimoto opening\textlines	<color=-6291456>Sugimoto:</color><color=-1> HERRO!? Is anyone there? </color>	
+496	sugimoto opening\textlines	<color=-6291456>Toucan:</color><color=-1> Sqwak Sqwakkety Sqwak!!!! </color>	
+497	sugimoto opening\textlines	<color=-6291456>Sugimoto:</color><color=-1> GAH!</color>	
+498	sugimoto opening\textlines	<color=-6291456>Sugimoto:</color><color=-1> HERRO? ANYONE!? HERROOOO!!</color>	
+499	sugimoto opening\textlines	<color=-1>Sugimoto wanted to travel the world teaching the wonders of the way of Bushido. He boarded a ship with that passion at heart. How could he have known it would shipwreck?</color>	
+500	sugimoto opening\textlines	<color=-1>For six days now, he has wandered from the beach, fighting for his very life. </color>	
+501	sugimoto opening\textlines	<color=-1>A lone samurai lost in the middle of a jungle.</color>	
+502	sugimoto opening\textlines	<color=-6291456>Sugimoto:</color><color=-1> Hm? That over there, is that a building?</color>	
+503	sugimoto opening\textlines	<color=-6291456>Sugimoto:</color><color=-1> If I can reach it, maybe I'll find someone inside!</color>	
+504	sugimoto opening\textlines	<color=-1>And so, Sugimoto rushed toward the structure, toward the ruins of Ukampa--an entrance to a hell of endless traps.</color>	
+505	sugimoto opening\textlines	<color=-1>He can't turn back now. Will this lone samurai live to see another day?</color>	
+506	sugimoto opening\textlines	<color=-1>Rousy bird...</color>	
+507	thompson ending\textlines	<color=-1>I emerged victorious from the collapsing ruin. </color>	
+508	thompson ending\textlines	It was a treacherous path but I made it out alive.	
+509	thompson ending\textlines	Of course, I did. Would you expect any less of me?	
+510	thompson ending\textlines	If I couldn't overcome hardships like this, I wouldn't have what it takes to become President!	
+511	thompson ending\textlines	I'm one step closer to realizing my future of America with change. 	
+512	thompson ending\textlines	But I can't stop now, I must see more, endure more!	
+513	thompson ending\textlines	I must promote myself to earn the support millions of people!	
+514	thompson ending\textlines	My journey has only just begun! Yes I can!!	
+515	thompson opening\textlines	Americans... still believe in an America where anything's possible - they just don't think their leaders do.	
+516	thompson opening\textlines	I will be President one day!	
+517	thompson opening\textlines	<color=-1>If this American is ever going to achieve that goal, I need to travel the world with my own two feet and see the world with my own two eyes!</color>	
+518	thompson opening\textlines	Finally! I've arrived at the Ukampa ruins in South America.	
+519	thompson opening\textlines	This ruin is filled with countless deadly traps. And from what I've heard, no one has yet to conquer them all.	
+520	thompson opening\textlines	Surely this is the best place for me to challenge my superior intellect, strength, courage and luck.	
+521	thompson opening\textlines	I'll need them all if I'm going to be President!	
+522	thompson opening\textlines	I can do it, my trusty machine gun and I will return victorious!	
+523	thompson opening\textlines	LET'S DO THIS AMERICA!!	
+524	tina ending\textlines	<color=-16777216>Floors collapsing, flames roaring, deadly spikes everywhere!</color>	
+525	tina ending\textlines	<color=-16777216>After overcoming countless dangers, I realize that this is my true self.</color>	
+526	tina ending\textlines	<color=-1>Right now, I am truly free.</color>	
+527	tina ending\textlines	<color=-1>Risking life and death with every step,</color>	
+528	tina ending\textlines	<color=-1>taking my destiny in my own hands, and in my own heart.</color>	
+529	tina ending\textlines	<color=-16777216>Is this who I really am...?</color>	
+530	tina ending\textlines	<color=-1>But the moment I saw the shimmer of golden petals in the depths of that dungeon,</color>	
+531	tina ending\textlines	<color=-1>I knew without a doubt.</color>	
+532	tina ending\textlines	<color=-1>No!</color>	
+533	tina ending\textlines	<color=-1>I am responsible for the Hawkins Foundation. I am Edward's wife, and the mother of Silver!</color>	
+534	tina ending\textlines	<color=-1>I am Tina Hawkins!</color>	
+535	tina ending\textlines	<color=-1>The medicine made from the golden flower worked quickly. Within moments, Silver regained consciousness.</color>	
+536	tina ending\textlines	<color=-16777216>And I returned to my life of quaint, peaceful days.</color>	
+537	tina ending\textlines	<color=-1>Back to daily tasks and chores.</color>	
+538	tina ending\textlines	<color=-1>No danger waiting around every corner, no excitement with every step.</color>	
+539	tina ending\textlines	<color=-1>But my most precious treasure still finds ways to surprise me.</color>	
+540	tina ending\textlines	<color=-1>See? Silver is crying again, looks like he fell and scraped his knee.</color>	
+541	tina ending\textlines	<color=-1>Oh, and now another one of Edward's inventions has blown up on him. Look at all this mess!</color>	
+542	tina ending\textlines	<color=-16777216>In the end it's simple.</color>	
+543	tina ending\textlines	<color=-1>My family is my Treasure Island.</color>	
+544	tina ending\textlines	<color=-1>As long as I have them, my life will never be without adventure!</color>	
+545	tina opening\textlines	<color=-1>When I was forced to inherit my father's estate and take over his foundation,</color>	
+546	tina opening\textlines	<color=-1>my vision went blank.</color>	
+547	tina opening\textlines	<color=-1>As his eldest child, I've tried my best to be a good and understanding daughter.</color>	
+548	tina opening\textlines	<color=-1>But I am the daughter of the great Jim Hawkins. I want to travel the world and experience the thrill of adventure myself!</color>	
+549	tina opening\textlines	<color=-1>The foundation had become the chain that bound me. So much research to do, so many workers to manage.</color>	
+550	tina opening\textlines	<color=-1>On the outside I'd smile and do my job, but on the inside I wasn't happy.</color>	
+551	tina opening\textlines	<color=-1>But... things are different now.</color>	
+552	tina opening\textlines	<color=-1>I have my sweet husband Edward, he's a bit timid but he's a passionate inventor.</color>	
+553	tina opening\textlines	<color=-1>And I have my greatest treasure in the world, my four year old son Silver.</color>	
+554	tina opening\textlines	<color=-1>Surrounded by my loving family,</color>	
+555	tina opening\textlines	<color=-1>I've created my own happiness in this quiet rural town.</color>	
+556	tina opening\textlines	<color=-1>Then one day, Silver caught a fever.</color>	
+557	tina opening\textlines	<color=-1>A cold perhaps? But it wouldn't go away...</color>	
+558	tina opening\textlines	<color=-1>After his examination, the doctor slowly turned to me. He told me that Silver is suffering from a very rare disease.</color>	
+559	tina opening\textlines	<color=-1>My vision went blank once again.</color>	
+560	tina opening\textlines	<color=-1></color>	
+561	tina opening\textlines	"<color=-1>""But there is one hope yet. There is a rare golden flower that blooms in the Ukampa ruins of South America. That flower holds the only known cure.""</color>"	
+562	tina opening\textlines	<color=-1>Such a dangerous mission!</color>	
+563	tina opening\textlines	<color=-1>But there's no time to waste.</color>	
+564	tina opening\textlines	<color=-1>I took the first available flight to South America.</color>	
+565	tina opening\textlines	"<color=-1>""Hold tight, baby. Mommy will come back with the cure!""</color>"	
+590	zombie ending\textlines	His name is Thomas Jones.	
+591	zombie ending\textlines	When he awoke, he was here.	
+592	zombie ending\textlines	Who is he? Why is he here?	
+593	zombie ending\textlines	No memories... except for his name.	
+594	zombie ending\textlines	But his legs started walking north.	
+595	zombie ending\textlines	Through jungles, past borders.	
+596	zombie ending\textlines	His legs walked until he stood before a city in Oklahoma.	
+597	zombie ending\textlines	What's waiting for him here?	
+598	zombie ending\textlines	Thomas still doesn't have any answers...	
+599	zombie ending\textlines	<color=-1>But there's something warm and familiar waiting for him.</color>	
+600	zombie ending\textlines	<color=-1>How he knows, he can't say...</color>	
+601	zombie ending\textlines	<color=-1>Somehow, he can just feel it.</color>	
+602	zombie opening\textlines	<color=-1>He is Zombie.</color>	
+603	zombie opening\textlines	When he awoke, he was here.	
+604	zombie opening\textlines	<color=-1>Who is he? And why isn't he dead yet?</color>	
+605	zombie opening\textlines	No memories whatsoever.	
+606	zombie opening\textlines	But this Zombie's legs kept walking south...	
+607	zombie opening\textlines	past borders, through steamy jungles.	
+608	zombie opening\textlines	Zombie's legs walked until he stood before the ruins of Ukampa.	
+609	zombie opening\textlines	<color=-1>But why? What's waiting for him in Ukampa?</color>	
+610	zombie opening\textlines	He doesn't have any answers.	

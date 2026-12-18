@@ -1,0 +1,13 @@
+Text=<color=-1>找到了，那就是老头子最宝贝的背包。</color>;BoxWidth=300;BoxPositionX=45;BoxPositionY=60;FrameStart=100;FrameEnd=1050;AdvanceDelay=3;ButtonAdvance=0;SkipToEnd=1
+Text=<color=-1>里面有一只空口粮袋、一个用\n光的燃料瓶，还有一堆旧破烂\n。</color>;BoxWidth=230;BoxPositionX=45;BoxPositionY=80;FrameStart=400;FrameEnd=1050;AdvanceDelay=3;ButtonAdvance=0;SkipToEnd=1
+Text=<color=-1>……还有一张磨旧的照片。</color>;BoxWidth=300;BoxPositionX=45;BoxPositionY=112;FrameStart=740;FrameEnd=1050;AdvanceDelay=3;ButtonAdvance=0;SkipToEnd=1
+Text=<color=-1>照片里，我看到了少女时代的姐\n姐，</color>;BoxWidth=250;BoxPositionX=45;BoxPositionY=125;FrameStart=1180;FrameEnd=1580;AdvanceDelay=2;ButtonAdvance=0;SkipToEnd=1
+Text=<color=-1>一位漂亮的女人，</color>;BoxWidth=300;BoxPositionX=120;BoxPositionY=145;FrameStart=1360;FrameEnd=1580;AdvanceDelay=2;ButtonAdvance=0;SkipToEnd=1
+Text=<color=-1>还有年轻时的老头子，抱着一个\n小男婴，一脸手足无措。</color>;BoxWidth=250;BoxPositionX=45;BoxPositionY=125;FrameStart=1610;FrameEnd=2040;AdvanceDelay=2;ButtonAdvance=0;SkipToEnd=1
+Text=<color=-1>经历了这一切，这张照片是我找\n到的关于老头子的唯一线索。</color>;BoxWidth=250;BoxPositionX=45;BoxPositionY=125;FrameStart=2080;FrameEnd=2720;AdvanceDelay=2;ButtonAdvance=0;SkipToEnd=1
+Text=<color=-1>说真的，这不该让我意外才对。</color>;BoxWidth=300;BoxPositionX=80;BoxPositionY=155;FrameStart=2360;FrameEnd=2720;AdvanceDelay=2;ButtonAdvance=0;SkipToEnd=1
+Text=<color=-1>……但我知道，在我心底，一直\n觉得他还在某个地方活着。</color>;BoxWidth=250;BoxPositionX=45;BoxPositionY=125;FrameStart=2760;FrameEnd=3080;AdvanceDelay=2;ButtonAdvance=0;SkipToEnd=1
+Text=<color=-1>“活该，你个老不死的……”</color>;BoxWidth=300;BoxPositionX=75;BoxPositionY=125;FrameStart=3140;FrameEnd=3840;AdvanceDelay=2;ButtonAdvance=0;SkipToEnd=1
+Text=<color=-1>可就算嘴上这么说，我……</color>;BoxWidth=300;BoxPositionX=80;BoxPositionY=145;FrameStart=3440;FrameEnd=3840;AdvanceDelay=2;ButtonAdvance=0;SkipToEnd=1
+Text=<color=-1>还是忍不住羡慕起老头子，羡慕\n他那不平凡的一生。</color>;BoxWidth=250;BoxPositionX=45;BoxPositionY=122;FrameStart=3900;FrameEnd=4750;AdvanceDelay=2;ButtonAdvance=0;SkipToEnd=1
+Text=<color=-1>一场又一场疯狂的冒险，直到最\n后一刻。</color>;BoxWidth=250;BoxPositionX=45;BoxPositionY=152;FrameStart=4280;FrameEnd=4750;AdvanceDelay=2;ButtonAdvance=0;SkipToEnd=1

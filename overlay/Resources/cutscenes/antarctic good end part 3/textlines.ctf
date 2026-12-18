@@ -1,0 +1,3 @@
+Text=<color=-6291456>阿班：</color><color=-1>就算拼上我这条命……</color>;BoxWidth=300;BoxPositionX=70;BoxPositionY=155;FrameStart=260;FrameEnd=520;AdvanceDelay=2;ButtonAdvance=0;SkipToEnd=1
+Text=<color=-6291456>阿班：</color><color=-1>我也要拉你垫背！！</color>;BoxWidth=300;BoxPositionX=82;BoxPositionY=130;FrameStart=540;FrameEnd=800;AdvanceDelay=2;ButtonAdvance=0;SkipToEnd=1
+Text=<color=-6291456>吉姆：</color><color=-1>嗯……我是不是玩过头了？</color>;BoxWidth=300;BoxPositionX=100;BoxPositionY=110;FrameStart=1380;FrameEnd=1640;AdvanceDelay=2;ButtonAdvance=0;SkipToEnd=1

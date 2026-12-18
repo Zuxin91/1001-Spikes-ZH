@@ -1,0 +1,8 @@
+Text=<color=-6291456>阿班：</color><color=-1>你知道我最讨厌玩角色扮演\n。这活儿我接了，不过……你确定\n报酬很丰厚吧？</color>;BoxWidth=270;BoxPositionX=30;BoxPositionY=140;FrameStart=160;FrameEnd=480;AdvanceDelay=2;ButtonAdvance=0;SkipToEnd=1
+Text=<color=-6291456>康塞尔：</color><color=-1>你这不是在玩角色扮演，\n这可是配得上骑士的盔甲！</color>;BoxWidth=260;BoxPositionX=30;BoxPositionY=140;FrameStart=520;FrameEnd=780;AdvanceDelay=2;ButtonAdvance=0;SkipToEnd=1
+Text=<color=-6291456>康塞尔：</color><color=-1>你只要穿上这套盔甲，在\n村子里转上几圈就行。</color>;BoxWidth=260;BoxPositionX=30;BoxPositionY=140;FrameStart=800;FrameEnd=1100;AdvanceDelay=2;ButtonAdvance=0;SkipToEnd=1
+Text=<color=-6291456>阿班：</color><color=-1>可这是泡沫和纸板做的啊…\n…</color>;BoxWidth=270;BoxPositionX=30;BoxPositionY=140;FrameStart=1140;FrameEnd=1400;AdvanceDelay=2;ButtonAdvance=0;SkipToEnd=1
+Text=<color=-6291456>康塞尔：</color><color=-1>骑士得保持轻便，才能救\n少女、斩恶魔啊！</color>;BoxWidth=260;BoxPositionX=30;BoxPositionY=140;FrameStart=1440;FrameEnd=1760;AdvanceDelay=2;ButtonAdvance=0;SkipToEnd=1
+Text=<color=-6291456>男孩：</color><color=-1>嘿，先生，您的戏服好像\n在太阳底下化掉了。</color>;BoxWidth=255;BoxPositionX=30;BoxPositionY=130;FrameStart=1900;FrameEnd=2180;AdvanceDelay=2;ButtonAdvance=0;SkipToEnd=1
+Text=<color=-6291456>阿班：</color><color=-1>……</color>;BoxWidth=270;BoxPositionX=140;BoxPositionY=130;FrameStart=2220;FrameEnd=2440;AdvanceDelay=3;ButtonAdvance=0;SkipToEnd=1
+Text=<color=-6291456>阿班：</color><color=-1>怎么又来了！！康塞——尔——\n！！</color>;BoxWidth=300;BoxPositionX=70;BoxPositionY=135;FrameStart=2620;FrameEnd=2900;AdvanceDelay=2;ButtonAdvance=0;SkipToEnd=1
