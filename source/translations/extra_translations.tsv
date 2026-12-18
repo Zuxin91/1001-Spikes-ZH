@@ -15,3 +15,79 @@ Ancient rag claiming to be the #1 Video-Game Tips Magazine.	一本自称“第�
 Thompsoncare	汤普森医保
 This levy --don't call it a tax-- is for your own good.	这项收费——别管它叫税——可是为了你好。
 Opening Theme	开场主题曲
+# v1.2 UI additions (file select / character select / results / item pickup / title aliases)
+[MENU ACCEPT] STAGE SELECT	[MENU ACCEPT] 关卡选择
+[MENU BACK] CHARACTER SELECT	[MENU BACK] 角色选择
+[MENU SPECIAL] RETRY	[MENU SPECIAL] 重试
+[MENU ACCEPT] NEXT STAGE	[MENU ACCEPT] 下一关
+[MENU BACK] WORLD MAP	[MENU BACK] 世界地图
+Collected Antarctic	已收集南极
+Skull Collected	已收集头骨
+RIP IN PEACE!	安息吧！
+Congraturations!	太棒了！
+But your babe is in another ruin.	不过你的宝贝在另一处遗迹里。
+Let's a new adventure!	开始新的冒险吧！
+SIMPLETONS!	笨蛋们！
+YOU CAN'T STOP MY MILACLE.	你们拦不住我的奇迹。
+HA-HA-HA-HA-HA!	哈哈哈哈哈！
+CHASE THE CULTISTS	击退邪教
+TO SAVE A SACRIFICE GIRL!	去拯救被献祭的少女！
+STAGE CLEAR!	关卡完成！
+CONGRATULATIONS!	太棒了！
+YOU SAVED SACRIFICE MADEN.	你救出了被献祭的少女。
+BUT YOUR ADVENTURE IS NEVER END.	但你的冒险永远不会结束。
+LET'S GO TO NEXT STAGE!	前往下一关吧！
+Antarctic Bad Ending	南极 坏结局
+Curly Brace Opening	卡莉·布莱斯 开场
+President Thompson Opening	汤普森总统 开场
+Jim Hawkins Opening	吉姆·霍金斯 开场
+Tina Hawkins Opening	蒂娜·霍金斯 开场
+Aban Hawkins Opening	阿班·霍金斯 开场
+Golden Vase Intro	金花瓶 开场
+Stage Skip	跳关
+Antarctic Key	南极之钥
+Skip any level with this little item! For cheaters only, keke.. 	用这个小道具跳过任意关卡！只给作弊者，嘿嘿……
+[Jim's Keepsake]\nYou Find a Empty Water Bottle...	[吉姆的遗物]\n你找到了一个空水瓶……
+[Jim's Keepsake]\nYou Find a Empty Ammo Box...	[吉姆的遗物]\n你找到了一个空弹药箱……
+[Jim's Keepsake]\nYou Find a Empty Food Can...	[吉姆的遗物]\n你找到了一个空食品盒……
+[Jim's Keepsake]\nYou Find a Jim's Shot Gun...	[吉姆的遗物]\n你找到了吉姆的散弹枪……
+ABAN HAWKINS	阿班·霍金斯
+ANTARCTIC ABAN	南极阿班
+SPACE MARINE ABAN	星际战士阿班
+SLAYER ABAN	屠戮者阿班
+FIGHTER ABAN	格斗家阿班
+SOLDIER ABAN	士兵阿班
+KNIGHT ABAN	骑士阿班
+NINJA ABAN	忍者阿班
+TINA HAWKINS	蒂娜·霍金斯
+JIM HAWKINS	吉姆·霍金斯
+PRESIDENT THOMPSON	汤普森总统
+SUGIMOTO	杉本
+ZOMBIE	僵尸
+COMMANDER VIDEO	指挥官Video
+JUNI	朱妮
+CURLY BRACE	卡莉·布莱斯
+NYX	妮克斯
+EL TESTIGO	见证者
+Time: %s	时间：%s
+Best: %s	最佳：%s
+%s Part %d	%s 第%d部分
+Aban	阿班
+Hawkins	霍金斯
+Tina	蒂娜
+Jim	吉姆
+Antarctic	南极
+Space	星际
+Marine	战士
+Slayer	屠戮者
+Fighter	格斗家
+Soldier	士兵
+Knight	骑士
+Ninja	忍者
+President	总统
+Thompson	汤普森
+Commander	指挥官
+Curly	卡莉
+Brace	布莱斯
+El	见证
+Testigo	者

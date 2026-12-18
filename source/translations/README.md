@@ -8,7 +8,7 @@
 | `ui_levels_zh.tsv` | Chinese level names, endings and tutorial messages. |
 | `cutscenes_a_zh.tsv`, `cutscenes_b_zh.tsv`, `cutscenes_c_zh.tsv` | Chinese cutscene text lines (610 entries). |
 | `source/` | English source TSVs for comparison/reference. |
-| `extra_translations.tsv` | Manual additions/overrides used when building the runtime dictionary. |
+| `extra_translations.tsv` | Manual additions/overrides used when building the runtime dictionary. v1.2 adds UI strings found by scanning the executable (file-select/character-select prompts, results/ending labels, item pickup messages, cutscene-title aliases) and word-level character-name pieces. |
 | `GLOSSARY.md` | Terminology and proper-noun choices. |
 
 The runtime dictionary is the file actually read by the game at
@@ -28,3 +28,13 @@ If a changed or new string introduces characters that are not in the current
 extended fonts, rebuild the fonts with `../tools/build_fonts.py` (requires the
 original game fonts and the BDFs in `../fonts/`).  The current 1,440 non-ASCII glyph
 range covers all text in this version.
+
+## Character card names
+
+The file-select / character-select card splits a character name at spaces and
+draws each word separately (for example `Aban Hawkins` becomes `Aban` and
+`Hawkins`).  The full-name entries are still used by other screens, but the
+runtime dictionary must also contain each word; those extra entries live in
+`extra_translations.tsv`.  The all-caps look of the card comes from the game's
+small-caps button font, not from the source string.  If you add or change a
+character name, add both its full form and every space-separated word.
