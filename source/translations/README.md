@@ -26,5 +26,5 @@ may reorder `%s`/`%d`; the runtime substitutes placeholders by type.
 
 If a changed or new string introduces characters that are not in the current
 extended fonts, rebuild the fonts with `../tools/build_fonts.py` (requires the
-original game fonts and the BDFs in `../fonts/`).  The current 1,436 non-ASCII glyph
+original game fonts and the BDFs in `../fonts/`).  The current 1,440 non-ASCII glyph
 range covers all text in this version.

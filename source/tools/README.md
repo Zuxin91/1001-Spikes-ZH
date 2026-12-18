@@ -42,12 +42,12 @@ of the original game.
 | `build_dictionary.py` | Build the runtime `translations.tsv` from the UI translation TSVs. |
 | `build_fonts.py` | Build the five extended `.fnt`/`.png` fonts and `zh_map.bin` from the original fonts and the BDF sources. |
 | `rebuild_cutscenes.py` | Rebuild the translated `textlines.ctf` files, with BoxWidth pre-wrapping. |
-| `build_levels.py` | Patch the tutorial `Message` strings in the selected `.lvl` files (binary-safe). |
+| `build_levels.py` | Patch the tutorial/NPC `Message` strings in the selected `.lvl` files (array and scalar forms; binary-safe). |
 | `wrap_text.py` | Pre-wrapping helper used by `rebuild_cutscenes.py`; includes a `UTF-8`/`BoxWidth` safety check. |
 | `bdf.py` | Minimal BDF glyph parser used by `build_fonts.py`. |
 | `gen_hook_header.py` | Generate `../engine/hook_stubs.h` from the assembly stubs. |
 | `gen_hooks.py`, `gen_glyph_stubs.py` | Earlier helper scripts for stub generation. |
-| `make_ui_sources.py` | Extract/assemble UI strings from the game's executable and known UI tables. |
+| `make_ui_sources.py` | Extract/assemble UI strings from the game's executable and known UI tables, including array- and scalar-form level `Message` strings. |
 | `make_loc_sources.py` | Extract cutscene text lines into source TSVs. |
 | `extract_messages.py`, `inspect_levels.py` | Level-message analysis helpers. |
 

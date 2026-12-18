@@ -84,17 +84,35 @@ L082	tutorial	He said the harder the\njourney, the greater\nthe joy of success.	
 L083	tutorial	Apparently that used to be\nthe way it was, whatever...\nno check points here.		关卡内教学/对话；保留 [TAG] 与 \n
 L084	tutorial	Through that door is Ukampa\nruins, are you ready?		关卡内教学/对话；保留 [TAG] 与 \n
 L085	tutorial	Last chance to go home, otherwise\nprepare yourself for a world of pain!		关卡内教学/对话；保留 [TAG] 与 \n
-L086	ending	Having failed to complete all the trials inside the Antarctic, %s was never heard from again...		南极失败结局；保留 %s
-L087	ending	Having failed to complete all the trials inside the Ukampa temple, %s was never heard from again...		乌坎帕失败结局；保留 %s
-L088	ending	%s had seen many great adventures, but ultimately was met with death\n                    \n\nOr was she...		失落关卡失败文本（女性）；保留 %s 与换行/空白
-L089	ending	%s had seen many great adventures, but ultimately was met with death\n                    \n\nOr was he...		失落关卡失败文本（男性）；保留 %s 与换行/空白
-L090	ending	Despite the adventurers best efforts, The Lost Levels proved too much a challenge. Perhaps one day they will return to find the treasures within.		失落关卡失败文本（无角色名）
-L091	ending	Despite her best efforts, The Lost Levels proved too much a challenge for %s. Perhaps one day she will return to find the treasures within.		失落关卡失败文本（女性）；保留 %s
-L092	ending	Despite his best efforts, The Lost Levels proved too much a challenge for %s. Perhaps one day he will return to find the treasures within.		失落关卡失败文本（男性）；保留 %s
-L093	ending	You Gatta Lost Artifact!\n[The Key of Beggar]		丢失神器提示；保留换行与方括号
-L094	ending	You Gatta Lost Artifact!\n[The Key of Peddler]		丢失神器提示；保留换行与方括号
-L095	ending	You Gatta Lost Artifact!\n[The Key of Fair Lady]		丢失神器提示；保留换行与方括号
-L096	ending	You Gatta Lost Artifact!\n[The Key of Soverign]		丢失神器提示；保留换行与方括号
-L097	ending	You Gatta Lost Artifact!\n[The Key of Ukampa]		丢失神器提示；保留换行与方括号
-L098	ending	You Gatta Lost Artifact!\n[The Key of Serpentis]		丢失神器提示；保留换行与方括号
-L099	ending	[Jim's Keepsake]\nYou Find a Jim's Backpack...		吉姆的背包提示；保留换行与方括号
+L086	tutorial	[SMALL JUMP] is for short jump\nJump up to one block.		关卡内教学/对话；保留 [TAG] 与 \n
+L087	tutorial	Get the key and exit the\ndoor in each level! Simple, yeah?\nAlrighty, move right along!		关卡内教学/对话；保留 [TAG] 与 \n
+L088	tutorial	[SMALL JUMP] : Jump\n[SHOOT 1]/[SHOOT 2] : Attack\n[LARGE JUMP] : High Jump		关卡内教学/对话；保留 [TAG] 与 \n
+L089	tutorial	Try a high jump at the\nedge of the cliff above\nWatch out for the\nhole below though!		关卡内教学/对话；保留 [TAG] 与 \n
+L090	tutorial	So many spikes, so much death...\nBe careful, watch your step!		关卡内教学/对话；保留 [TAG] 与 \n
+L091	tutorial	Ohh awesome!! You got it!\nBut I heard you gotta get the skull and exit the\nlevel without dying to make it count...\nI wonder what that means...		关卡内教学/对话；保留 [TAG] 与 \n
+L092	tutorial	Watch it, the statues\nspit poisonous spikes!\nTime your jumps carefully.		关卡内教学/对话；保留 [TAG] 与 \n
+L093	tutorial	There are statue types that\nreact to you and suddenly activate.\nRemember to keep that in mind!		关卡内教学/对话；保留 [TAG] 与 \n
+L094	tutorial	Oh, hi there! Blocks like the\none behind me can be pushed\nout of the way.		关卡内教学/对话；保留 [TAG] 与 \n
+L095	tutorial	Be aware, don't\nlet your guard down!		关卡内教学/对话；保留 [TAG] 与 \n
+L096	tutorial	I feel asleep!!		关卡内教学/对话；保留 [TAG] 与 \n
+L097	tutorial	If you get stuck,\nbring up the menu and 'RETRY'.\n(Press [PAUSE] to open menu)		关卡内教学/对话；保留 [TAG] 与 \n
+L098	tutorial	You can shoot darts\nwith your own weapon\nif you're quick.		关卡内教学/对话；保留 [TAG] 与 \n
+L099	tutorial	[SHOOT 1] or [SHOOT 2] Attack\nYou can have limited\nprojectiles on-screen.		关卡内教学/对话；保留 [TAG] 与 \n
+L100	tutorial	Just keep going even if\nit looks like a dead end.		关卡内教学/对话；保留 [TAG] 与 \n
+L101	tutorial	Don't let your guard down,\nalways be on the look out!		关卡内教学/对话；保留 [TAG] 与 \n
+L102	tutorial	Alright, remember what you went\nthrough. You're on your own buddy.		关卡内教学/对话；保留 [TAG] 与 \n
+L103	tutorial	It's good to carefully\nscout complicated traps\nfrom a safe area.		关卡内教学/对话；保留 [TAG] 与 \n
+L104	ending	Having failed to complete all the trials inside the Antarctic, %s was never heard from again...		南极失败结局；保留 %s
+L105	ending	Having failed to complete all the trials inside the Ukampa temple, %s was never heard from again...		乌坎帕失败结局；保留 %s
+L106	ending	%s had seen many great adventures, but ultimately was met with death\n                    \n\nOr was she...		失落关卡失败文本（女性）；保留 %s 与换行/空白
+L107	ending	%s had seen many great adventures, but ultimately was met with death\n                    \n\nOr was he...		失落关卡失败文本（男性）；保留 %s 与换行/空白
+L108	ending	Despite the adventurers best efforts, The Lost Levels proved too much a challenge. Perhaps one day they will return to find the treasures within.		失落关卡失败文本（无角色名）
+L109	ending	Despite her best efforts, The Lost Levels proved too much a challenge for %s. Perhaps one day she will return to find the treasures within.		失落关卡失败文本（女性）；保留 %s
+L110	ending	Despite his best efforts, The Lost Levels proved too much a challenge for %s. Perhaps one day he will return to find the treasures within.		失落关卡失败文本（男性）；保留 %s
+L111	ending	You Gatta Lost Artifact!\n[The Key of Beggar]		丢失神器提示；保留换行与方括号
+L112	ending	You Gatta Lost Artifact!\n[The Key of Peddler]		丢失神器提示；保留换行与方括号
+L113	ending	You Gatta Lost Artifact!\n[The Key of Fair Lady]		丢失神器提示；保留换行与方括号
+L114	ending	You Gatta Lost Artifact!\n[The Key of Soverign]		丢失神器提示；保留换行与方括号
+L115	ending	You Gatta Lost Artifact!\n[The Key of Ukampa]		丢失神器提示；保留换行与方括号
+L116	ending	You Gatta Lost Artifact!\n[The Key of Serpentis]		丢失神器提示；保留换行与方括号
+L117	ending	[Jim's Keepsake]\nYou Find a Jim's Backpack...		吉姆的背包提示；保留换行与方括号

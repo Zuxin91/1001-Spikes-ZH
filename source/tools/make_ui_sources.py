@@ -275,12 +275,21 @@ for va in (0x4f7f24, 0x4f7f2c, 0x4f7f34, 0x4f7f3c):
     add('levels', 'world_label', s_at(va), '世界标签')
 # tutorial messages
 msgs = []
+# Array form: Message = { "line 1", "line 2" };
 for f in sorted(glob.glob('Resources/levels/*.lvl')):
     s = open(f, encoding='utf-8', errors='replace').read()
     for m in re.finditer(r'Message\s*=\s*\{(.*?)\};', s, re.S):
         for q in re.findall(r'"((?:[^"\\]|\\.)*)"', m.group(1), re.S):
             if q not in msgs:
                 msgs.append(q)
+# Scalar form: Message = "line 1\nline 2";
+# Appended after array-form messages so the existing tutorial IDs stay stable.
+for f in sorted(glob.glob('Resources/levels/*.lvl')):
+    s = open(f, encoding='utf-8', errors='replace').read()
+    for m in re.finditer(r'Message\s*=\s*"((?:[^"\\]|\\.)*)"\s*;', s, re.S):
+        q = m.group(1)
+        if q not in msgs:
+            msgs.append(q)
 for q in msgs:
     add('levels', 'tutorial', q, '关卡内教学/对话；保留 [TAG] 与 \\n')
 # failure/ending narration

@@ -84,17 +84,35 @@ L082	tutorial	He said the harder the\njourney, the greater\nthe joy of success.	
 L083	tutorial	Apparently that used to be\nthe way it was, whatever...\nno check points here.	据说以前就是这么回事，\n管他呢……\n反正这里没有检查点。	关卡内教学/对话；保留 [TAG] 与 \n
 L084	tutorial	Through that door is Ukampa\nruins, are you ready?	穿过那扇门就是乌坎帕\n遗迹，你准备好了吗？	关卡内教学/对话；保留 [TAG] 与 \n
 L085	tutorial	Last chance to go home, otherwise\nprepare yourself for a world of pain!	这是你回家的最后机会，\n否则就做好迎接痛苦世界的准备吧！	关卡内教学/对话；保留 [TAG] 与 \n
-L086	ending	Having failed to complete all the trials inside the Antarctic, %s was never heard from again...	由于未能完成南极的全部试炼，%s从此杳无音讯……	南极失败结局；保留 %s
-L087	ending	Having failed to complete all the trials inside the Ukampa temple, %s was never heard from again...	由于未能完成乌坎帕神殿的全部试炼，%s从此杳无音讯……	乌坎帕失败结局；保留 %s
-L088	ending	%s had seen many great adventures, but ultimately was met with death\n                    \n\nOr was she...	%s曾经历过许多伟大的冒险，但最终还是难逃一死\n                    \n\n又或者，她并没有死……	失落关卡失败文本（女性）；保留 %s 与换行/空白
-L089	ending	%s had seen many great adventures, but ultimately was met with death\n                    \n\nOr was he...	%s曾经历过许多伟大的冒险，但最终还是难逃一死\n                    \n\n又或者，他并没有死……	失落关卡失败文本（男性）；保留 %s 与换行/空白
-L090	ending	Despite the adventurers best efforts, The Lost Levels proved too much a challenge. Perhaps one day they will return to find the treasures within.	尽管冒险者们竭尽全力，失落关卡还是太难了。也许有一天，他们会回来寻找其中的宝藏。	失落关卡失败文本（无角色名）
-L091	ending	Despite her best efforts, The Lost Levels proved too much a challenge for %s. Perhaps one day she will return to find the treasures within.	尽管%s竭尽全力，失落关卡对她来说还是太难了。也许有一天，她会回来寻找其中的宝藏。	失落关卡失败文本（女性）；保留 %s
-L092	ending	Despite his best efforts, The Lost Levels proved too much a challenge for %s. Perhaps one day he will return to find the treasures within.	尽管%s竭尽全力，失落关卡对他来说还是太难了。也许有一天，他会回来寻找其中的宝藏。	失落关卡失败文本（男性）；保留 %s
-L093	ending	You Gatta Lost Artifact!\n[The Key of Beggar]	你弄丢了神器！\n[乞丐之钥]	丢失神器提示；保留换行与方括号
-L094	ending	You Gatta Lost Artifact!\n[The Key of Peddler]	你弄丢了神器！\n[小贩之钥]	丢失神器提示；保留换行与方括号
-L095	ending	You Gatta Lost Artifact!\n[The Key of Fair Lady]	你弄丢了神器！\n[淑女之钥]	丢失神器提示；保留换行与方括号
-L096	ending	You Gatta Lost Artifact!\n[The Key of Soverign]	你弄丢了神器！\n[君王之钥]	丢失神器提示；保留换行与方括号
-L097	ending	You Gatta Lost Artifact!\n[The Key of Ukampa]	你弄丢了神器！\n[乌坎帕之钥]	丢失神器提示；保留换行与方括号
-L098	ending	You Gatta Lost Artifact!\n[The Key of Serpentis]	你弄丢了神器！\n[塞彭提斯之钥]	丢失神器提示；保留换行与方括号
-L099	ending	[Jim's Keepsake]\nYou Find a Jim's Backpack...	[吉姆的遗物]\n你找到了吉姆的背包……	吉姆的背包提示；保留换行与方括号
+L086	tutorial	[SMALL JUMP] is for short jump\nJump up to one block.	[SMALL JUMP] 用于短跳\n可以向上跳一个方块。	关卡内教学/对话；保留 [TAG] 与 \n
+L087	tutorial	Get the key and exit the\ndoor in each level! Simple, yeah?\nAlrighty, move right along!	拿到钥匙，从每关的\n门离开！很简单吧？\n好了，继续往右走吧！	关卡内教学/对话；保留 [TAG] 与 \n
+L088	tutorial	[SMALL JUMP] : Jump\n[SHOOT 1]/[SHOOT 2] : Attack\n[LARGE JUMP] : High Jump	[SMALL JUMP]：跳跃\n[SHOOT 1]/[SHOOT 2]：攻击\n[LARGE JUMP]：高跳	关卡内教学/对话；保留 [TAG] 与 \n
+L089	tutorial	Try a high jump at the\nedge of the cliff above\nWatch out for the\nhole below though!	试着从上方崖边\n高跳\n不过要小心下面\n有个洞！	关卡内教学/对话；保留 [TAG] 与 \n
+L090	tutorial	So many spikes, so much death...\nBe careful, watch your step!	尖刺这么多，会死人的……\n小心点，注意脚下！	关卡内教学/对话；保留 [TAG] 与 \n
+L091	tutorial	Ohh awesome!! You got it!\nBut I heard you gotta get the skull and exit the\nlevel without dying to make it count...\nI wonder what that means...	哦，太棒了！！你成功了！\n不过听说要拿到头骨\n并且不死通关才算数……\n那是什么意思呢……	关卡内教学/对话；保留 [TAG] 与 \n
+L092	tutorial	Watch it, the statues\nspit poisonous spikes!\nTime your jumps carefully.	小心，那些雕像会\n吐出有毒的尖刺！\n跳的时候要把握好时机。	关卡内教学/对话；保留 [TAG] 与 \n
+L093	tutorial	There are statue types that\nreact to you and suddenly activate.\nRemember to keep that in mind!	有些雕像会对你的动作\n作出反应，突然启动。\n要记住这一点！	关卡内教学/对话；保留 [TAG] 与 \n
+L094	tutorial	Oh, hi there! Blocks like the\none behind me can be pushed\nout of the way.	哦，你好！像我身后的\n这种方块，可以\n移到一边去。	关卡内教学/对话；保留 [TAG] 与 \n
+L095	tutorial	Be aware, don't\nlet your guard down!	当心，别\n大意！	关卡内教学/对话；保留 [TAG] 与 \n
+L096	tutorial	I feel asleep!!	我睡着了！！	关卡内教学/对话；保留 [TAG] 与 \n
+L097	tutorial	If you get stuck,\nbring up the menu and 'RETRY'.\n(Press [PAUSE] to open menu)	如果卡住了，\n打开菜单选择“重试”。\n（按 [PAUSE] 打开菜单）	关卡内教学/对话；保留 [TAG] 与 \n
+L098	tutorial	You can shoot darts\nwith your own weapon\nif you're quick.	只要动作够快，\n你也能用自己的武器\n射出飞镖。	关卡内教学/对话；保留 [TAG] 与 \n
+L099	tutorial	[SHOOT 1] or [SHOOT 2] Attack\nYou can have limited\nprojectiles on-screen.	[SHOOT 1] 或 [SHOOT 2] 攻击\n屏幕上能同时出现的\n投射物不会太多。	关卡内教学/对话；保留 [TAG] 与 \n
+L100	tutorial	Just keep going even if\nit looks like a dead end.	就算看起来像死路，\n也继续往前走。	关卡内教学/对话；保留 [TAG] 与 \n
+L101	tutorial	Don't let your guard down,\nalways be on the look out!	别大意，\n随时留意四周！	关卡内教学/对话；保留 [TAG] 与 \n
+L102	tutorial	Alright, remember what you went\nthrough. You're on your own buddy.	好了，记住你经历的\n一切。接下来靠你自己了，伙计。	关卡内教学/对话；保留 [TAG] 与 \n
+L103	tutorial	It's good to carefully\nscout complicated traps\nfrom a safe area.	在安全的地方\n好好留意复杂的陷阱，\n这是个好主意。	关卡内教学/对话；保留 [TAG] 与 \n
+L104	ending	Having failed to complete all the trials inside the Antarctic, %s was never heard from again...	由于未能完成南极的全部试炼，%s从此杳无音讯……	南极失败结局；保留 %s
+L105	ending	Having failed to complete all the trials inside the Ukampa temple, %s was never heard from again...	由于未能完成乌坎帕神殿的全部试炼，%s从此杳无音讯……	乌坎帕失败结局；保留 %s
+L106	ending	%s had seen many great adventures, but ultimately was met with death\n                    \n\nOr was she...	%s曾经历过许多伟大的冒险，但最终还是难逃一死\n                    \n\n又或者，她并没有死……	失落关卡失败文本（女性）；保留 %s 与换行/空白
+L107	ending	%s had seen many great adventures, but ultimately was met with death\n                    \n\nOr was he...	%s曾经历过许多伟大的冒险，但最终还是难逃一死\n                    \n\n又或者，他并没有死……	失落关卡失败文本（男性）；保留 %s 与换行/空白
+L108	ending	Despite the adventurers best efforts, The Lost Levels proved too much a challenge. Perhaps one day they will return to find the treasures within.	尽管冒险者们竭尽全力，失落关卡还是太难了。也许有一天，他们会回来寻找其中的宝藏。	失落关卡失败文本（无角色名）
+L109	ending	Despite her best efforts, The Lost Levels proved too much a challenge for %s. Perhaps one day she will return to find the treasures within.	尽管%s竭尽全力，失落关卡对她来说还是太难了。也许有一天，她会回来寻找其中的宝藏。	失落关卡失败文本（女性）；保留 %s
+L110	ending	Despite his best efforts, The Lost Levels proved too much a challenge for %s. Perhaps one day he will return to find the treasures within.	尽管%s竭尽全力，失落关卡对他来说还是太难了。也许有一天，他会回来寻找其中的宝藏。	失落关卡失败文本（男性）；保留 %s
+L111	ending	You Gatta Lost Artifact!\n[The Key of Beggar]	你弄丢了神器！\n[乞丐之钥]	丢失神器提示；保留换行与方括号
+L112	ending	You Gatta Lost Artifact!\n[The Key of Peddler]	你弄丢了神器！\n[小贩之钥]	丢失神器提示；保留换行与方括号
+L113	ending	You Gatta Lost Artifact!\n[The Key of Fair Lady]	你弄丢了神器！\n[淑女之钥]	丢失神器提示；保留换行与方括号
+L114	ending	You Gatta Lost Artifact!\n[The Key of Soverign]	你弄丢了神器！\n[君王之钥]	丢失神器提示；保留换行与方括号
+L115	ending	You Gatta Lost Artifact!\n[The Key of Ukampa]	你弄丢了神器！\n[乌坎帕之钥]	丢失神器提示；保留换行与方括号
+L116	ending	You Gatta Lost Artifact!\n[The Key of Serpentis]	你弄丢了神器！\n[塞彭提斯之钥]	丢失神器提示；保留换行与方括号
+L117	ending	[Jim's Keepsake]\nYou Find a Jim's Backpack...	[吉姆的遗物]\n你找到了吉姆的背包……	吉姆的背包提示；保留换行与方括号
