@@ -55,3 +55,4 @@
 - 保留所有标记，例如 `<color=-1>`、`</color>`、`\n`。不改变标记顺序和数量。
 - 不要添加原文没有的剧情信息。
 - 角色卡会把多词名字按空格拆成单词逐个绘制；除完整角色名外，还需在 `extra_translations.tsv` 中为每个单词维护译名（如 `Aban`、`Hawkins`、`Space`、`Marine`）。
+- 提示框会把字面量 `\n` 拆成独立行再绘制；除完整多行条目外，还需在 `extra_translations.tsv` 中为每个非空行维护译名（丢失神器、Jim's Keepsake 拾取、确认/购买提示等）。

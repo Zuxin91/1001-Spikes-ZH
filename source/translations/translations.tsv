@@ -1,5 +1,6 @@
 type	english	chinese
 E	# and $ 1985-2014 Nicalis, Inc.	# 与 $ 1985-2014 Nicalis, Inc.
+E	(Press [PAUSE] to open menu)	（按 [PAUSE] 打开菜单）
 E	1001 SPIKES	1001颗尖刺
 E	1001 Spikes Intro	1001颗尖刺 开场
 E	80s Shozoku	80年代忍者装束
@@ -24,7 +25,9 @@ E	Adventure Fast Theme Intro	冒险快节奏主题曲开场版
 E	Adventure Fast Theme Loop	冒险快节奏主题曲循环版
 E	Adventure Theme Intro	冒险主题曲开场版
 E	Adventure Theme Loop	冒险主题曲循环版
+E	Alright, remember what you went	好了，记住你经历的
 E	Alright, remember what you went\nthrough. You're on your own buddy.	好了，记住你经历的\n一切。接下来靠你自己了，伙计。
+E	Alrighty, move right along!	好了，继续往右走吧！
 E	Amery Ice Shelf	埃默里冰架
 E	Amundsen	阿蒙森
 E	Ancient rag claiming to be the #1 Video-Game Tips Magazine.	一本自称“第一游戏秘技杂志”的古老破书。
@@ -42,16 +45,21 @@ E	Antarctic Map	南极地图
 E	Antarctic Opening	南极 开场
 E	Antarctica Unlocked	已解锁：南极
 E	Antarctica Unlocked For All Characters	已解锁：全角色南极
+E	Apparently that used to be	据说以前就是这么回事，
 E	Apparently that used to be\nthe way it was, whatever...\nno check points here.	据说以前就是这么回事，\n管他呢……\n反正这里没有检查点。
+E	Are you sure you want	确定要
 E	Are you sure you want\nto delete this game?\n[MENU ACCEPT] YES  [MENU BACK] NO	确定要\n删除这个存档吗？\n[MENU ACCEPT] 是  [MENU BACK] 否
 E	Asano Armor	浅野盔甲
 E	Attack	攻击
+E	Attack with [SHOOT 1]	按 [SHOOT 1] 攻击
 E	AutoSave	自动存档
 E	BEST TIME	最佳时间
 E	BUT YOUR ADVENTURE IS NEVER END.	但你的冒险永远不会结束。
 E	BUTTON ASSIGN	按键设置
 E	Bad Ending	坏结局
+E	Be aware, don't	当心，别
 E	Be aware, don't\nlet your guard down!	当心，别\n大意！
+E	Be careful, watch your step!	小心点，注意脚下！
 E	Bellinghausen	别林斯高晋
 E	Beneath Vostok	沃斯托克之下
 E	Bitter End	苦涩终局
@@ -62,8 +70,11 @@ E	Booty Traps	宝藏陷阱
 E	Boulder Dash	巨石狂奔
 E	Brace	布莱斯
 E	Bridge to Ukampa	乌坎帕之桥
+E	But I heard you gotta get the skull and exit the	不过听说要拿到头骨
+E	But I wouldn't do it too much,	不过我可不会老这么干，
 E	But I wouldn't do it too much,\nit's a mouse's intuition.	不过我可不会老这么干，\n这可是咱老鼠的直觉。
 E	But your babe is in another ruin.	不过你的宝贝在另一处遗迹里。
+E	But, don't kill	不过，别为了它们
 E	But, don't kill\nyourself for them.	不过，别为了它们\n把命搭进去。
 E	CHARACTER SELECT	角色选择
 E	CHASE THE CULTISTS	击退邪教
@@ -75,7 +86,9 @@ E	CURLY BRACE	卡莉·布莱斯
 E	CUTSCENE THEATRE	过场剧院
 E	Cape Adare	阿代尔角
 E	Change	切换
+E	Check out those	瞧瞧那些
 E	Check out those\nold moving platforms	瞧瞧那些\n老旧的移动平台
+E	Clear two blocks	用高跳
 E	Clear two blocks\nwith the High Jump.	用高跳\n越过两个方块。
 E	Cliff of No Way Back	不归崖
 E	Cocibolca Cascade	科西博尔卡瀑布
@@ -97,6 +110,7 @@ E	Conseil Theme	康塞尔主题曲
 E	Conseil's Duty Free	康塞尔免税店
 E	Conseil's Duty Free Unlocked	已解锁：康塞尔免税店
 E	Controller	控制器
+E	Could not save file!	无法保存存档！
 E	Could not save file!\n\nThere may not be\nenough available space.	无法保存存档！\n\n可能是存储空间\n不足。
 E	Credits Roll	制作人员名单
 E	Crossfire	交叉火力
@@ -123,6 +137,7 @@ E	Delusion	妄想
 E	Despite the adventurers best efforts, The Lost Levels proved too much a challenge. Perhaps one day they will return to find the treasures within.	尽管冒险者们竭尽全力，失落关卡还是太难了。也许有一天，他们会回来寻找其中的宝藏。
 E	Detects those tough-to-find Golden Skulls.	能探测到那些难找的黄金头骨。
 E	Devastating News	噩耗
+E	Don't let your guard down,	别大意，
 E	Don't let your guard down,\nalways be on the look out!	别大意，\n随时留意四周！
 E	Down	下
 E	Dumont d'Urville	迪蒙·迪维尔
@@ -179,6 +194,7 @@ E	GAME START	开始游戏
 E	GIGANTE	吉甘特
 E	GIVE UP & SKIP STAGE	放弃并跳过本关
 E	George VI Sound	乔治六世海峡
+E	Get the key and exit the	拿到钥匙，从每关的
 E	Get the key and exit the\ndoor in each level! Simple, yeah?\nAlrighty, move right along!	拿到钥匙，从每关的\n门离开！很简单吧？\n好了，继续往右走吧！
 E	Getz	盖茨
 E	Go Left	向左走
@@ -192,6 +208,7 @@ E	HURRY UP	快点！
 E	Hall of Platforms	平台大厅
 E	Hallow pass	圣谷山口
 E	Hawkins	霍金斯
+E	He said the harder the	他说，旅途越艰难，
 E	He said the harder the\njourney, the greater\nthe joy of success.	他说，旅途越艰难，\n成功时的喜悦\n就越巨大。
 E	Heavy Parka	厚派克大衣
 E	Heavy armor fitting of a knight, but not really.	配得上骑士的厚重盔甲，不过也就那么回事。
@@ -199,13 +216,19 @@ E	Hey Mr. Aban! This is my special market. May I help you?	嘿，阿班先生！
 E	Hontoko Gully	洪托科溪谷
 E	I feel asleep!!	我睡着了！！
 E	I hate scorpions	我恨蝎子
+E	I wonder what that means...	那是什么意思呢……
 E	I'd like some pound cake!	我想来点磅蛋糕！
 E	Ice World	冰雪世界
+E	If you get stuck,	如果卡住了，
 E	If you get stuck,\nbring up the menu and 'RETRY'.\n(Press [PAUSE] to open menu)	如果卡住了，\n打开菜单选择“重试”。\n（按 [PAUSE] 打开菜单）
+E	If you're stuck, open the	要是卡住了，用 [PAUSE]
 E	If you're stuck, open the\nmenu with [PAUSE] and RETRY.	要是卡住了，用 [PAUSE]\n打开菜单，选“重试本关”。
 E	Irish Dance	爱尔兰舞曲
+E	It looks like	看样子
 E	It looks like\nthey're water powered.	看样子\n它们是靠水力驱动的。
+E	It's good to carefully	在安全的地方
 E	It's good to carefully\nscout complicated traps\nfrom a safe area.	在安全的地方\n好好留意复杂的陷阱，\n这是个好主意。
+E	It's supposed to be good if	听说黄金头骨攒得多，
 E	It's supposed to be good if\nyou have a lot of those	听说黄金头骨攒得多，\n是件好事
 E	JIM HAWKINS	吉姆·霍金斯
 E	JUNI	朱妮
@@ -218,6 +241,7 @@ E	Jim Hawkins Unlocked	已解锁：吉姆·霍金斯
 E	Jim Opening	吉姆 开场
 E	Jim Theme	吉姆主题曲
 E	Jokulkyrkja	约库尔教堂山
+E	Jump up to one block.	可以向上跳一个方块。
 E	Jungle Beat	丛林节拍
 E	Juni	朱妮
 E	Juni Ending	朱妮 结局
@@ -225,7 +249,9 @@ E	Juni Fast Theme	朱妮快节奏主题曲
 E	Juni Opening	朱妮 开场
 E	Juni Theme	朱妮主题曲
 E	Juni Unlocked	已解锁：朱妮
+E	Just keep going even if	就算看起来像死路，
 E	Just keep going even if\nit looks like a dead end.	就算看起来像死路，\n也继续往前走。
+E	Just out of reach,	就差那么一点点，
 E	Just out of reach,\nthose 'Golden Skulls'	就差那么一点点，\n那些“黄金头骨”
 E	Jutulstraumen	尤图尔斯特劳门冰川
 E	KNIGHT ABAN	骑士阿班
@@ -239,6 +265,7 @@ E	Knight Theme	骑士主题曲
 E	LET'S GO TO NEXT STAGE!	前往下一关吧！
 E	LOSE	失败
 E	Large Jump	大跳
+E	Last chance to go home, otherwise	这是你回家的最后机会，
 E	Last chance to go home, otherwise\nprepare yourself for a world of pain!	这是你回家的最后机会，\n否则就做好迎接痛苦世界的准备吧！
 E	Lava Stream	熔岩流
 E	Leap of Faith	信仰之跃
@@ -267,6 +294,7 @@ E	Moon Jelly	月亮水母
 E	More lives than you should need, ke ke.	多到根本用不完的命，嘿嘿。
 E	Mt Stephenson	斯蒂芬森山
 E	My Family Is My Treasure Island	家人就是我的金银岛
+E	My friends are kind of shy,	我的朋友们有点害羞，
 E	My friends are kind of shy,\npress [UP] to talk to them. Stick\naround, they may have a lot to say.	我的朋友们有点害羞，\n按 [UP] 和他们聊天。多待会儿，\n他们说不定有很多话要说。
 E	Mysterious Water	神秘之水
 E	Mystic Rumor	神秘传闻
@@ -292,10 +320,14 @@ E	Nyx Unlocked	已解锁：妮克斯
 E	OFF	关
 E	ON	开
 E	OPTIONS	选项
+E	Oh, hi there! Blocks like the	哦，你好！像我身后的
 E	Oh, hi there! Blocks like the\none behind me can be pushed\nout of the way.	哦，你好！像我身后的\n这种方块，可以\n移到一边去。
+E	Ohh awesome!! You got it!	哦，太棒了！！你成功了！
 E	Ohh awesome!! You got it!\nBut I heard you gotta get the skull and exit the\nlevel without dying to make it count...\nI wonder what that means...	哦，太棒了！！你成功了！\n不过听说要拿到头骨\n并且不死通关才算数……\n那是什么意思呢……
 E	Opening Cutscene	开场动画
 E	Opening Theme	开场主题曲
+E	Or was he...	又或者，他并没有死……
+E	Or was she...	又或者，她并没有死……
 E	Outer walls	外墙
 E	PAUSE	暂停
 E	PLAY	开始
@@ -318,9 +350,12 @@ E	President Thompson	汤普森总统
 E	President Thompson Ending	汤普森总统 结局
 E	President Thompson Opening	汤普森总统 开场
 E	President Thompson Unlocked	已解锁：汤普森总统
+E	Press [DOWN] to crouch.	按 [DOWN] 蹲下。
 E	Press [LARGE JUMP] to jump high	按 [LARGE JUMP] 就能跳得很高
+E	Press [LEFT] or [RIGHT] to move.	按 [LEFT] 或 [RIGHT] 移动。
 E	Press [LEFT] or [RIGHT] to move.\nPress [DOWN] to crouch.	按 [LEFT] 或 [RIGHT] 移动。\n按 [DOWN] 蹲下。
 E	Press [PAUSE]	按 [PAUSE]
+E	Press [SMALL JUMP] to Jump	按 [SMALL JUMP] 跳跃
 E	Press [SMALL JUMP] to Jump\nAttack with [SHOOT 1]\nand use [LARGE JUMP] for High Jump	按 [SMALL JUMP] 跳跃\n按 [SHOOT 1] 攻击\n用 [LARGE JUMP] 高跳
 E	Prev char	上一角色
 E	Pricey, but only for the elitist. You know you want it!	价格不菲，但只为精英准备。你懂的，你肯定想要！
@@ -340,6 +375,8 @@ E	Reconnect	重新连接
 E	Red Armor	红盔甲
 E	Red Cap	红帽子
 E	Regain 250 lives with this purchase.	买下它，重获 250 条命。
+E	Remember to keep that in mind!	要记住这一点！
+E	Reset all game options and	要重置所有游戏选项和
 E	Reset all game options and\nconnected controller configurations?\n[MENU ACCEPT] YES  [MENU BACK] NO	要重置所有游戏选项和\n已连接的控制器配置吗？\n[MENU ACCEPT] 是  [MENU BACK] 否
 E	Reunion	重逢
 E	Right	右
@@ -385,6 +422,7 @@ E	Small Jump	小跳
 E	Snake Boss	巨蛇Boss
 E	Snake Boss Intro	巨蛇Boss开场版
 E	Snake Boss Loop	巨蛇Boss循环版
+E	So many spikes, so much death...	尖刺这么多，会死人的……
 E	So many spikes, so much death...\nBe careful, watch your step!	尖刺这么多，会死人的……\n小心点，注意脚下！
 E	Soldier	士兵
 E	Soldier Aban	士兵阿班
@@ -434,6 +472,7 @@ E	The Smelting Pool!	熔炼池！
 E	The Way Out	出路
 E	The Will	意志
 E	The easy way in	轻松入口
+E	The elder spoke about	长者说过，
 E	The elder spoke about\na time with no 'check-points'.	长者说过，\n从前是没有“检查点”的。
 E	The vines are safe	藤蔓很安全
 E	Theme Of Intent	意志主题曲
@@ -442,7 +481,9 @@ E	Theme Of Intent (Tower)	意志主题曲（南纳尔之塔）
 E	Theme of Intent	意志主题曲
 E	Theme of Intent (Antarctic)	意志主题曲（南极）
 E	Theme of Intent (Tower)	意志主题曲（南纳尔之塔）
+E	There are statue types that	有些雕像会对你的动作
 E	There are statue types that\nreact to you and suddenly activate.\nRemember to keep that in mind!	有些雕像会对你的动作\n作出反应，突然启动。\n要记住这一点！
+E	There may not be	可能是存储空间
 E	This levy --don't call it a tax-- is for your own good.	这项收费——别管它叫税——可是为了你好。
 E	This map could lead to Jim's rich stuff. Already sold it!	这张地图或许能带你找到吉姆的金银财宝。可惜已经卖掉了！
 E	This space intentionally left blank	此处有意留白
@@ -450,8 +491,10 @@ E	Thompson	汤普森
 E	Thompson Ending	汤普森 结局
 E	Thompson Opening	汤普森 开场
 E	Thompsoncare	汤普森医保
+E	Through that door is Ukampa	穿过那扇门就是乌坎帕
 E	Through that door is Ukampa\nruins, are you ready?	穿过那扇门就是乌坎帕\n遗迹，你准备好了吗？
 E	Thurston	瑟斯顿
+E	Time your jumps carefully.	跳的时候要把握好时机。
 E	Tina	蒂娜
 E	Tina Ending	蒂娜 结局
 E	Tina Hawkins	蒂娜·霍金斯
@@ -489,6 +532,7 @@ E	Tower Opening	南纳尔之塔 开场
 E	Tower Title	南纳尔之塔 标题曲
 E	Tower of Nannar	南纳尔之塔
 E	Tower of Nannar Mode Unlocked	已解锁：南纳尔之塔模式
+E	Try a high jump at the	试着从上方崖边
 E	Try a high jump at the\nedge of the cliff above\nWatch out for the\nhole below though!	试着从上方崖边\n高跳\n不过要小心下面\n有个洞！
 E	UP & SKIP STAGE	向上并跳过本关
 E	Ukampa Vertex	乌坎帕之巅
@@ -500,7 +544,9 @@ E	WIN	胜利
 E	WORLD MAP	世界地图
 E	Wait	等待
 E	Watch any unlocked cutscene, if you like that kind of thing...	可以观看任何已解锁的过场动画，如果你好这口的话……
+E	Watch it, the statues	小心，那些雕像会
 E	Watch it, the statues\nspit poisonous spikes!\nTime your jumps carefully.	小心，那些雕像会\n吐出有毒的尖刺！\n跳的时候要把握好时机。
+E	Watch out for the	不过要小心下面
 E	Wear this military costume and be an angry soldier.	穿上这身军装，当个愤怒的士兵。
 E	What a terrible knight!	真是个糟糕的骑士！
 E	Whitey-tighties	白色小三角裤
@@ -536,15 +582,26 @@ E	YOU ARE BOTH DEAD!	你们俩都死了！
 E	YOU ARE DEAD!	你死了！
 E	YOU CAN'T STOP MY MILACLE.	你们拦不住我的奇迹。
 E	YOU SAVED SACRIFICE MADEN.	你救出了被献祭的少女。
+E	Yeah, better to move on if	是啊，拿不到那些头骨，
 E	Yeah, better to move on if\nyou can't get those skulls.	是啊，拿不到那些头骨，\n最好还是继续往前。
+E	You Find a Empty Ammo Box...	你找到了一个空弹药箱……
+E	You Find a Empty Food Can...	你找到了一个空食品盒……
+E	You Find a Empty Water Bottle...	你找到了一个空水瓶……
+E	You Find a Jim's Backpack...	你找到了吉姆的背包……
+E	You Find a Jim's Shot Gun...	你找到了吉姆的散弹枪……
+E	You Gatta Lost Artifact!	你弄丢了神器！
 E	You Gatta Lost Artifact!\n[The Key of Beggar]	你弄丢了神器！\n[乞丐之钥]
 E	You Gatta Lost Artifact!\n[The Key of Fair Lady]	你弄丢了神器！\n[淑女之钥]
 E	You Gatta Lost Artifact!\n[The Key of Peddler]	你弄丢了神器！\n[小贩之钥]
 E	You Gatta Lost Artifact!\n[The Key of Serpentis]	你弄丢了神器！\n[塞彭提斯之钥]
 E	You Gatta Lost Artifact!\n[The Key of Soverign]	你弄丢了神器！\n[君王之钥]
 E	You Gatta Lost Artifact!\n[The Key of Ukampa]	你弄丢了神器！\n[乌坎帕之钥]
+E	You can also GIVE UP	你也可以放弃，
 E	You can also GIVE UP\nand SKIP the STAGE	你也可以放弃，\n直接跳过本关
+E	You can have limited	屏幕上能同时出现的
+E	You can shoot darts	只要动作够快，
 E	You can shoot darts\nwith your own weapon\nif you're quick.	只要动作够快，\n你也能用自己的武器\n射出飞镖。
+E	You can try again anytime from	以后随时都能从
 E	You can try again anytime from\nthe stage select later on.	以后随时都能从\n关卡选择重新挑战。
 E	ZOMBIE	僵尸
 E	Zombie	僵尸
@@ -553,12 +610,14 @@ E	Zombie Opening	僵尸 开场
 E	Zombie Unlocked	已解锁：僵尸
 E	[DOWN]	[DOWN]
 E	[DOWN] Go To Antarctic	[DOWN] 前往南极
+E	[Jim's Keepsake]	[吉姆的遗物]
 E	[Jim's Keepsake]\nYou Find a Empty Ammo Box...	[吉姆的遗物]\n你找到了一个空弹药箱……
 E	[Jim's Keepsake]\nYou Find a Empty Food Can...	[吉姆的遗物]\n你找到了一个空食品盒……
 E	[Jim's Keepsake]\nYou Find a Empty Water Bottle...	[吉姆的遗物]\n你找到了一个空水瓶……
 E	[Jim's Keepsake]\nYou Find a Jim's Backpack...	[吉姆的遗物]\n你找到了吉姆的背包……
 E	[Jim's Keepsake]\nYou Find a Jim's Shot Gun...	[吉姆的遗物]\n你找到了吉姆的散弹枪……
 E	[LARGE JUMP]	[LARGE JUMP]
+E	[LARGE JUMP] : High Jump	[LARGE JUMP]：高跳
 E	[LEFT]	[LEFT]
 E	[LEFT] [RIGHT] ADJUST SETTING	[LEFT] [RIGHT] 调整设置
 E	[MENU ACCEPT] ACCEPT  [MENU BACK] BACK	[MENU ACCEPT] 接受  [MENU BACK] 返回
@@ -571,6 +630,7 @@ E	[MENU ACCEPT] PLAY  [MENU SPECIAL] STOP  [MENU BACK] EXIT	[MENU ACCEPT] 播放
 E	[MENU ACCEPT] READY  [MENU BACK] BACK	[MENU ACCEPT] 准备  [MENU BACK] 返回
 E	[MENU ACCEPT] STAGE SELECT	[MENU ACCEPT] 关卡选择
 E	[MENU ACCEPT] START GAME	[MENU ACCEPT] 开始游戏
+E	[MENU ACCEPT] YES  [MENU BACK] NO	[MENU ACCEPT] 是  [MENU BACK] 否
 E	[MENU BACK] CHARACTER SELECT	[MENU BACK] 角色选择
 E	[MENU BACK] WORLD MAP	[MENU BACK] 世界地图
 E	[MENU SPECIAL]	[MENU SPECIAL]
@@ -580,16 +640,69 @@ E	[NEXT CHARACTER]	[NEXT CHARACTER]
 E	[PAUSE]	[PAUSE]
 E	[PREV CHARACTER]	[PREV CHARACTER]
 E	[RIGHT]	[RIGHT]
+E	[SHOOT 1] or [SHOOT 2] Attack	[SHOOT 1] 或 [SHOOT 2] 攻击
 E	[SHOOT 1] or [SHOOT 2] Attack\nYou can have limited\nprojectiles on-screen.	[SHOOT 1] 或 [SHOOT 2] 攻击\n屏幕上能同时出现的\n投射物不会太多。
+E	[SHOOT 1]/[SHOOT 2] : Attack	[SHOOT 1]/[SHOOT 2]：攻击
 E	[SHOOT]	[SHOOT]
 E	[SMALL JUMP]	[SMALL JUMP]
+E	[SMALL JUMP] : Jump	[SMALL JUMP]：跳跃
 E	[SMALL JUMP] : Jump\n[SHOOT 1]/[SHOOT 2] : Attack\n[LARGE JUMP] : High Jump	[SMALL JUMP]：跳跃\n[SHOOT 1]/[SHOOT 2]：攻击\n[LARGE JUMP]：高跳
+E	[SMALL JUMP] is for short jump	[SMALL JUMP] 用于短跳
 E	[SMALL JUMP] is for short jump\nJump up to one block.	[SMALL JUMP] 用于短跳\n可以向上跳一个方块。
+E	[The Key of Beggar]	[乞丐之钥]
+E	[The Key of Fair Lady]	[淑女之钥]
+E	[The Key of Peddler]	[小贩之钥]
+E	[The Key of Serpentis]	[塞彭提斯之钥]
+E	[The Key of Soverign]	[君王之钥]
+E	[The Key of Ukampa]	[乌坎帕之钥]
 E	[UP]	[UP]
 E	[UP] Go To Ukampa	[UP] 前往乌坎帕
+E	a time with no 'check-points'.	从前是没有“检查点”的。
+E	always be on the look out!	随时留意四周！
+E	and SKIP the STAGE	直接跳过本关
+E	and use [LARGE JUMP] for High Jump	用 [LARGE JUMP] 高跳
+E	around, they may have a lot to say.	他们说不定有很多话要说。
+E	bring up the menu and 'RETRY'.	打开菜单选择“重试”。
+E	connected controller configurations?	已连接的控制器配置吗？
+E	door in each level! Simple, yeah?	门离开！很简单吧？
+E	edge of the cliff above	高跳
+E	enough available space.	不足。
+E	from a safe area.	这是个好主意。
+E	hole below though!	有个洞！
+E	if you're quick.	射出飞镖。
+E	it looks like a dead end.	也继续往前走。
+E	it's a mouse's intuition.	这可是咱老鼠的直觉。
+E	journey, the greater	成功时的喜悦
+E	let your guard down!	大意！
+E	level without dying to make it count...	并且不死通关才算数……
 E	max	最大
+E	menu with [PAUSE] and RETRY.	打开菜单，选“重试本关”。
 E	min	最小
+E	no check points here.	反正这里没有检查点。
+E	old moving platforms	老旧的移动平台
+E	one behind me can be pushed	这种方块，可以
+E	out of the way.	移到一边去。
+E	prepare yourself for a world of pain!	否则就做好迎接痛苦世界的准备吧！
+E	press [UP] to talk to them. Stick	按 [UP] 和他们聊天。多待会儿，
+E	projectiles on-screen.	投射物不会太多。
+E	react to you and suddenly activate.	作出反应，突然启动。
+E	ruins, are you ready?	遗迹，你准备好了吗？
+E	scout complicated traps	好好留意复杂的陷阱，
+E	spit poisonous spikes!	吐出有毒的尖刺！
+E	the joy of success.	就越巨大。
+E	the stage select later on.	关卡选择重新挑战。
+E	the way it was, whatever...	管他呢……
+E	they're water powered.	它们是靠水力驱动的。
+E	those 'Golden Skulls'	那些“黄金头骨”
+E	through. You're on your own buddy.	一切。接下来靠你自己了，伙计。
+E	to delete this game?	删除这个存档吗？
+E	with the High Jump.	越过两个方块。
+E	with your own weapon	你也能用自己的武器
+E	you can't get those skulls.	最好还是继续往前。
+E	you have a lot of those	是件好事
+E	yourself for them.	把命搭进去。
 P	%s Part %d	%s 第%d部分
+P	%s had seen many great adventures, but ultimately was met with death	%s曾经历过许多伟大的冒险，但最终还是难逃一死
 P	%s had seen many great adventures, but ultimately was met with death\n                    \n\nOr was he...	%s曾经历过许多伟大的冒险，但最终还是难逃一死\n                    \n\n又或者，他并没有死……
 P	%s had seen many great adventures, but ultimately was met with death\n                    \n\nOr was she...	%s曾经历过许多伟大的冒险，但最终还是难逃一死\n                    \n\n又或者，她并没有死……
 P	Best: %s	最佳：%s
@@ -602,5 +715,6 @@ P	Having failed to complete all the trials inside the Antarctic, %s was never he
 P	Having failed to complete all the trials inside the Ukampa temple, %s was never heard from again...	由于未能完成乌坎帕神殿的全部试炼，%s从此杳无音讯……
 P	LEVEL %d-%d	关卡 %d-%d
 P	Press new button for %s...	请为%s按下新按键……
+P	Purchase '%s' for %d?	花 %d 购买“%s”？
 P	Purchase '%s' for %d?\n[MENU ACCEPT] YES  [MENU BACK] NO	花 %d 购买“%s”？\n[MENU ACCEPT] 是  [MENU BACK] 否
 P	Time: %s	时间：%s

@@ -91,3 +91,118 @@ Curly	卡莉
 Brace	布莱斯
 El	见证
 Testigo	者
+# v1.3 line-level entries (engine text boxes split literal \n before DrawText)
+Alright, remember what you went	好了，记住你经历的
+through. You're on your own buddy.	一切。接下来靠你自己了，伙计。
+Apparently that used to be	据说以前就是这么回事，
+the way it was, whatever...	管他呢……
+no check points here.	反正这里没有检查点。
+Are you sure you want	确定要
+to delete this game?	删除这个存档吗？
+[MENU ACCEPT] YES  [MENU BACK] NO	[MENU ACCEPT] 是  [MENU BACK] 否
+Be aware, don't	当心，别
+let your guard down!	大意！
+But I wouldn't do it too much,	不过我可不会老这么干，
+it's a mouse's intuition.	这可是咱老鼠的直觉。
+But, don't kill	不过，别为了它们
+yourself for them.	把命搭进去。
+Check out those	瞧瞧那些
+old moving platforms	老旧的移动平台
+Clear two blocks	用高跳
+with the High Jump.	越过两个方块。
+Could not save file!	无法保存存档！
+There may not be	可能是存储空间
+enough available space.	不足。
+Don't let your guard down,	别大意，
+always be on the look out!	随时留意四周！
+Get the key and exit the	拿到钥匙，从每关的
+door in each level! Simple, yeah?	门离开！很简单吧？
+Alrighty, move right along!	好了，继续往右走吧！
+He said the harder the	他说，旅途越艰难，
+journey, the greater	成功时的喜悦
+the joy of success.	就越巨大。
+If you get stuck,	如果卡住了，
+bring up the menu and 'RETRY'.	打开菜单选择“重试”。
+(Press [PAUSE] to open menu)	（按 [PAUSE] 打开菜单）
+If you're stuck, open the	要是卡住了，用 [PAUSE]
+menu with [PAUSE] and RETRY.	打开菜单，选“重试本关”。
+It looks like	看样子
+they're water powered.	它们是靠水力驱动的。
+It's good to carefully	在安全的地方
+scout complicated traps	好好留意复杂的陷阱，
+from a safe area.	这是个好主意。
+It's supposed to be good if	听说黄金头骨攒得多，
+you have a lot of those	是件好事
+Just keep going even if	就算看起来像死路，
+it looks like a dead end.	也继续往前走。
+Just out of reach,	就差那么一点点，
+those 'Golden Skulls'	那些“黄金头骨”
+Last chance to go home, otherwise	这是你回家的最后机会，
+prepare yourself for a world of pain!	否则就做好迎接痛苦世界的准备吧！
+My friends are kind of shy,	我的朋友们有点害羞，
+press [UP] to talk to them. Stick	按 [UP] 和他们聊天。多待会儿，
+around, they may have a lot to say.	他们说不定有很多话要说。
+Oh, hi there! Blocks like the	哦，你好！像我身后的
+one behind me can be pushed	这种方块，可以
+out of the way.	移到一边去。
+Ohh awesome!! You got it!	哦，太棒了！！你成功了！
+But I heard you gotta get the skull and exit the	不过听说要拿到头骨
+level without dying to make it count...	并且不死通关才算数……
+I wonder what that means...	那是什么意思呢……
+Press [LEFT] or [RIGHT] to move.	按 [LEFT] 或 [RIGHT] 移动。
+Press [DOWN] to crouch.	按 [DOWN] 蹲下。
+Press [SMALL JUMP] to Jump	按 [SMALL JUMP] 跳跃
+Attack with [SHOOT 1]	按 [SHOOT 1] 攻击
+and use [LARGE JUMP] for High Jump	用 [LARGE JUMP] 高跳
+Reset all game options and	要重置所有游戏选项和
+connected controller configurations?	已连接的控制器配置吗？
+So many spikes, so much death...	尖刺这么多，会死人的……
+Be careful, watch your step!	小心点，注意脚下！
+The elder spoke about	长者说过，
+a time with no 'check-points'.	从前是没有“检查点”的。
+There are statue types that	有些雕像会对你的动作
+react to you and suddenly activate.	作出反应，突然启动。
+Remember to keep that in mind!	要记住这一点！
+Through that door is Ukampa	穿过那扇门就是乌坎帕
+ruins, are you ready?	遗迹，你准备好了吗？
+Try a high jump at the	试着从上方崖边
+edge of the cliff above	高跳
+Watch out for the	不过要小心下面
+hole below though!	有个洞！
+Watch it, the statues	小心，那些雕像会
+spit poisonous spikes!	吐出有毒的尖刺！
+Time your jumps carefully.	跳的时候要把握好时机。
+Yeah, better to move on if	是啊，拿不到那些头骨，
+you can't get those skulls.	最好还是继续往前。
+You Gatta Lost Artifact!	你弄丢了神器！
+[The Key of Beggar]	[乞丐之钥]
+[The Key of Fair Lady]	[淑女之钥]
+[The Key of Peddler]	[小贩之钥]
+[The Key of Serpentis]	[塞彭提斯之钥]
+[The Key of Soverign]	[君王之钥]
+[The Key of Ukampa]	[乌坎帕之钥]
+You can also GIVE UP	你也可以放弃，
+and SKIP the STAGE	直接跳过本关
+You can shoot darts	只要动作够快，
+with your own weapon	你也能用自己的武器
+if you're quick.	射出飞镖。
+You can try again anytime from	以后随时都能从
+the stage select later on.	关卡选择重新挑战。
+[Jim's Keepsake]	[吉姆的遗物]
+You Find a Empty Ammo Box...	你找到了一个空弹药箱……
+You Find a Empty Food Can...	你找到了一个空食品盒……
+You Find a Empty Water Bottle...	你找到了一个空水瓶……
+You Find a Jim's Backpack...	你找到了吉姆的背包……
+You Find a Jim's Shot Gun...	你找到了吉姆的散弹枪……
+[SHOOT 1] or [SHOOT 2] Attack	[SHOOT 1] 或 [SHOOT 2] 攻击
+You can have limited	屏幕上能同时出现的
+projectiles on-screen.	投射物不会太多。
+[SMALL JUMP] : Jump	[SMALL JUMP]：跳跃
+[SHOOT 1]/[SHOOT 2] : Attack	[SHOOT 1]/[SHOOT 2]：攻击
+[LARGE JUMP] : High Jump	[LARGE JUMP]：高跳
+[SMALL JUMP] is for short jump	[SMALL JUMP] 用于短跳
+Jump up to one block.	可以向上跳一个方块。
+%s had seen many great adventures, but ultimately was met with death	%s曾经历过许多伟大的冒险，但最终还是难逃一死
+Or was he...	又或者，他并没有死……
+Or was she...	又或者，她并没有死……
+Purchase '%s' for %d?	花 %d 购买“%s”？

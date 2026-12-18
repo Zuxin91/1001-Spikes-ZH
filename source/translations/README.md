@@ -8,7 +8,7 @@
 | `ui_levels_zh.tsv` | Chinese level names, endings and tutorial messages. |
 | `cutscenes_a_zh.tsv`, `cutscenes_b_zh.tsv`, `cutscenes_c_zh.tsv` | Chinese cutscene text lines (610 entries). |
 | `source/` | English source TSVs for comparison/reference. |
-| `extra_translations.tsv` | Manual additions/overrides used when building the runtime dictionary. v1.2 adds UI strings found by scanning the executable (file-select/character-select prompts, results/ending labels, item pickup messages, cutscene-title aliases) and word-level character-name pieces. |
+| `extra_translations.tsv` | Manual additions/overrides used when building the runtime dictionary. v1.2 adds UI strings found by scanning the executable (file-select/character-select prompts, results/ending labels, item pickup messages, cutscene-title aliases) and word-level character-name pieces. v1.3 adds line-level entries for strings that the engine splits on literal `\n`. |
 | `GLOSSARY.md` | Terminology and proper-noun choices. |
 
 The runtime dictionary is the file actually read by the game at
@@ -38,3 +38,16 @@ runtime dictionary must also contain each word; those extra entries live in
 `extra_translations.tsv`.  The all-caps look of the card comes from the game's
 small-caps button font, not from the source string.  If you add or change a
 character name, add both its full form and every space-separated word.
+
+## Multi-line messages
+
+The engine's notification / message boxes parse the literal two-character
+sequence `\n` and split the text into separate lines before calling the hooked
+text-draw and width functions.  The runtime dictionary therefore needs an
+entry for each non-empty line in addition to the full multi-line string.
+`extra_translations.tsv` contains those line-level entries (derived from the
+53 newline-bearing entries in the dictionary).  If you add or change a
+multi-line message, keep both the full entry for other callers and the
+line-level entries for the text boxes.  The `You Gatta Lost Artifact!` /
+`[The Key of ...]` popups, `Jim's Keepsake` pickup messages, confirm prompts
+and the ending text all use this path.
