@@ -8,7 +8,7 @@
 | `ui_levels_zh.tsv` | Chinese level names, endings and tutorial messages. |
 | `cutscenes_a_zh.tsv`, `cutscenes_b_zh.tsv`, `cutscenes_c_zh.tsv` | Chinese cutscene text lines (610 entries). |
 | `source/` | English source TSVs for comparison/reference. |
-| `extra_translations.tsv` | Manual additions/overrides used when building the runtime dictionary. v1.2 adds UI strings found by scanning the executable (file-select/character-select prompts, results/ending labels, item pickup messages, cutscene-title aliases) and word-level character-name pieces. v1.3 adds line-level entries for strings that the engine splits on literal `\n`. |
+| `extra_translations.tsv` | Manual additions/overrides used when building the runtime dictionary. v1.2 adds UI strings found by scanning the executable (file-select/character-select prompts, results/ending labels, item pickup messages, cutscene-title aliases) and word-level character-name pieces. v1.3 adds line-level entries for strings that the engine splits on literal `\n`. v1.4 adds the `You Gatta Golden Flower!` pickup popup and the Cutscene Theatre `Credits` title. |
 | `GLOSSARY.md` | Terminology and proper-noun choices. |
 
 The runtime dictionary is the file actually read by the game at
@@ -51,3 +51,14 @@ multi-line message, keep both the full entry for other callers and the
 line-level entries for the text boxes.  The `You Gatta Lost Artifact!` /
 `[The Key of ...]` popups, `Jim's Keepsake` pickup messages, confirm prompts
 and the ending text all use this path.
+
+## Dynamic cutscene text
+
+Some ending messages never exist in a `.ctf` file.  The game formats them at
+runtime (for example `Having failed to complete all the trials inside the
+Ukampa temple, %s was never heard from again...`) and passes them to the
+cutscene engine as a `Text=...;BoxWidth=...;` command.  The engine wraps the
+payload before drawing it, so the runtime dictionary's full-sentence patterns
+would otherwise be split before they can match.  The engine hook translates
+the `Text=` payload at the cutscene-command parser, before wrapping; keep the
+full English patterns in `translations.tsv` for those messages.
